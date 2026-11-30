@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Discount Pass Verification</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Make qualifying for a pass simpler.</h1><p class="lead">Move senior, veteran, military and resident pass applications online with Yodel Discount Pass Verification. Applicants submit their documents, your team reviews eligibility, and approved visitors can purchase the pass they qualify for.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Two clean screenshots: mobile application and agency review queue with synthetic applicant information.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Less paperwork at the permit desk</h2><p>A seasonal pass program can involve hundreds of applications, supporting documents and status enquiries. When that work is spread across mail, inboxes and spreadsheets, it is harder to track progress and give residents clear answers.</p><p>Yodel brings the application and review into one workflow without taking eligibility decisions away from the agency.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Image of permit-office work beside a digital queue; avoid depicting real personal documents.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>A clear path from application to pass</h2><div class="journey" aria-hidden="true"></div><div class="cards c3" style="margin-top: 0"><div class="step"><div class="num">01</div><h3>Apply</h3><p>Visitors upload accepted proof as photos or PDFs through a browser and receive an acknowledgement.</p></div><div class="step"><div class="num">02</div><h3>Review</h3><p>Staff review submissions, approve eligible applicants or request another document with an explanation.</p></div><div class="step"><div class="num">03</div><h3>Purchase</h3><p>Approved applicants receive notification and can complete the qualifying pass purchase online.</p></div></div></div></section>
+<section class="sec soft"><div class="in"><h2>Built around your eligibility policy</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Resident rates" icon="pass" tone="green">Verify an address before offering a resident price. Configure requirements to reflect local policy.</x-import><x-import component-from-global-scope="Yodel.Card" title="Senior passes" icon="building" tone="sun">Review proof of age for senior parking or admission programs.</x-import><x-import component-from-global-scope="Yodel.Card" title="Veteran and military programs" icon="chart" tone="sky">Collect the supporting documents required for eligible discounted or long-term passes.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Keep applicants informed</h2><p>Give applicants a clear next step at each stage. Staff can review the queue without relying on a shared inbox, while visitors can check their status in the portal.</p></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Small customer evidence panel; approved town photography and factual caption.</p></div></div><div><h2>Eligibility verification in practice</h2><p>Town of Babylon, New York uses an online beach permit process with residency and vehicle-document requirements. Yodel supports configurable checks and staff review before the applicable permit is issued.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Beaches.dc.html">Explore beach solutions</x-import></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Verification questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq6 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Modernize your pass applications</h2><p>See how Yodel could support your current eligibility rules and application process.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6068}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq6": [{"title": "Which documents can we request?", "body": "Configure the documents your policy accepts, such as government ID, vehicle registration or proof of address."}, {"title": "Is approval automatic?", "body": "Staff can review applications; supported rule checks can assist the process. The agency determines eligibility."}, {"title": "What happens when proof is incomplete?", "body": "Staff can request resubmission and the applicant can provide an updated document."}]};
+}
+}
+</script>
+</body>
+</html>

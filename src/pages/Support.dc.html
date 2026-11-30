@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Support</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in"><div><h1>How can we help?</h1><p class="lead">Find help with a ticket, pass or Yodel account, or get in touch with the support team.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="https://yodelportal.com">Open Yodel Portal</x-import></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Choose the help you need</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="I bought a ticket or pass" icon="pass" tone="green">Access purchases, manage eligible vehicle changes and review your account in the Yodel Portal.</x-import></div><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="https://yodelportal.com">Find my pass</x-import></div><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="I work for an agency" icon="pass" tone="green">For help with your admin, validation, reporting or configuration, contact your implementation manager or agency support channel.</x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Common visitor questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq2 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Contact support</h2><p>Email support@yodelpass.com with the venue name, purchase date and the contact information used for the purchase. Do not send your full card number or identity documents by email.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="mailto:support@yodelpass.com">Email support</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3491}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq2": [{"title": "Where can I find my pass?", "body": "Sign in to the Yodel Portal using the same phone number or email used for the purchase. Check your original purchase confirmation as well."}, {"title": "Can I change the license plate?", "body": "Open your pass in the portal. If the issuing organization allows vehicle changes, use the available edit option."}, {"title": "Can I transfer a ticket?", "body": "Transfer availability depends on the issuing organization\u0027s rules. If permitted, the pass will show the relevant transfer option."}, {"title": "How do I request a refund?", "body": "Refund policies are set by the park, beach or venue that issued the pass. Contact support if you need help identifying the next step."}, {"title": "I haven\u0027t received my verification code. What can I do?", "body": "Check that you entered the correct contact information. If the issue continues, contact support for help accessing your account."}]};
+}
+}
+</script>
+</body>
+</html>

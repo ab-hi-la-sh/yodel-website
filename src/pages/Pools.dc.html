@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pools</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Spend more time swimming, less time checking in.</h1><p class="lead">Give visitors a simpler way to buy pool admission and multi-visit passes, while your front desk manages entry, resident rates and session capacity.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Bright public swimming pool image with a multi-visit pass inset.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Make repeat visits easier</h2><p>Paper punch cards can be lost, damaged or difficult to track. With Yodel, visitors buy an eligible pack of visits and access it digitally. Staff redeem one visit at a time and the remaining balance is visible to the holder.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Wallet.dc.html">Explore Yodel Wallet</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Admission that fits your facility</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Single visits and packs" icon="pass" tone="green">Offer individual admissions or multi-visit packs with your chosen prices.</x-import><x-import component-from-global-scope="Yodel.Card" title="Resident pricing" icon="building" tone="sun" link-label="Explore Resident pricing" href="DiscountPass.dc.html">Verify eligibility online before the applicable price is offered.</x-import><x-import component-from-global-scope="Yodel.Card" title="Session capacity" icon="chart" tone="sky" link-label="Explore Session capacity" href="Ticketing.dc.html">Set limits for swim sessions where advance booking is useful.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div><h2>At the front desk</h2><p>Validate digital passes using a supported mobile device, and offer on-site purchases with Mobile Cashier where appropriate. Use recorded sales and validation activity to understand how visitors use the facility.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Actual front-desk photo and supported phone or handheld UI.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Pool admission questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq4 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Simplify pool admission</h2><p>Explore digital admission and multi-visit passes for your facility.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4614}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq4": [{"title": "Can families share a multi-visit pass?", "body": "Sharing is controlled by the rules for each pass type."}, {"title": "Can we cap admissions for a session?", "body": "Yes. Set a capacity limit for a timed-entry session."}, {"title": "Can residents have a different price?", "body": "Yes. Configure an eligibility workflow and applicable rates."}]};
+}
+}
+</script>
+</body>
+</html>

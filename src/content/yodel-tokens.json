@@ -1,0 +1,503 @@
+{
+ "name": "Yodel",
+ "version": 1,
+ "meta": {
+  "source": "Yodel Website Brand System v1.0 (November 30, 2026): design-tokens.css, styles.css, index.html; supplied logo"
+ },
+ "color": {
+  "themes": [
+   {
+    "id": "light",
+    "name": "Paper"
+   },
+   {
+    "id": "forest",
+    "name": "Forest"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "yodel-green",
+    "value": "#00764D",
+    "usage": "Brand anchor 01, sampled from the supplied logo. Brand and primary action fill. White text on it is 5.68:1 (AA). On Forest it is only 2.16:1, so never use it for text or rings on dark."
+   },
+   {
+    "name": "yodel-yellow",
+    "value": "#F6AC04",
+    "usage": "Brand anchor 02, sampled from the supplied logo. Signature accent, about 5% of a layout: one standout callout, sun shape or hero action per screen. Text on it is always forest (6.32:1). White on it is 1.94:1: never."
+   },
+   {
+    "name": "forest",
+    "value": "#073D2B",
+    "usage": "Deep Forest. Dark section backgrounds and high-contrast headline text. White on it is 12.27:1."
+   },
+   {
+    "name": "evergreen",
+    "value": "#00583C",
+    "usage": "Hover for green actions and focus-adjacent surfaces. White on it is 8.53:1."
+   },
+   {
+    "name": "mint",
+    "value": "#D8EBDD",
+    "usage": "Soft Mint. Friendly sections and gentle cards. Forest on it is 9.84:1."
+   },
+   {
+    "name": "sunwash",
+    "value": "#FDF0C7",
+    "usage": "Warm highlights and notes. Forest or canopy-ink text only."
+   },
+   {
+    "name": "paper",
+    "value": "#F8F7F2",
+    "usage": "Warm Paper. The default website canvas."
+   },
+   {
+    "name": "sky",
+    "value": "#DDEEF0",
+    "usage": "Open Sky. Secondary lifestyle backgrounds and the sky icon tile."
+   },
+   {
+    "name": "canopy-ink",
+    "value": "#1C3029",
+    "usage": "Canopy Ink. Body text and dense interfaces; 13.02:1 on paper, 13.96:1 on white."
+   },
+   {
+    "name": "sage",
+    "value": "#64756C",
+    "usage": "Muted Sage. Supporting labels and metadata; 4.55:1 on paper, 4.88:1 on white (AA, keep at 14px+ where possible)."
+   },
+   {
+    "name": "hairline",
+    "value": "#DFE5DB",
+    "usage": "Neutral border for cards, dividers and accordion rules on light grounds. Decorative, not a control boundary."
+   },
+   {
+    "name": "white",
+    "value": "#FFFFFF",
+    "usage": "Raised cards and text on green or forest."
+   },
+   {
+    "name": "surface",
+    "value": {
+     "light": "{paper}",
+     "forest": "{forest}"
+    },
+    "usage": "Page background. Paper by default; Forest for dark sections and the closing CTA."
+   },
+   {
+    "name": "surface-raised",
+    "value": {
+     "light": "{white}",
+     "forest": "{evergreen}"
+    },
+    "usage": "Cards, fields and panels sitting on surface."
+   },
+   {
+    "name": "surface-soft",
+    "value": {
+     "light": "{mint}",
+     "forest": "{evergreen}"
+    },
+    "usage": "Friendly tinted sections and gentle cards."
+   },
+   {
+    "name": "ink",
+    "value": {
+     "light": "{canopy-ink}",
+     "forest": "{white}"
+    },
+    "usage": "Body text on surface and surface-raised. 13.02:1 / 13.96:1 light; 12.27:1 / 8.53:1 forest."
+   },
+   {
+    "name": "ink-strong",
+    "value": {
+     "light": "{forest}",
+     "forest": "{white}"
+    },
+    "usage": "Headlines and labels. Forest on paper or white; white on forest or evergreen."
+   },
+   {
+    "name": "ink-muted",
+    "value": {
+     "light": "{sage}",
+     "forest": "#C6DAD0"
+    },
+    "usage": "Section leads, card copy and metadata on surface and surface-raised. 4.55:1 / 4.88:1 light; 8.38:1 / 5.83:1 forest."
+   },
+   {
+    "name": "line",
+    "value": {
+     "light": "{hairline}",
+     "forest": "rgba(255, 255, 255, 0.2)"
+    },
+    "usage": "Card borders, dividers, accordion rules. Decorative."
+   },
+   {
+    "name": "control-border",
+    "value": {
+     "light": "#C8D5CA",
+     "forest": "rgba(255, 255, 255, 0.2)"
+    },
+    "usage": "Input and select border, from the guideline. FLAG: 1.52:1 on white, below the 3:1 the guideline asks for on essential UI boundaries. The focus outline (focus-ring) carries the state; consider a darker border in production."
+   },
+   {
+    "name": "action",
+    "value": {
+     "light": "{yodel-green}",
+     "forest": "{white}"
+    },
+    "usage": "Primary button fill and outline-button border. Green on light; white on dark sections, as the guideline directs."
+   },
+   {
+    "name": "action-hover",
+    "value": {
+     "light": "{evergreen}",
+     "forest": "{mint}"
+    },
+    "usage": "Primary button hover fill."
+   },
+   {
+    "name": "on-action",
+    "value": {
+     "light": "{white}",
+     "forest": "{forest}"
+    },
+    "usage": "Text and icons on action. 5.68:1 light; 12.27:1 forest."
+   },
+   {
+    "name": "action-soft",
+    "value": {
+     "light": "#E9F3EA",
+     "forest": "{evergreen}"
+    },
+    "usage": "Quiet button fill and outline-button hover tint."
+   },
+   {
+    "name": "action-soft-hover",
+    "value": {
+     "light": "#D5E6D9",
+     "forest": "{yodel-green}"
+    },
+    "usage": "Quiet button hover fill."
+   },
+   {
+    "name": "on-action-soft",
+    "value": {
+     "light": "{forest}",
+     "forest": "{white}"
+    },
+    "usage": "Text on action-soft. 10.79:1 light; 8.53:1 forest."
+   },
+   {
+    "name": "link",
+    "value": {
+     "light": "{yodel-green}",
+     "forest": "{mint}"
+    },
+    "usage": "Text links and card links. 5.29:1 on paper, 5.68:1 on white; mint 9.84:1 on forest."
+   },
+   {
+    "name": "accent",
+    "value": {
+     "light": "{yodel-yellow}",
+     "forest": "{yodel-yellow}"
+    },
+    "usage": "Sun button, ticket overlays, one standout moment per screen."
+   },
+   {
+    "name": "accent-hover",
+    "value": {
+     "light": "#E7A000",
+     "forest": "#E7A000"
+    },
+    "usage": "Sun button hover. Forest on it is 5.51:1."
+   },
+   {
+    "name": "on-accent",
+    "value": {
+     "light": "{forest}",
+     "forest": "{forest}"
+    },
+    "usage": "Text on accent. Always forest, never white."
+   },
+   {
+    "name": "focus-ring",
+    "value": {
+     "light": "{yodel-green}",
+     "forest": "{yodel-yellow}"
+    },
+    "usage": "Keyboard focus: a 3px outline at a 4px offset (fields: 2px at 2px). Green on light grounds; yellow on forest (6.32:1)."
+   },
+   {
+    "name": "disabled-bg",
+    "value": {
+     "light": "#DDE4DC",
+     "forest": "rgba(255, 255, 255, 0.07)"
+    },
+    "usage": "Disabled button fill. Disabled text is exempt from contrast minimums."
+   },
+   {
+    "name": "disabled-ink",
+    "value": {
+     "light": "#849189",
+     "forest": "rgba(255, 255, 255, 0.7)"
+    },
+    "usage": "Disabled button text."
+   },
+   {
+    "name": "success-bg",
+    "value": "#E0F1E4",
+    "usage": "Validated / success status pill background."
+   },
+   {
+    "name": "success-ink",
+    "value": "#147745",
+    "usage": "Text and dot on success-bg, 4.76:1. Always paired with a label."
+   },
+   {
+    "name": "pending-bg",
+    "value": "#FFF1CB",
+    "usage": "Awaiting / pending status pill background."
+   },
+   {
+    "name": "pending-ink",
+    "value": "#84600A",
+    "usage": "Text and dot on pending-bg, 5.11:1."
+   },
+   {
+    "name": "error-bg",
+    "value": "#FBE9E3",
+    "usage": "Error / unable to verify status pill background."
+   },
+   {
+    "name": "error-ink",
+    "value": "#A2442B",
+    "usage": "Text and dot on error-bg, 5.26:1."
+   },
+   {
+    "name": "tile-green",
+    "value": "#E7F1E6",
+    "usage": "Card icon tile, green tone. Icon strokes in yodel-green."
+   },
+   {
+    "name": "tile-sun",
+    "value": "#FFF2CA",
+    "usage": "Card icon tile, sun tone."
+   },
+   {
+    "name": "tile-sky",
+    "value": "{sky}",
+    "usage": "Card icon tile, sky tone."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [],
+  "families": {
+   "display": "\"Outfit\", system-ui, sans-serif",
+   "body": "\"DM Sans\", system-ui, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "display-xl",
+      "fontSize": "112px",
+      "lineHeight": 0.9,
+      "fontWeight": 400,
+      "usage": "Editorial hero only. Mobile 54px. Fluid: clamp(3.375rem, 7.75vw, 7rem).",
+      "letterSpacing": "-0.065em",
+      "sample": "Good days start here."
+     },
+     {
+      "name": "h1",
+      "fontSize": "80px",
+      "lineHeight": 0.95,
+      "fontWeight": 400,
+      "usage": "Standard page hero. Mobile 44px. Fluid: clamp(2.75rem, 5.55vw, 5rem).",
+      "letterSpacing": "-0.055em",
+      "sample": "Go somewhere great today."
+     },
+     {
+      "name": "h2",
+      "fontSize": "56px",
+      "lineHeight": 0.99,
+      "fontWeight": 400,
+      "usage": "Major sections. Mobile 36px. Fluid: clamp(2.25rem, 4vw, 3.5rem).",
+      "letterSpacing": "-0.055em",
+      "sample": "Rooted in green. Lifted by sunshine."
+     },
+     {
+      "name": "h3",
+      "fontSize": "34px",
+      "lineHeight": 1.1,
+      "fontWeight": 500,
+      "usage": "Cards and subheads. Mobile 28px. Fluid: clamp(1.75rem, 2.4vw, 2.125rem).",
+      "letterSpacing": "-0.03em",
+      "sample": "One smoother arrival."
+     },
+     {
+      "name": "ticket-title",
+      "fontSize": "30px",
+      "lineHeight": 1,
+      "fontWeight": 500,
+      "usage": "Ticket overlays and pass names.",
+      "letterSpacing": "-0.05em",
+      "sample": "Lakeside Day Pass"
+     }
+    ]
+   },
+   {
+    "name": "Text",
+    "family": "body",
+    "styles": [
+     {
+      "name": "lead",
+      "fontSize": "22px",
+      "lineHeight": 1.55,
+      "fontWeight": 400,
+      "usage": "Introductions and section leads. Mobile 19px. Fluid: clamp(1.1875rem, 1.5vw, 1.375rem).",
+      "sample": "Ticketing, passes, and entry experiences that make things simpler for your visitors and your team."
+     },
+     {
+      "name": "body",
+      "fontSize": "17px",
+      "lineHeight": 1.6,
+      "fontWeight": 400,
+      "usage": "Paragraphs. Mobile 16px. 55 to 75 characters per line, line height 1.55 to 1.7.",
+      "sample": "From advance purchase to the entrance, give visitors a familiar experience and staff a clear way to verify access."
+     },
+     {
+      "name": "label",
+      "fontSize": "14px",
+      "lineHeight": 1.4,
+      "fontWeight": 500,
+      "usage": "UI controls, field labels and metadata.",
+      "sample": "Work email"
+     },
+     {
+      "name": "button",
+      "fontSize": "13px",
+      "lineHeight": 1.2,
+      "fontWeight": 700,
+      "usage": "Button text. DM Sans 700.",
+      "sample": "Book a demo"
+     },
+     {
+      "name": "eyebrow",
+      "fontSize": "11px",
+      "lineHeight": 1.4,
+      "fontWeight": 700,
+      "usage": "Uppercase section index and kicker. Set in ink-muted.",
+      "letterSpacing": "0.11em",
+      "sample": "02 / COLOR"
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "gutter-mobile",
+    "value": "20px",
+    "usage": "Grid gutter up to 767px (4 columns)."
+   },
+   {
+    "name": "grid-gap",
+    "value": "24px",
+    "usage": "Default grid gap; tablet gutter 768 to 1439px (8 columns)."
+   },
+   {
+    "name": "card-padding",
+    "value": "30px",
+    "usage": "Inner padding of UI cards."
+   },
+   {
+    "name": "gutter-desktop",
+    "value": "32px",
+    "usage": "Grid gutter at 1440px and above (12 columns)."
+   },
+   {
+    "name": "section-space-min",
+    "value": "72px",
+    "usage": "Vertical section padding on small screens. Fluid: clamp(72px, 9vw, 144px)."
+   },
+   {
+    "name": "section-space-max",
+    "value": "144px",
+    "usage": "Vertical section padding on large screens."
+   }
+  ]
+ },
+ "radius": {
+  "tokens": [
+   {
+    "name": "radius-control",
+    "value": "9px",
+    "usage": "Inputs and selects."
+   },
+   {
+    "name": "radius-card",
+    "value": "18px",
+    "usage": "Cards and panels."
+   },
+   {
+    "name": "radius-photo",
+    "value": "24px",
+    "usage": "Photography frames."
+   },
+   {
+    "name": "radius-pill",
+    "value": "999px",
+    "usage": "Buttons and status pills."
+   }
+  ]
+ },
+ "shadow": {
+  "tokens": [
+   {
+    "name": "shadow-elevated",
+    "value": "0 24px 70px rgba(7, 61, 43, 0.09)",
+    "usage": "The one elevation: floating panels, dialogs, pass mockups. Cards use a hairline border instead."
+   }
+  ]
+ },
+ "size": {
+  "note": "Layout and touch-target sizes from the guideline.",
+  "tokens": [
+   {
+    "name": "content-width",
+    "value": "1320px",
+    "usage": "Maximum content width (1280 to 1360 on large desktop)."
+   },
+   {
+    "name": "target-min",
+    "value": "24px",
+    "usage": "WCAG minimum target size."
+   },
+   {
+    "name": "target-touch",
+    "value": "44px",
+    "usage": "Preferred target in touch-heavy flows."
+   },
+   {
+    "name": "button-height",
+    "value": "48px",
+    "usage": "Recommended minimum button height."
+   },
+   {
+    "name": "button-height-primary",
+    "value": "52px",
+    "usage": "Primary actions: 52 to 56px."
+   },
+   {
+    "name": "control-height",
+    "value": "51px",
+    "usage": "Input and select height."
+   }
+  ]
+ }
+}

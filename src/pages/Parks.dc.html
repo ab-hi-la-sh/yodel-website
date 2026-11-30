@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parks</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>More time for the park. Less time at the permit desk.</h1><p class="lead">Yodel helps state, county and local parks manage vehicle permits, day-use fees and digital admission, whether visitors arrive at a staffed entrance or an open recreation site.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><img class="photo" src="/_blob/5523e12c7b5c0e5abe27f0c472e3d791" alt="Wide view of a lakeside park"></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Running a park is more than collecting an entrance fee</h2><p>Park teams manage busy weekends, seasonal pass programs, remote entrances and visitors who need information before they arrive. Relying on physical permits or staffed payment booths everywhere adds work across the system.</p><p>Give visitors a way to purchase ahead of time, and give staff flexible tools for validation and fee collection in the field.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Editorial photo of a ranger or visitor center, followed by three short points.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Manage the ways visitors use your parks</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="Vehicle permits" icon="pass" tone="green" link-label="Explore Vehicle permits" href="PayByPlate.dc.html">Sell annual or daily passes linked to a license plate.</x-import><x-import component-from-global-scope="Yodel.Card" title="Day-use reservations" icon="building" tone="sun" link-label="Explore Day-use reservations" href="Ticketing.dc.html">Manage arrival windows or capacity at high-demand sites.</x-import><x-import component-from-global-scope="Yodel.Card" title="Eligibility-based passes" icon="chart" tone="sky" link-label="Explore Eligibility-based passes" href="DiscountPass.dc.html">Move senior, veteran and resident application workflows online.</x-import><x-import component-from-global-scope="Yodel.Card" title="Park activities and extras" icon="pass" tone="green">Sell tickets for eligible programs, events and purchases such as firewood.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Wide photograph of QR signage at an open entrance; show purchase and validation as separate actions.</p></div></div><div><h2>Collect fees beyond the staffed entrance</h2><p>A QR sign offers a payment option where there is internet access, including when a booth is closed. Visitors can also buy before traveling, and rangers can check eligible vehicle passes in the field. Confirm connectivity and offline validation requirements for remote locations during setup.</p></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>How Minnesota moved beyond cash envelopes</h2><p>Minnesota DNR introduced digital payment options for one-day vehicle permits, firewood and state forest camping fees after problems with self-pay boxes. The agency continues to use its separate camping reservation system, illustrating how Yodel can complement existing infrastructure.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="CaseStudies.dc.html">Explore customer stories</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Approved Minnesota park image, before/after operational summary.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>See the whole park system</h2><p>Track sales and revenue across locations and review validation activity to support operational decisions. Central administrators can see the performance of their park system without taking away local control over pass rules.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Analytics.dc.html">Explore analytics</x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Parks questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq6 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Explore a better way to manage park access</h2><p>See how Yodel could work across your parks, from day-use fees to annual permits.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6515}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq6": [{"title": "Do we need to replace our camping reservation system?", "body": "No. Yodel can support park access and fee collection alongside a separate camping reservation system."}, {"title": "Can we use different permit types across parks?", "body": "Yes. Configure pass types, prices and rules for the locations they cover."}, {"title": "What about sites without cell coverage?", "body": "Advance purchase is an option. On-site digital payments need connectivity; discuss validation and alternative payment arrangements with Yodel."}]};
+}
+}
+</script>
+</body>
+</html>

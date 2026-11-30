@@ -1,0 +1,11 @@
+[build]
+  command = "node build.mjs"
+  publish = "dist"
+
+[build.processing.html]
+  pretty_urls = true
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

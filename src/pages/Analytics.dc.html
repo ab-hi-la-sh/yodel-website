@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Analytics</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>See how your locations are performing.</h1><p class="lead">Yodel Analytics gives finance, operations and leadership a connected view of ticket and pass sales, revenue and validation activity, from individual transactions to multi-location reports.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Wide real dashboard with a location-level drill-down; leave clear space around the interface.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Give each team the information it needs</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Finance" icon="pass" tone="green">Review revenue by location, day and pass type. Examine fees, refunds and transactions to support reconciliation.</x-import><x-import component-from-global-scope="Yodel.Card" title="Operations" icon="building" tone="sun">Understand recorded entry patterns, validation activity and unpaid vehicles to help plan staff coverage.</x-import><x-import component-from-global-scope="Yodel.Card" title="Leadership" icon="chart" tone="sky">Compare performance across locations and periods, and identify changes in demand.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>From an agency-wide view to a single sale</h2><p>Start with a regional or agency-level report. Narrow the view to a location or ticket type, then open the transactions behind the totals. Role-based access can limit which locations individual users see.</p></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div><h2>Measure what actually happens</h2><p>Ticket sales show purchase activity. Validation records show credentials checked at entry or in the field. These are different measures, particularly at sites without continuous validation. Use the relevant view when assessing revenue, demand or visitation.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Quiet explanatory section; distinguish three metrics with a simple diagram.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Reporting within Yodel</h2><p>Reporting is delivered through the Yodel admin using Amazon QuickSight. Standard views support day-to-day operations; discuss specialized reporting and export requirements during implementation.</p></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Reporting questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>See your operation in context</h2><p>Explore reporting views for finance, frontline operations and leadership.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5044}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Can we filter by park or pass type?", "body": "Yes. Supported reports allow location and pass-type filters and transaction drill-down."}, {"title": "Can access be limited by role?", "body": "Yes. Role-based and location-level permissions help teams see the reports relevant to them."}, {"title": "Can we export reports?", "body": "Discuss the formats and delivery schedules your finance team requires with Yodel."}]};
+}
+}
+</script>
+</body>
+</html>

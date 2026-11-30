@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wallet</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Every pass, ready when it is needed.</h1><p class="lead">Yodel Wallet gives visitors a digital place to access their tickets, passes and multi-visit credentials. Your organization controls how those credentials are issued, shared and used.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Oversized phone UI with three authentic credential examples and ample surrounding space.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>From purchase to entry</h2><p>After purchase, visitors receive their pass electronically and can access it through their account or browser. Supported credentials can also be saved to Apple Wallet or Google Wallet, making them easier to find on arrival.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Three connected screens: order confirmation, digital pass, validation.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Sharing, on your terms</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Non-transferable" icon="pass" tone="green">Keep a personal credential with the original holder.</x-import><x-import component-from-global-scope="Yodel.Card" title="Gift transfers" icon="building" tone="sun">Allow an eligible pass to be sent to another person through a transfer link.</x-import><x-import component-from-global-scope="Yodel.Card" title="Family access" icon="chart" tone="sky">Configure sharing limits or vehicle allowances for applicable pass types.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><h2>Turn repeat visits into a digital pass</h2><p>Offer packs of visits for beaches or pools. Staff redeem eligible visits at entry, and the holder can see the remaining balance. When sharing is permitted, individual visits can be transferred under the organization&#x27;s rules.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Pools.dc.html">Explore pool solutions</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Stay in touch with passholders</h2><p>Use supported passholder messaging to share relevant updates, such as a closure, a full lot or an approaching expiration date.</p></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Wallet questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Give visitors a simpler way to arrive</h2><p>See how Yodel delivers and validates digital credentials for your organization.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5122}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Do visitors need to download Yodel?", "body": "No. Supported passes can be accessed through a browser; wallet options depend on the credential type."}, {"title": "How does Yodel discourage unauthorized sharing?", "body": "Dynamic QR codes are designed to limit screenshot reuse, and vehicle passes can be linked to license plates. Transfers follow configured rules."}, {"title": "Can visitors change a vehicle on a pass?", "body": "Yes, where the permit rules allow it."}]};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Museums</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>A better arrival for every visitor.</h1><p class="lead">Offer general admission, timed tickets and special exhibition access with Yodel. Give visitors an easy way to plan their visit and your team a clear view of entry activity.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Expansive gallery interior with visitors and a restrained ticket UI inset.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Plan the visit before the visitor arrives</h2><p>A busy gallery, a popular exhibition or a free-admission day may need controlled arrival windows. Set capacity by time slot when required, or offer untimed admission for locations where visitors can arrive freely.</p></div></section>
+<section class="sec"><div class="in"><h2>Flexible admission for different experiences</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="General admission" icon="pass" tone="green">Offer tickets for everyday visits through a branded purchasing page.</x-import><x-import component-from-global-scope="Yodel.Card" title="Timed entry and exhibitions" icon="building" tone="sun">Set capacity for arrival windows and eligible exhibition add-ons.</x-import><x-import component-from-global-scope="Yodel.Card" title="Free reservations" icon="chart" tone="sky">Use zero-price tickets for sessions where a reservation is needed without an admission charge.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div><h2>Make entry straightforward</h2><p>Deliver digital tickets before arrival and let staff validate them using a supported phone or handheld. Offer eligible parking as an additional purchase where the museum manages its own lot.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Ticketing.dc.html">Explore ticketing</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" href="MobileCashier.dc.html">Mobile Cashier</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Actual mobile credential and front-desk validation photograph.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Museum ticketing questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq4 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Make arrival part of a great museum visit</h2><p>See how Yodel could support ticket sales and entry at your attraction.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4537}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq4": [{"title": "Do all tickets have to be timed?", "body": "No. Use general admission or timed-entry tickets depending on the visit."}, {"title": "Can a free exhibition use reservations?", "body": "Yes. A reservation can be configured with a zero price."}, {"title": "Can we sell admission at the front desk?", "body": "Mobile Cashier supports on-site payment and scanning workflows."}]};
+}
+}
+</script>
+</body>
+</html>

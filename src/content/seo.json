@@ -1,0 +1,279 @@
+[
+ {
+  "num": "01",
+  "name": "Home",
+  "url": "/",
+  "title": "Parks & Recreation Ticketing Software | Yodel Pass",
+  "description": "Sell tickets, issue digital passes and manage vehicle access with Yodel. Online purchasing, Pay by Plate, mobile validation and agency-wide reporting.",
+  "schema": [
+   "Organization",
+   "WebSite",
+   "WebPage"
+  ]
+ },
+ {
+  "num": "02",
+  "name": "Products",
+  "url": "/products",
+  "title": "Digital Ticketing & Pass Management Platform | Yodel",
+  "description": "Explore Yodel's connected ticketing, vehicle passes, eligibility verification, enforcement, wallet, reporting and on-site payment tools.",
+  "schema": [
+   "CollectionPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "03",
+  "name": "Pay by Plate",
+  "url": "/products/pay-by-plate",
+  "title": "Pay by Plate Parking & Vehicle Pass Software | Yodel",
+  "description": "Replace physical vehicle permits with plate-linked passes. Sell daily or annual parking online and validate plates by phone or supported cameras.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "04",
+  "name": "Ticketing",
+  "url": "/products/ticketing",
+  "title": "Online & Timed-Entry Ticketing Software | Yodel",
+  "description": "Sell general admission, timed-entry tickets and day-use reservations. Configure capacity and add-ons, deliver digital tickets and scan at entry.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "05",
+  "name": "Discount Pass Verification",
+  "url": "/products/discount-pass-verification",
+  "title": "Pass Eligibility & Discount Verification | Yodel",
+  "description": "Move resident, senior and veteran pass applications online. Collect supporting documents, review eligibility and offer approved applicants the right pass.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "06",
+  "name": "Parking Enforcement",
+  "url": "/products/parking-enforcement",
+  "title": "LPR Parking Enforcement Software | Yodel",
+  "description": "Validate plate-linked parking passes using mobile LPR or supported cameras. Record violations with photo evidence and review activity across public lots.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "07",
+  "name": "Wallet",
+  "url": "/products/wallet",
+  "title": "Digital Ticket & Pass Wallet | Yodel",
+  "description": "Deliver digital tickets, permits and multi-visit passes with Yodel Wallet. Configure transfers and supported Apple Wallet and Google Wallet access.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "08",
+  "name": "Analytics",
+  "url": "/products/analytics",
+  "title": "Park Revenue & Visitation Analytics | Yodel",
+  "description": "Review ticket and pass sales, revenue and validation activity across locations. Give finance, operations and leadership relevant reporting views.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "09",
+  "name": "Mobile Cashier",
+  "url": "/products/mobile-cashier",
+  "title": "Mobile Ticketing Point of Sale | Yodel Mobile Cashier",
+  "description": "Sell tickets and passes at staffed entrances, take card payments, scan credentials and print receipts with Yodel Mobile Cashier on Clover Flex.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "10",
+  "name": "Chatterpillar",
+  "url": "/products/chatterpillar",
+  "title": "AI Visitor Assistant for Parks & Recreation | Chatterpillar",
+  "description": "Chatterpillar by Yodel answers visitor questions from agency information, routes unresolved requests and helps staff capture everyday operational issues.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "11",
+  "name": "Areas We Serve",
+  "url": "/areas-we-serve",
+  "title": "Ticketing Solutions for Parks & Public Venues | Yodel",
+  "description": "Find Yodel ticketing and pass management solutions for parks, beaches, public parking, fairs, pools, museums and trails.",
+  "schema": [
+   "CollectionPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "12",
+  "name": "Parks",
+  "url": "/areas-we-serve/parks",
+  "title": "Park Pass & Vehicle Permit Software | Yodel",
+  "description": "Manage annual park permits, day-use fees, timed reservations and eligibility-based passes. Collect payments online and validate access in the field.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "13",
+  "name": "Beaches",
+  "url": "/areas-we-serve/beaches",
+  "title": "Beach Pass & Parking Permit Software | Yodel",
+  "description": "Sell daily and seasonal beach passes, digital badges and parking permits. Manage resident eligibility online and validate access on arrival.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "14",
+  "name": "Parking",
+  "url": "/areas-we-serve/parking",
+  "title": "Parking Permit Management for Public Lots | Yodel",
+  "description": "Manage daily parking, annual permits and resident rates across public lots. Offer plate-linked digital passes and mobile validation with Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "15",
+  "name": "Fairs and Festivals",
+  "url": "/areas-we-serve/fairs-and-festivals",
+  "title": "Fair & Festival Ticketing Software | Yodel",
+  "description": "Sell admission, parking and event extras in one checkout. Manage capacity, validate digital tickets and support on-site sales with Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "16",
+  "name": "Pools",
+  "url": "/areas-we-serve/pools",
+  "title": "Public Pool Pass & Admission Software | Yodel",
+  "description": "Sell digital pool admission and multi-visit passes. Manage resident rates, session capacity and front-desk validation through Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "17",
+  "name": "Museums",
+  "url": "/areas-we-serve/museums",
+  "title": "Museum & Attraction Ticketing Software | Yodel",
+  "description": "Sell general admission, timed tickets and free reservations for museums and attractions. Manage capacity, add-ons and mobile entry validation.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "18",
+  "name": "Trails",
+  "url": "/areas-we-serve/trails",
+  "title": "Trailhead Fee Collection & Parking Passes | Yodel",
+  "description": "Collect day-use fees and eligible parking payments at trailheads. Offer advance purchases, QR signs and plate-linked vehicle passes with Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "19",
+  "name": "Resources",
+  "url": "/resources",
+  "title": "Resources for Parks & Recreation Teams | Yodel",
+  "description": "Explore practical guides, customer stories and webinars about digital passes, ticketing, parking and visitor services for public agencies.",
+  "schema": [
+   "CollectionPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "20",
+  "name": "Blog",
+  "url": "/blog",
+  "title": "Parks & Recreation Technology Blog | Yodel",
+  "description": "Practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services.",
+  "schema": [
+   "Blog",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "21",
+  "name": "Case Studies",
+  "url": "/resources/case-studies",
+  "title": "Digital Ticketing & Pass Case Studies | Yodel",
+  "description": "See how public agencies and venues use Yodel for digital passes, parking, admission and prepaid access, from parks to major events.",
+  "schema": [
+   "CollectionPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "22",
+  "name": "Webinars",
+  "url": "/resources/webinars",
+  "title": "Parks & Recreation Webinars | Yodel",
+  "description": "Join Yodel webinars on digital ticketing, permits, parking and AI visitor services. Explore available recordings and upcoming sessions.",
+  "schema": [
+   "CollectionPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "23",
+  "name": "Support",
+  "url": "/support",
+  "title": "Yodel Support: Passes, Tickets & Accounts | Yodel",
+  "description": "Find your Yodel pass, manage a vehicle, understand transfer rules or get help with a purchase. Support for visitors and agency staff.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "24",
+  "name": "About",
+  "url": "/about",
+  "title": "About Yodel Pass | Public Recreation Technology",
+  "description": "Learn about Yodel, a technology company helping public agencies and venues manage digital tickets, permits, vehicle access and visitor services.",
+  "schema": [
+   "AboutPage",
+   "Organization",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "25",
+  "name": "Contact",
+  "url": "/contact",
+  "title": "Contact Yodel Pass | Book a Demo",
+  "description": "Book a Yodel demo to explore ticketing, digital passes, parking and visitor services. Contact the team about your organization's requirements.",
+  "schema": [
+   "ContactPage",
+   "BreadcrumbList"
+  ]
+ }
+]

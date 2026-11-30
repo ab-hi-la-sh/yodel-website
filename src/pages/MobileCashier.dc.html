@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mobile Cashier</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Take ticketing to the point of arrival.</h1><p class="lead">Yodel Mobile Cashier brings on-site ticket sales, card payments and credential scanning together on a Clover Flex handheld. Serve visitors who arrive without a pass while keeping sales connected to your wider operation.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large actual Clover Flex device photography beside a staffed venue entrance.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Online sales and walk-up purchases belong together</h2><p>Not every visitor buys in advance. At a fair, beach booth or pool entrance, staff need a practical way to sell admission without switching between separate payment and ticketing tools. Mobile Cashier extends Yodel to staffed points of sale.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Side-by-side visitor checkout and staff device; one visual connection to admin.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>One handheld for the essentials</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Sell" icon="pass" tone="green">Issue eligible tickets or passes on site and accept card payments.</x-import><x-import component-from-global-scope="Yodel.Card" title="Scan" icon="building" tone="sun">Validate digital credentials presented by visitors.</x-import><x-import component-from-global-scope="Yodel.Card" title="Print" icon="chart" tone="sky">Provide receipts from the handheld where configured.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><h2>Where Mobile Cashier fits</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Fairs and festivals" icon="pass" tone="green" link-label="Explore Fairs and festivals" href="Fairs.dc.html">Handle walk-up admission and validation at staffed entrances.</x-import><x-import component-from-global-scope="Yodel.Card" title="Beaches and parks" icon="building" tone="sun" link-label="Explore Beaches and parks" href="Beaches.dc.html">Offer an on-site purchase option at booths and visitor centers.</x-import><x-import component-from-global-scope="Yodel.Card" title="Pools and museums" icon="chart" tone="sky" link-label="Explore Pools and museums" href="Pools.dc.html">Support front-desk sales alongside digital tickets.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Keep the operation connected</h2><p>Use the same pass types and purchasing rules across supported channels. Sales and validation activity can be reviewed alongside online transactions in Yodel reporting.</p></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Mobile Cashier questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>See the handheld workflow</h2><p>Explore on-site sales and validation as part of your Yodel setup.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5240}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Is Mobile Cashier required for scanning?", "body": "No. Supported phones can validate credentials. The handheld is useful where staff also need on-site payment and receipt functions."}, {"title": "Which device does it use?", "body": "Mobile Cashier runs on Clover Flex. Confirm device, payment and connectivity requirements for your site."}]};
+}
+}
+</script>
+</body>
+</html>

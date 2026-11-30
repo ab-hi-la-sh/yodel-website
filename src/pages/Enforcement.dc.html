@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parking Enforcement</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Parking enforcement that starts with a plate check.</h1><p class="lead">Give your team a mobile way to validate vehicle passes, identify unpaid vehicles and record violations with supporting evidence.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="PayByPlate.dc.html">Pay by Plate</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large photograph of field staff checking a public lot, with actual paid/unpaid UI inset.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Spend less time looking for physical permits</h2><p>Checking stickers and hang tags by sight becomes harder as the number of lots and permit types grows. License plate recognition connects the vehicle to its digital pass record, so staff can confirm whether a pass is valid and follow the agency&#x27;s enforcement policy.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Split photo of a traditional windshield check and mobile validation.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Mobile or fixed-camera validation</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="Mobile LPR" icon="pass" tone="green">Staff use a supported phone camera or handheld to read a plate and check its status while moving through a lot.</x-import><x-import component-from-global-scope="Yodel.Card" title="Fixed ALPR" icon="building" tone="sun">Compatible automatic license plate recognition cameras can check plates at entrances. Configuration and integration are assessed for each site.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Three UI states for paid, unpaid and recorded violation; mask all personal data.</p></div></div><div><h2>Record the facts. Apply your policy.</h2><p>A valid plate shows the associated pass type. When no valid pass is found, staff can record a violation, leave a reminder where appropriate or take no action under the agency&#x27;s policy.</p><p>Violation records capture supporting details such as a vehicle photo, license plate, time and staff identifier.</p></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>A clearer picture of enforcement activity</h2><p>Review unpaid vehicles and violation activity by location. Supervisors can use these records to understand recurring issues and plan staff coverage. Supported exports can transfer records into an existing citation workflow without moving collections or appeals into Yodel.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Analytics.dc.html">Explore analytics</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large report screenshot with location filter and repeat-plate report.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Enforcement questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>See the field workflow</h2><p>Explore mobile plate validation, violation recording and reporting for your parking operation.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5663}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "What is LPR?", "body": "License plate recognition reads a plate from an image or camera and checks it against vehicle pass records. ALPR refers to automated plate reading."}, {"title": "Does an unpaid plate automatically create a citation?", "body": "No. The agency determines how staff respond to a plate check."}, {"title": "Can we keep our citation system?", "body": "Supported violation exports can feed an existing process. Confirm the required format and destination with Yodel."}]};
+}
+}
+</script>
+</body>
+</html>

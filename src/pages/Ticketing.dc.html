@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ticketing</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Ticketing that works from the first sale to the last arrival.</h1><p class="lead">Sell admission, timed-entry tickets and day-use reservations through a branded online experience, with digital delivery and mobile validation for your team.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large destination image and actual branded checkout showing dates and ticket types.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Make buying a ticket the easy part</h2><p>Visitors shouldn&#x27;t need a separate app or another marketplace to plan a day out. Link to your branded Yodel Portal from your website or a QR sign. Visitors select their tickets, add extras and pay through a browser.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Split checkout sequence; prioritize large, legible screens.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Sell the right ticket for every visit</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="General admission" icon="pass" tone="green">Offer entry without requiring visitors to choose a time slot.</x-import><x-import component-from-global-scope="Yodel.Card" title="Timed entry" icon="building" tone="sun">Set capacity by date or arrival window and stop sales when a slot fills.</x-import><x-import component-from-global-scope="Yodel.Card" title="Day-use reservations" icon="chart" tone="sky">Manage paid or free reservations when limited space makes advance planning important.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Wide order-summary screenshot showing extras alongside tickets.</p></div></div><div><h2>More than admission</h2><p>Bring parking, cooler passes or ride credits into the same order where appropriate. Visitors can purchase the items they need in one checkout and keep their digital credentials together.</p></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>Keep the line moving</h2><p>Staff scan digital QR tickets using a supported mobile device or Clover Flex. Dynamic QR codes are designed to prevent captured screenshots from being reused, while configurable transfer rules allow legitimate sharing when the organization permits it.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Wallet.dc.html">Explore the wallet</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" href="MobileCashier.dc.html">On-site sales</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Pair a live ticket screen with a photo of staff scanning at a gate.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Capacity settings and a sales-by-slot view. Use real screenshots, not invented dashboard numbers.</p></div></div><div><h2>Manage busy days before they arrive</h2><p>Set availability in advance, monitor sales and adjust your configuration as needed. Free reservations can use the same ticketing workflow, giving operators a way to manage access even when there is no admission charge.</p></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Ticketing questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq6 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>See your visitor journey on Yodel</h2><p>Explore how advance sales, ticket delivery and entry validation work together for your venue.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6480}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq6": [{"title": "Can we sell both timed and untimed tickets?", "body": "Yes. Choose the ticket type and capacity rules that fit each event or location."}, {"title": "Can visitors transfer tickets?", "body": "Where enabled, the visitor transfers the ticket through a link under the rules you set."}, {"title": "Can staff sell tickets on site?", "body": "Yes. Mobile Cashier supports staffed, handheld payment and validation workflows."}]};
+}
+}
+</script>
+</body>
+</html>

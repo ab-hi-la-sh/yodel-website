@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blog</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>The Yodel blog</h1><p class="lead">Practical perspectives on visitor access, park operations and the technology behind better-run public spaces.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Editorial header with a featured article image; minimal intro copy.</p></div></div></div></section>
+<section class="sec raised tight"><div class="in"><h2>Browse by topic</h2><div class="marks"><span class="mark">Ticketing and passes</span><span class="mark">Parking and enforcement</span><span class="mark">Parks and beaches</span><span class="mark">Eligibility programs</span><span class="mark">Visitor services</span><span class="mark">Procurement</span></div></div></section>
+<section class="sec"><div class="in"><h2>Featured articles</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="How to modernize a public parking permit program" icon="pass" tone="green">Compare physical credentials, plate-based permits and payment options before choosing a new setup.</x-import><x-import component-from-global-scope="Yodel.Card" title="How to verify residency for beach and park passes" icon="building" tone="sun">Plan document requirements, review workflows and applicant communications.</x-import><x-import component-from-global-scope="Yodel.Card" title="Digital beach badges: a guide for coastal municipalities" icon="chart" tone="sky">Explore what changes before the season, at the access point and in the permit office.</x-import><x-import component-from-global-scope="Yodel.Card" title="Replacing honor boxes with digital fee collection" icon="pass" tone="green">Consider connectivity, payment alternatives, signage and staff validation before changing your process.</x-import><x-import component-from-global-scope="Yodel.Card" title="Managing capacity with day-use reservations" icon="building" tone="sun">Understand when advance booking helps and how to configure arrival windows.</x-import><x-import component-from-global-scope="Yodel.Card" title="Mobile LPR and fixed ALPR: what operators need to know" icon="chart" tone="sky">Compare field workflows, camera integrations and questions about plate data.</x-import><x-import component-from-global-scope="Yodel.Card" title="A procurement checklist for park pass software" icon="pass" tone="green">Identify the requirements your operations, finance, IT and procurement teams should evaluate.</x-import><x-import component-from-global-scope="Yodel.Card" title="AI visitor assistants for parks and recreation" icon="building" tone="sun">Explore routine enquiries, agency knowledge sources and routing to human support.</x-import><x-import component-from-global-scope="Yodel.Card" title="Digital pool punch cards and multi-visit passes" icon="chart" tone="sky">Consider pricing, sharing rules and front-desk validation.</x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Keep exploring</h2><p>Explore examples from agencies that have put digital access into practice, or join an upcoming Yodel webinar.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="CaseStudies.dc.html">Customer stories</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="Webinars.dc.html">Webinars</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3483}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

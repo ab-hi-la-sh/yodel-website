@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Parking</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>A simpler way to manage public parking.</h1><p class="lead">Offer daily parking, annual permits and eligibility-based rates across your lots, with digital purchasing and plate-based validation that fit your existing operation.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="PayByPlate.dc.html">Explore Pay by Plate</x-import></div></div><div class="media"><img class="photo" src="/_blob/cd8f455dc626834dcfb16fbe6db23671" alt="Parking area at a park entrance"></div></div></section>
+<section class="sec raised"><div class="in"><h2>Different lots need different approaches</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Open public lots" icon="pass" tone="green">Collect daily parking payments online or through QR signs where connectivity allows.</x-import><x-import component-from-global-scope="Yodel.Card" title="Staffed or gated entrances" icon="building" tone="sun">Combine digital purchasing with on-site sales and supported entry integrations.</x-import><x-import component-from-global-scope="Yodel.Card" title="Seasonal and event parking" icon="chart" tone="sky">Configure permit types, dates and lot-specific access for peak demand.</x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>Manage a permit program, not a pile of paperwork</h2><p>Digital permits reduce the need to print and distribute physical credentials. Set vehicle allowances, eligible rates and validity periods for each permit type. Visitors manage eligible vehicle changes within the rules you establish.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="DiscountPass.dc.html">Explore permit verification</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Actual permit settings screenshot and physical hang tag comparison.</p></div></div></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Operational photo with restrained LPR UI inset.</p></div></div><div><h2>Validation and enforcement in the field</h2><p>Staff check plates with a supported phone, and compatible cameras can assist with entry-point validation. When a vehicle has no valid pass, staff can document a violation and follow your enforcement policy.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Enforcement.dc.html">Explore parking enforcement</x-import></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>Parking at the Belmont Stakes</h2><p>For the 2024 Belmont Stakes at Saratoga, Yodel helped digitize parking passes and staff credentials. Lot managers could monitor parking activity as the event progressed, replacing a process that relied heavily on printed credentials.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="CaseStudies.dc.html">Read customer stories</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Approved event parking photo; do not imply admission was handled.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Parking questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Find the right setup for your lots</h2><p>Discuss daily parking, permit programs and validation options with the Yodel team.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5663}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Do all lots need gates?", "body": "No. QR payment and phone-based validation can work in open lots with appropriate connectivity and operating procedures."}, {"title": "Can we offer multiple parking rates?", "body": "Yes. Configure eligible pass types and prices according to your rules."}, {"title": "How is this different from a consumer parking app?", "body": "Yodel provides an organization-branded purchasing and management workflow, with your permit rules and reporting."}]};
+}
+}
+</script>
+</body>
+</html>

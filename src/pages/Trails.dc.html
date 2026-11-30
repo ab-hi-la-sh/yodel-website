@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trails</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Make trailhead fees easier to collect.</h1><p class="lead">Yodel helps recreation operators offer digital day-use fees and vehicle passes at trailheads, including sites that do not have a staffed payment booth.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><img class="photo" src="/_blob/3dd3186f1546a1e57fc68a7c5443708d" alt="Lakeside trail in daylight"></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>A payment option beyond the fee box</h2><p>Unstaffed sites can make fee collection and reconciliation difficult. Visitors can buy a pass ahead of their trip, or scan a QR sign and pay where they have internet access. Eligible vehicle passes can be linked to a license plate for field validation.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Side-by-side photo of traditional fee collection and QR sign; no implication all cash options must disappear.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><h2>Fit the fee to the site</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Day-use fees" icon="pass" tone="green">Offer a single-day payment for eligible recreation access.</x-import><x-import component-from-global-scope="Yodel.Card" title="Vehicle passes" icon="building" tone="sun">Recognize annual or daily plate-linked passes across participating sites.</x-import><x-import component-from-global-scope="Yodel.Card" title="Donations" icon="chart" tone="sky">Where configured, offer a suggested contribution or donation alongside fee options.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Panoramic image with a small multi-site reporting view.</p></div></div><div><h2>Connect remote sites to your wider operation</h2><p>Whether a trailhead operates on its own or belongs to a larger park system, discuss pass rules, connectivity and validation needs before setup. Where sites share a pass program, their sales and activity can be reviewed together.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Parks.dc.html">Explore parks</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" href="PayByPlate.dc.html">Pay by Plate</x-import></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Trailhead questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq4 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Explore digital fee collection for your trailheads</h2><p>Talk through your locations, fee program and connectivity requirements.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4846}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq4": [{"title": "Can visitors buy at a trailhead without a signal?", "body": "Not through an online QR checkout. Encourage advance purchases and discuss alternative payment arrangements for sites without coverage."}, {"title": "Can a ranger validate vehicle passes?", "body": "Supported mobile plate checks can be used in the field. Confirm offline support for your deployment."}, {"title": "Can we accept donations?", "body": "Discuss available donation and fee configurations with Yodel."}]};
+}
+}
+</script>
+</body>
+</html>

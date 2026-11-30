@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chatterpillar</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Give visitors answers. Give your team time back.</h1><p class="lead">Chatterpillar by Yodel is an AI visitor assistant for parks, recreation agencies and municipalities. It uses your organization&#x27;s information to answer common questions and routes requests that need a human response.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Wide recreation setting paired with an authentic assistant conversation about hours or park rules.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>A question shouldn&#x27;t always become a phone call</h2><p>Visitors want to know when a park opens, whether dogs are allowed, where to buy a pass or what happens when a facility closes. The answers may already exist on your website or in a handbook, but finding them can still take time. Chatterpillar makes that information easier to access.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Editorial photo of a busy visitor information desk; small stack of typical enquiries.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Diagram from approved source materials to assistant; avoid claiming perfect accuracy.</p></div></div><div><h2>Start with your own information</h2><p>Build a knowledge base from agency documents and website content. Configure the assistant&#x27;s behavior and how closely it should stay within the supplied information. Visitors can access it through a website embed or a standalone page linked from a QR sign.</p></div></div></div></section>
+<section class="sec soft"><div class="in"><div class="split top"><div><h2>When a question needs a person</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq3 }}"></x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>Useful beyond the office</h2><p>Deploy an assistant at a park entrance, facility or trailhead where visitors need information on the spot. Keep agency guidance consistent across supported channels; visitors need connectivity to use the assistant.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large on-site photograph with QR signage and a small mobile assistant view.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Chatterpillar questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Make visitor information easier to find</h2><p>See how Chatterpillar could answer questions and route requests for your agency.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="Webinars.dc.html">Explore webinars</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5522}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq3": [{"title": "Answer routine enquiries", "body": "Surface relevant information from the agency knowledge base."}, {"title": "Route unresolved requests", "body": "Send questions that need further attention to the appropriate human-support workflow."}, {"title": "Capture everyday issues", "body": "Record matters such as a damaged bench or a full bin as assignable tasks where configured, rather than losing them in an inbox."}], "faq5": [{"title": "Where does the assistant get its answers?", "body": "From the knowledge sources you select, including documents and website content, with behavior controlled through configuration."}, {"title": "Does it replace our support team?", "body": "No. It can handle routine questions and route matters that require staff judgment."}, {"title": "Can we use it on our existing website?", "body": "Yes. Website embedding and standalone deployment are supported."}]};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Beaches</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Make beach season easier to run.</h1><p class="lead">Sell daily and seasonal beach passes, manage resident eligibility and issue parking permits through Yodel. Visitors can buy before they arrive, and your team can focus on welcoming them.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><img class="photo" src="/_blob/ed128991f561552a22fccc500121e7ef" alt="Public beach on a clear day"></div></div></section>
+<section class="sec raised"><div class="in"><h2>Get ready before opening day</h2><p>Beach season starts at the permit desk well before the first weekend. Resident applications, seasonal passes and parking rules all need to be ready for a surge in demand. Yodel brings those programs into a connected purchasing and validation experience.</p></div></section>
+<section class="sec"><div class="in"><h2>Beach badges, tags and parking permits</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Walk-on admission" icon="pass" tone="green">Sell daily, weekly or seasonal beach passes and scan them at the access point.</x-import><x-import component-from-global-scope="Yodel.Card" title="Vehicle permits" icon="building" tone="sun" link-label="Explore Vehicle permits" href="PayByPlate.dc.html">Link eligible parking permits to a license plate, with mobile checks in the lot.</x-import><x-import component-from-global-scope="Yodel.Card" title="Multi-visit packs" icon="chart" tone="sky" link-label="Explore Multi-visit packs" href="Wallet.dc.html">Offer multiple visits in one purchase, with configurable sharing rules.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div><h2>Resident rates without the paper chase</h2><p>Let residents submit proof of address and other required documents online. Staff review eligibility before the applicable rate is offered, giving applicants a clearer process before the season begins.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="DiscountPass.dc.html">Explore Discount Pass Verification</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large applicant view alongside a staff review screen.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Photo of real staff validation at a beach entrance; separate walk-up sales inset.</p></div></div><div><h2>Keep access points moving</h2><p>Advance purchases reduce the work required at each entrance. Staff can validate digital passes with a supported phone, while Mobile Cashier provides an on-site sales option where a booth is staffed.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="MobileCashier.dc.html">Explore Mobile Cashier</x-import></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div><h2>Digital passes in Long Beach, New York</h2><p>Long Beach began offering digital beach passes in 2021, replacing plastic passes with a phone-based option. Visitors can buy from a link or QR sign, and qualifying pass applications are reviewed online.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="CaseStudies.dc.html">Explore customer stories</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Customer story with approved beach photography.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Beach pass questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq6 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Prepare for your next beach season</h2><p>See how seasonal sales, resident verification and beach access could work together for your municipality.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6171}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq6": [{"title": "Can we sell both physical and digital passes?", "body": "Discuss your existing badge program and how physical and digital workflows can operate together."}, {"title": "Can residents and non-residents pay different rates?", "body": "Yes. Configure eligibility requirements and applicable prices for your program."}, {"title": "Can we prevent screenshot sharing?", "body": "Dynamic QR credentials are designed to prevent captured codes from being reused; legitimate transfers follow the agency\u0027s rules."}]};
+}
+}
+</script>
+</body>
+</html>

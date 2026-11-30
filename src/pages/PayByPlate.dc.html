@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pay by Plate</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>The license plate is the pass.</h1><p class="lead">Yodel Pay by Plate connects parking payments and vehicle permits to a license plate. No physical credential to display, and no dedicated scanning hardware required for supported phone-based checks.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="Enforcement.dc.html">Explore parking enforcement</x-import></div></div><div class="media"><img class="photo" src="/_blob/cd8f455dc626834dcfb16fbe6db23671" alt="Vehicles parked at a park entrance"></div></div></section>
+<section class="sec raised"><div class="in"><h2>Leave physical permits behind</h2><p>Printing, distributing and replacing permits adds work to every season. Manual checks can also be difficult to coordinate across busy or unstaffed locations. With Pay by Plate, eligible passes are linked to the vehicle itself, giving operators a digital record of purchase and validity.</p></div></section>
+<section class="sec"><div class="in"><h2>From arrival to validation</h2><div class="journey" aria-hidden="true"></div><div class="cards c3" style="margin-top: 0"><div class="step"><div class="num">01</div><h3>01 Purchase</h3><p>Visitors buy ahead or scan a QR sign where connectivity is available.</p></div><div class="step"><div class="num">02</div><h3>02 Register</h3><p>They enter their plate number and pay using a supported payment method, including Apple Pay or Google Pay where available.</p></div><div class="step"><div class="num">03</div><h3>03 Validate</h3><p>Staff scan the license plate to see whether the vehicle has a valid pass. Annual and seasonal passholders can park without displaying a physical permit.</p></div></div></div></section>
+<section class="sec soft"><div class="in"><h2>A model for different locations</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Daily parking" icon="pass" tone="green">Collect parking or entrance fees at open lots or staffed entrances.</x-import><x-import component-from-global-scope="Yodel.Card" title="Annual and seasonal permits" icon="building" tone="sun">Issue digital permits once and let staff validate them throughout the season.</x-import><x-import component-from-global-scope="Yodel.Card" title="Camera-assisted entry" icon="chart" tone="sky">Where compatible ALPR infrastructure is available, check arriving plates automatically. Integration requirements vary by site.</x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>Your passes, your rules</h2><p>Decide how many vehicles a pass covers and whether visitors can update a plate. Where resident or other eligibility requirements apply, connect the purchase to a review process before the qualifying rate is offered.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="DiscountPass.dc.html">Explore eligibility verification</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Split section with a permit settings screenshot.</p></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Show paid/unpaid status and an example violation record, not an unconfirmed citation printing screen.</p></div></div><div><h2>When a vehicle is not paid</h2><p>An unpaid plate is a prompt for action, not an automatic citation. Staff can record a violation or follow the agency&#x27;s policy for reminders and exceptions. Supporting evidence can be retained in the violation record.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Enforcement.dc.html">Explore parking enforcement</x-import></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split top"><div><h2>Questions about Pay by Plate</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq6 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>See plate-based access in action</h2><p>Walk through a vehicle pass purchase and a plate check using your own parking or permit scenario.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6068}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq6": [{"title": "What if a visitor changes vehicles?", "body": "Where agency rules allow it, the passholder can update the plate in their account."}, {"title": "Can we use existing gates or cameras?", "body": "Discuss compatibility and integration requirements with Yodel before rollout."}, {"title": "What if a site has no signal?", "body": "Encourage advance purchases. On-site QR purchasing requires connectivity; confirm offline validation support for your deployment."}]};
+}
+}
+</script>
+</body>
+</html>

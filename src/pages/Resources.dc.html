@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resources</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Ideas for better-run public spaces.</h1><p class="lead">Explore practical guides, customer stories and conversations with people working in parks, recreation and public venues.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="CaseStudies.dc.html">Browse customer stories</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Editorial introduction with a single large park operations photograph.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Learn from real operations</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Guides and articles" icon="pass" tone="green" link-label="Explore Guides and articles" href="Blog.dc.html">Explore ticketing, permit programs, parking operations and visitor services.</x-import><x-import component-from-global-scope="Yodel.Card" title="Customer stories" icon="building" tone="sun" link-label="Explore Customer stories" href="CaseStudies.dc.html">See how agencies have introduced digital passes and changed the way they manage access.</x-import><x-import component-from-global-scope="Yodel.Card" title="Webinars" icon="chart" tone="sky" link-label="Explore Webinars" href="Webinars.dc.html">Join conversations with agency teams and watch available recordings.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Featured reading</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Moving public parking beyond physical permits" icon="pass" tone="green">A practical look at plate-linked passes, purchase options and field validation.</x-import><x-import component-from-global-scope="Yodel.Card" title="Alaska DOT&amp;PF: Bringing tunnel sales online" icon="building" tone="sun">How a toll facility introduced prepaid digital trips alongside on-site validation.</x-import><x-import component-from-global-scope="Yodel.Card" title="AI in parks and recreation" icon="chart" tone="sky">Explore how visitor assistants can help make agency information easier to find.</x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Already using Yodel?</h2><p>Need help with a purchase, a pass or your account? Visit Yodel Support or sign in to the portal.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Support.dc.html">Get support</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" size="lg" href="https://yodelportal.com">Open Yodel Portal</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3354}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

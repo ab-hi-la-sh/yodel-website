@@ -1,0 +1,11 @@
+{
+  "name": "yodel-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs 4321",
+    "seo": "python3 src/content/extract-seo.py"
+  },
+  "engines": { "node": ">=20" }
+}

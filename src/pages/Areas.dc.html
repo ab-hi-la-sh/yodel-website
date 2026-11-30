@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Areas We Serve</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>Different places. A simpler way to welcome people.</h1><p class="lead">Every destination operates a little differently. Yodel brings ticketing, digital passes and access validation together, with workflows that reflect how each location is managed.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><img class="photo" src="/_blob/5523e12c7b5c0e5abe27f0c472e3d791" alt="Wide view of a lakeside recreation area"></div></div></section>
+<section class="sec raised"><div class="in"><h2>Explore solutions by destination</h2><div class="cards c4"><x-import component-from-global-scope="Yodel.Card" title="Parks" icon="pass" tone="green" link-label="Explore Parks" href="Parks.dc.html">Manage vehicle entry, annual permits, day-use reservations and fee collection across your park system.</x-import><x-import component-from-global-scope="Yodel.Card" title="Beaches" icon="building" tone="sun" link-label="Explore Beaches" href="Beaches.dc.html">Bring beach badges, resident eligibility and seasonal parking permits online.</x-import><x-import component-from-global-scope="Yodel.Card" title="Parking" icon="chart" tone="sky" link-label="Explore Parking" href="Parking.dc.html">Sell daily parking and long-term permits, then validate them by license plate.</x-import><x-import component-from-global-scope="Yodel.Card" title="Fairs and festivals" icon="pass" tone="green" link-label="Explore Fairs and festivals" href="Fairs.dc.html">Connect admission, parking, event extras and walk-up sales.</x-import><x-import component-from-global-scope="Yodel.Card" title="Pools" icon="building" tone="sun" link-label="Explore Pools" href="Pools.dc.html">Manage admission, multi-visit packs and capacity at public swimming facilities.</x-import><x-import component-from-global-scope="Yodel.Card" title="Museums" icon="chart" tone="sky" link-label="Explore Museums" href="Museums.dc.html">Offer general admission, timed tickets and free reservations.</x-import><x-import component-from-global-scope="Yodel.Card" title="Trails" icon="pass" tone="green" link-label="Explore Trails" href="Trails.dc.html">Collect day-use fees and manage parking at trailheads and remote sites.</x-import></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div><h2>One view across your locations</h2><p>Manage the rules at each site while giving your central team access to relevant sales and validation reports. Whether you operate one beach or a statewide park system, the visitor experience and staff workflows can reflect local requirements.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Analytics.dc.html">Explore analytics</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Large location-report screenshot beside a quiet text block.</p></div></div></div></div></section>
+<section class="sec soft"><div class="in"><h2>Public agencies using Yodel</h2><p>State parks, coastal municipalities, lake recreation districts and public infrastructure operators use Yodel for different kinds of access.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="CaseStudies.dc.html">Explore customer stories</x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Let&#x27;s talk about your location</h2><p>If you sell tickets, permits or passes, we can discuss how Yodel would fit your operation.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4265}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Products</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>One platform. From purchase to entry.</h1><p class="lead">Sell tickets and passes, manage the rules behind them, and give your teams the tools to validate access and track every transaction.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Text-led introduction with an expansive composite of real visitor, staff and admin interfaces.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><h2>Two ways to manage access</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="Pay by Plate" icon="pass" tone="green" link-label="Explore Pay by Plate" href="PayByPlate.dc.html">Make the license plate the vehicle pass. Sell parking and vehicle permits online, then validate them through mobile plate checks or supported camera integrations.</x-import><x-import component-from-global-scope="Yodel.Card" title="Ticketing" icon="building" tone="sun" link-label="Explore Ticketing" href="Ticketing.dc.html">Manage general admission, timed entry and day-use reservations. Offer add-ons and deliver digital tickets ready for validation.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>The tools behind every visit</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="Discount Pass Verification" icon="pass" tone="green" link-label="Explore Discount Pass Verification" href="DiscountPass.dc.html">Review eligibility applications and issue qualifying passes through an online workflow.</x-import><x-import component-from-global-scope="Yodel.Card" title="Parking Enforcement" icon="building" tone="sun" link-label="Explore Parking Enforcement" href="Enforcement.dc.html">Identify unpaid vehicles and document violations with supporting evidence.</x-import><x-import component-from-global-scope="Yodel.Card" title="Wallet" icon="chart" tone="sky" link-label="Explore Wallet" href="Wallet.dc.html">Deliver and manage digital credentials, transfers and multi-visit packs.</x-import><x-import component-from-global-scope="Yodel.Card" title="Analytics" icon="pass" tone="green" link-label="Explore Analytics" href="Analytics.dc.html">See revenue, sales and validation activity across your locations.</x-import></div></div></section>
+<section class="sec soft"><div class="in"><h2>From online sales to the front desk</h2><div class="cards c2"><x-import component-from-global-scope="Yodel.Card" title="Mobile Cashier" icon="pass" tone="green" link-label="Explore Mobile Cashier" href="MobileCashier.dc.html">Accept on-site payments and scan passes with a Clover Flex handheld.</x-import><x-import component-from-global-scope="Yodel.Card" title="Chatterpillar" icon="building" tone="sun" link-label="Explore Chatterpillar" href="Chatterpillar.dc.html">Help visitors find answers and route unresolved questions or operational issues to staff.</x-import></div></div></section>
+<section class="sec"><div class="in"><h2>Connected from the start</h2><div class="journey" aria-hidden="true"></div><div class="cards c4" style="margin-top: 0"><div class="step"><div class="num">01</div><h3>Configure</h3><p>Define pass types, prices, eligibility and access rules.</p></div><div class="step"><div class="num">02</div><h3>Sell</h3><p>Offer online purchases, QR payment and supported on-site sales.</p></div><div class="step"><div class="num">03</div><h3>Validate</h3><p>Check tickets or vehicle permits at entry or in the field.</p></div><div class="step"><div class="num">04</div><h3>Report</h3><p>Review transactions and validation activity in one admin environment.</p></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Start with what your organization needs</h2><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" href="Contact.dc.html">Book a demo</x-import></div></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5043}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Do we need every product?", "body": "No. Start with the capabilities relevant to your operation and discuss additional needs as you expand."}, {"title": "Can Yodel coexist with other systems?", "body": "Yes. A separate camping reservation system, for example, can continue to operate alongside Yodel\u0027s day-use and pass workflows."}]};
+}
+}
+</script>
+</body>
+</html>

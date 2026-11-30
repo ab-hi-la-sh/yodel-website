@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fairs and Festivals</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./yodel-tokens.css">
+<link rel="stylesheet" href="ds/yodel/components/bundle.css">
+<link rel="stylesheet" href="./site.css">
+<script src="ds/yodel/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="y">
+<dc-import name="Header" hint-size="100%,110px"></dc-import>
+<main>
+<section class="sec"><div class="in split"><div><h1>A great event starts before the gates open.</h1><p class="lead">Yodel fair and festival ticketing software connects admission, parking, add-ons and on-site sales, giving visitors a straightforward way to buy and event teams a practical way to manage arrivals.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div><div class="media"><img class="photo" src="/_blob/8e0bc3eb73f0d33fd4e4220b7a4a84a9" alt="Festival grounds in the evening"></div></div></section>
+<section class="sec raised"><div class="in"><h2>Everything a visitor needs in one order</h2><p>A family planning a day at the fair may need more than admission. Offer eligible parking passes, ride credits and other extras in the same purchase, delivered as digital credentials for the visitor to use throughout the event.</p></div></section>
+<section class="sec"><div class="in"><h2>Be ready for your busiest day</h2><div class="cards c3"><x-import component-from-global-scope="Yodel.Card" title="Manage demand" icon="pass" tone="green">Sell by date or time slot and set limits where capacity matters.</x-import><x-import component-from-global-scope="Yodel.Card" title="Validate tickets" icon="building" tone="sun">Scan dynamic QR credentials with supported mobile devices; captured screenshots are designed not to remain valid.</x-import><x-import component-from-global-scope="Yodel.Card" title="Support walk-up sales" icon="chart" tone="sky">Use Mobile Cashier for staffed sales and scanning at the entrance.</x-import></div><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="Ticketing.dc.html">Explore ticketing</x-import><x-import component-from-global-scope="Yodel.Button" variant="outline" href="MobileCashier.dc.html">Mobile Cashier</x-import></div></div></section>
+<section class="sec soft"><div class="in"><div class="split"><div><h2>Keep parking and entry organized</h2><p>Issue parking and admission as distinct credentials within the visitor&#x27;s order. For eligible parking programs, use plate-linked permits; for QR-based event credentials, scan the pass at the appropriate entry point. Monitor recorded activity by gate or lot where configured.</p></div><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Panoramic event site image and separate parking/admission validation flow.</p></div></div></div></div></section>
+<section class="sec"><div class="in"><div class="split"><div class="media"><div class="frame"><div class="screen"></div><p>Asset to supply. Customer evidence with real Belmont Stakes parking imagery.</p></div></div><div><h2>Large-event credentials in practice</h2><p>The 2024 Belmont Stakes used Yodel for parking credentials and staff badges at Saratoga. Digital distribution and handheld validation helped replace printed parking hang tags and separate credential workflows.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="outline" href="CaseStudies.dc.html">Explore customer stories</x-import></div></div></div></div></section>
+<section class="sec raised"><div class="in"><div class="split top"><div><h2>Event ticketing questions</h2></div><x-import component-from-global-scope="Yodel.Accordion" items="{{ faq5 }}"></x-import></div></div></section>
+<section class="sec forest"><div class="in"><h2>Plan your next event with Yodel</h2><p>See how your admission, parking and walk-up sales could fit together.</p><div class="row"><x-import component-from-global-scope="Yodel.Button" variant="primary" size="lg" href="Contact.dc.html">Book a demo</x-import></div></div></section>
+</main>
+<dc-import name="Footer" hint-size="100%,560px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5431}}'>
+class Component extends DCLogic {
+renderVals() {
+return {"faq5": [{"title": "Can tickets and parking be purchased together?", "body": "Yes. Eligible add-ons can be offered in the same order."}, {"title": "What if the fairground has poor connectivity?", "body": "Discuss supported offline validation and synchronization before the event. On-site purchases require the relevant payment connectivity."}, {"title": "Can we sell tickets at the gate?", "body": "Yes. Mobile Cashier supports staffed on-site sales and validation."}]};
+}
+}
+</script>
+</body>
+</html>
