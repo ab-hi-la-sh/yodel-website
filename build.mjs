@@ -16,8 +16,12 @@
 // Usage: node build.mjs        (SITE_ENV=production for the live build)
 
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+// Version stamp for the stylesheet and script links. Netlify caches /assets/* for a week,
+// so each change to the CSS or JS gets a new ?v= and browsers fetch the fresh copy.
+const VER = (() => { const h = crypto.createHash('sha1'); for (const f of ['assets/css/tokens.css', 'assets/css/yodel-components.css', 'assets/css/site.css', 'assets/js/site.js']) h.update(fs.readFileSync(new URL(f, import.meta.url))); return h.digest('hex').slice(0, 10); })();
 import { PHOTOS, ALT, FRAMES, HERO, AREA_PHOTO, SECTION_PHOTO } from './src/visuals.mjs';
 import { panel, phone, browser, handheld, screens } from './src/mocks.mjs';
 import { iconFor } from './src/icons.mjs';
@@ -739,9 +743,9 @@ function page(file, main) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/yodel.css">
+<link rel="stylesheet" href="/assets/css/yodel.css?v=${VER}">
 <script type="application/ld+json">${jsonLd(file)}</script>
-<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/site.js?v=${VER}" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="chalk-rough" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.3" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".8 .4" numOctaves="2" seed="11" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -.25" result="grain"/><feComposite in="d" in2="grain" operator="in" result="chalk"/><feGaussianBlur in="chalk" stdDeviation=".7" result="dust"/><feComponentTransfer in="dust" result="dust2"><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode in="dust2"/><feMergeNode in="chalk"/></feMerge></filter></svg>
