@@ -48,8 +48,8 @@
   "num": "05",
   "name": "Discount Pass Verification",
   "url": "/products/discount-pass-verification",
-  "title": "Pass Eligibility & Discount Verification | Yodel",
-  "description": "Move resident, senior and veteran pass applications online. Collect supporting documents, review eligibility and offer approved applicants the right pass.",
+  "title": "Discount Pass & Eligibility Verification Software | Yodel",
+  "description": "Move resident, senior and veteran pass applications online. Collect documents, review eligibility and offer approved visitors the right digital pass.",
   "schema": [
    "WebPage",
    "BreadcrumbList"

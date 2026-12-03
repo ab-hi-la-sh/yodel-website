@@ -1030,3 +1030,76 @@
     // The dashboard is hidden from screen readers; its chips stay pointer-only.
   }
 })();
+
+// Discount Pass Verification page (src/discountpass.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.dv-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+
+  // Hero: the phone uploads the second document, submits, and the application lands in the queue.
+  var hero = document.querySelector('[data-dv-hero]');
+  if (hero) {
+    var happ = hero.querySelector('[data-dv-up]'), hs = 5;
+    var hset = function () { var s = Math.min(hs, 3); hero.setAttribute('data-s', s); if (happ) happ.setAttribute('data-s', s); };
+    if (!reduce) { hset(); loop(hero, 1300, function () { hs = (hs + 1) % 6; hset(); }); }
+  }
+  // Other application phones: the upload runs on its own.
+  each(document.querySelectorAll('[data-dv-up]'), function (a) {
+    if (hero && hero.contains(a)) return;
+    var s = 3;
+    loop(a, 1300, function () { s = (s + 1) % 5; a.setAttribute('data-s', Math.min(s, 3)); });
+  });
+
+  // 03 Workflow: the stage shows the chosen step; it walks the steps until one is chosen.
+  var flow = document.querySelector('[data-dv-flow]');
+  if (flow) {
+    var ws = flow.querySelectorAll('.dv-wf'), sts = flow.querySelectorAll('.dv-st'), fi = 0;
+    var fset = function (i) {
+      fi = i;
+      each(ws, function (w, j) { w.classList.toggle('on', j === i); w.querySelector('.dv-wf-b').setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      each(sts, function (x, j) { x.classList.toggle('on', j === i); });
+    };
+    var fstop = loop(flow, 3600, function () { fset((fi + 1) % ws.length); });
+    each(ws, function (w, j) { w.querySelector('.dv-wf-b').addEventListener('click', function () { fstop(); fset(j); }); });
+  }
+
+  // 05 Review: each action updates Dana's row in the queue and shows its outcome.
+  var rev = document.querySelector('[data-dv-rev]');
+  if (rev) {
+    var pill = rev.querySelector('[data-dv-row] .dv-pill'), acts = ['ok', 'wait', 'no'], ai = 0;
+    var labels = { ok: ['ok', 'Approved'], wait: ['wait', 'Waiting for applicant'], no: ['no', 'Rejected'] };
+    var aset = function (k) {
+      ai = acts.indexOf(k); rev.setAttribute('data-a', k);
+      if (pill) { pill.className = 'dv-pill dv-pill-' + labels[k][0]; pill.textContent = labels[k][1]; }
+    };
+    aset('ok');
+    var astop = loop(rev, 3400, function () { aset(acts[(ai + 1) % 3]); });
+    each(rev.querySelectorAll('.dv-act[data-a], .dv-notes li[data-a]'), function (b) {
+      b.style.cursor = 'pointer';
+      b.addEventListener('click', function () { astop(); aset(b.getAttribute('data-a')); });
+    });
+  }
+
+  // 06 Applicant: the front sample email changes in turn, or by the labels under the stack.
+  var mail = document.querySelector('[data-dv-mail]');
+  if (mail) {
+    var ml = mail.querySelectorAll('.dv-ml'), dots = mail.querySelectorAll('.dv-ap-dots span'), mi = 2;
+    var mset = function (i) {
+      mi = i;
+      each(ml, function (m, j) { m.classList.toggle('front', j === i); m.setAttribute('data-p', (j - i + 2 + ml.length * 2) % ml.length); });
+      each(dots, function (d, j) { d.classList.toggle('on', j === i); });
+    };
+    var mstop = loop(mail, 3200, function () { mset((mi + 1) % ml.length); });
+    each(dots, function (d, j) { d.addEventListener('click', function () { mstop(); mset(j); }); });
+  }
+})();

@@ -380,64 +380,110 @@ CTA: Book a demo → /contact
 PAGE 05  /  CONTENT SPECIFICATION
 Discount Pass Verification
 URL  /products/discount-pass-verification
-Title tag  Pass Eligibility & Discount Verification | Yodel  (48 characters)
-Meta description  Move resident, senior and veteran pass applications online. Collect supporting documents, review eligibility and offer approved applicants the right pass.  (154 characters)
+Title tag  Discount Pass & Eligibility Verification Software | Yodel
+Meta description  Move resident, senior and veteran pass applications online. Collect documents, review eligibility and offer approved visitors the right digital pass.
 Primary search theme  Pass eligibility verification software
-Supporting terms  resident permit verification, senior pass applications, veteran passes, online document review
-Page intent  Commercial eligibility workflow; retain existing product name in nav and contextual headings.
+Supporting terms  discount pass verification software; resident permit verification; online residency verification; senior pass applications; veteran pass verification; digital permit application; document review software for public agencies
+Page intent  Commercial investigation by parks, recreation, municipal and parking administrators. Source: Yodel_Discount_Pass_Verification_Website_Content_and_SEO.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Proof of residency; senior and veteran eligibility; document upload; application status; permit review; discounted rates.
+Related subject matter  Proof of residency, age verification, vehicle registration, document upload, application review, eligibility criteria, approval notifications, resident pricing, seasonal permit administration.
 01  Hero  [H1]
-Direction: Two clean screenshots: mobile application and agency review queue with synthetic applicant information.
+Direction: Split hero with a mobile application and a desktop review queue. Use genuine product screens with fictitious applicant data. Keep the copy compact.
 Online eligibility verification for passes and permits.
-Let residents, seniors, veterans and other eligible visitors apply online. Your team reviews their supporting documents against your policy before they purchase the appropriate pass.
-CTA: Book a demo → /contact
-02  Move the eligibility decision away from the entrance  [H2]
-Direction: Show a permit office before the season and a digital review queue; use redacted sample documents.
-A resident rate is not simply another price on a checkout page. The agency needs to determine who qualifies, what evidence is acceptable, how long eligibility lasts and what happens if the evidence is incomplete. In a mail-based program, these decisions can become spread across envelopes, photocopies, email threads and spreadsheets. Applicants may have little visibility into the status of their request.
-An online review process allows staff to address eligibility before a visitor reaches the entrance. Applicants provide the documents required by the program, staff assess them against agency policy and approved applicants can proceed to the applicable pass. The review remains under the agency's control; moving the process online does not mean delegating eligibility decisions to an unverified automatic system.
-03  A clear path from application to pass  [H2]
-Direction: Three-step UI story; use short labels.
-Apply  Visitors upload accepted proof as photos or PDFs through a browser and receive an acknowledgement.
-Review  Staff review submissions, approve eligible applicants or request another document with an explanation.
-Purchase  Approved applicants receive notification and can complete the qualifying pass purchase online.
-04  Built around your eligibility policy  [H2]
-Direction: Three use-case cards, visually distinct.
-Resident rates  Verify an address before offering a resident price. Configure requirements to reflect local policy.
-Senior passes  Review proof of age for senior parking or admission programs.
-Veteran and military programs  Collect the supporting documents required for eligible discounted or long-term passes.
-05  Different programs require different evidence  [H2]
-Direction: Four compact examples with distinct H3 labels, paired with one application screen.
-Resident permits. A municipality may require proof of address and vehicle registration before offering a resident parking or beach rate. The program can specify the documents it accepts and the review steps staff follow.
-Senior passes. Age-based programs can request an accepted identity document, reducing the need for applicants to visit an office solely to demonstrate eligibility.
-Veteran and military programs. Different agencies have different service requirements and accepted documentation. The application should reflect that policy rather than impose a generic definition of eligibility.
-Other qualifying programs. Where an agency offers a restricted permit that is not strictly a discount, review the required evidence and pass configuration with Yodel during setup. Not all eligible credentials need to be associated with a vehicle.
-06  Keep applicants informed  [H2]
-Direction: Show received, resubmission and approval notification examples.
-Give applicants a clear next step at each stage. Staff can review the queue without relying on a shared inbox, while visitors can check their status in the portal.
-07  Eligibility verification in practice  [H2]
-Direction: Small customer evidence panel; approved town photography and factual caption.
-Town of Babylon, New York uses an online beach permit process with residency and vehicle-document requirements. Yodel supports configurable checks and staff review before the applicable permit is issued.
-CTA: Explore beach solutions → /areas-we-serve/beaches
-08  Give reviewers a manageable process  [H2]
-Direction: Large queue screenshot with received, returned and approved examples; show applicant notification separately.
-When applications arrive in a concentrated period, the review queue becomes part of the daily operation. Staff need to identify incomplete submissions, request clearer documents and keep track of what has already been approved. Applicants need to know whether to wait or take another action. A structured queue and status notifications help keep these conversations attached to the application rather than scattered across separate inboxes.
-The speed of approval still depends on the agency's staffing and policy. The review remains a human decision, with a turnaround that depends on the program. Establish review responsibilities, expected turnaround and a way to assist people who cannot complete an online upload. The objective is to reduce unnecessary handling while preserving a fair and consistent process.
-09  Plan document handling as part of implementation  [H2]
-Direction: Quiet procurement-focused text section; no lock icons implying unverified certification.
-Eligibility applications can involve sensitive personal information. Before launching a program, decide which documents are necessary, which staff should be able to review them and how long records must be retained under your policy. Discuss Yodel's available access controls, retention arrangements and data handling with the implementation team. A well-defined application asks only for the evidence the program requires.
-For an agency, a successful rollout means the approved rate, the application review and the issued pass work together. That includes communicating requirements clearly before opening day and providing a route for applicants who need assistance.
-10  Verification questions  [H2]
-Direction: Accordion; add approved data-handling answer before launch.
-Which documents can we request? Configure the documents your policy accepts, such as government ID, vehicle registration or proof of address.
-Is approval automatic? Staff can review applications; supported rule checks can assist the process. The agency determines eligibility.
-What happens when proof is incomplete? Staff can request resubmission and the applicant can provide an updated document.
-What if an uploaded document is unreadable? Staff can request another submission and explain what the applicant needs to provide.
-How quickly will an applicant receive approval? That depends on your agency’s review process and staffing. The workflow organizes the application but does not replace the eligibility decision.
-Can each municipality set its own eligibility requirements? Yes. Discuss the accepted evidence and program rules during implementation.
-11  Modernize your pass applications  [H2]
-Direction: Simple CTA, no preparation required.
-See how Yodel could support your current eligibility rules and application process.
+Move resident, senior and veteran pass applications online. Let visitors submit their documents before they arrive, and give your staff a simpler way to review eligibility and issue the right passes.
+CTA: Book a demo → /contact; See how verification works → /products/discount-pass-verification#how-it-works
+02  Take eligibility checks out of the queue at the entrance.  [H2]
+Direction: Editorial split section with a photograph of a public permit office and a contrasting digital application view. Avoid exaggerated before-and-after claims.
+For many public agencies, offering a discounted pass is the easy part. Establishing who qualifies takes more work. A beach town may need to check residency and vehicle registration before issuing a seasonal permit. A state park may need to review proof of age or military service before offering a reduced annual rate.
+When applications arrive by mail, email or in person, staff have to keep track of supporting documents, incomplete submissions and approvals across several channels. Visitors may have to make a separate trip to an office or wait for a response before they can buy their pass.
+Yodel brings applications, document review and pass purchasing into one connected process. Your agency retains control of eligibility decisions, while visitors can complete the application online before their visit.
+03  From application to approved pass.  [H2]
+Direction: Four-step visual sequence. Show actual application, review, notification and purchase screens; use one consistent sample applicant throughout.
+Give applicants a clear process to follow and give your reviewers the information they need to make a decision.
+Apply online  Visitors submit the documents required by your program, such as proof of address, age or vehicle registration. Photos and PDFs can be uploaded through a browser, without a separate app download.
+Review eligibility  Applications are collected in a central review queue. Staff assess the evidence against your requirements, approve eligible applicants or request additional information when something is missing.
+Notify the applicant  Applicants receive updates as their application progresses. If a document needs to be submitted again, they know what to provide rather than having to restart the process.
+Purchase the appropriate pass  Once approved, visitors can proceed to the applicable pass purchase online. The digital pass can then be delivered through Yodel, with the validation method determined by the pass type.
+04  Different eligibility programs. One review process.  [H2]
+Direction: Four spacious cards with distinct program examples. Avoid implying that every agency uses the same eligibility criteria.
+A resident beach permit and a senior park pass may require very different evidence. Configure the application around your agency’s requirements rather than asking every visitor to submit the same documents.
+Resident and non-resident rates  Verify residency before making a resident price available. Request the proof of address and, where applicable, vehicle registration required by your local policy.
+Senior pass programs  Let applicants submit accepted proof of age online so staff can determine whether they qualify before the pass is purchased.
+Veteran and military passes  Collect the service documentation your program requires and review applications for the appropriate discounted or long-term pass.
+Other eligibility-based permits  Use the same review approach for restricted pass programs where access depends on documented eligibility. Discuss specific program requirements with Yodel during setup.
+05  Give your staff a better way to manage applications.  [H2]
+Direction: Large actual review queue screenshot with an expanded application detail. Use three small annotations to explain the review actions, not decorative icons.
+The weeks before a beach season or annual permit renewal can bring a concentrated volume of applications. A shared inbox makes it difficult to know which requests have already been reviewed, which are waiting for more information and which are ready for approval.
+Yodel gives staff a searchable queue for reviewing submissions and managing their next steps. Reviewers can approve an application, reject it with a reason or ask the applicant to provide a clearer or additional document. This keeps the review focused on the evidence rather than the correspondence around it.
+Review submitted documents  Open the supporting evidence associated with an application and assess it against the requirements of the program.
+Manage incomplete applications  Request a new submission when a document is missing, unreadable or does not meet the agency’s criteria.
+Keep track of decisions  See which applications are awaiting review and which have been processed, helping teams organize their workload during busy periods.
+06  Keep applicants informed along the way.  [H2]
+Direction: Three large notification examples: received, resubmission requested and approved. Use approved templates or clearly marked sample copy.
+Submitting an application should not leave visitors wondering whether it has been received. Yodel provides email updates at key stages of the review process, and applicants can check their status in the portal.
+If a reviewer needs a different document, the applicant receives a clear next step. Once approved, they can continue to the relevant pass purchase without another trip to the permit office.
+This is particularly useful for seasonal programs, when routine calls about application status can take staff away from reviewing the applications themselves.
+07  Your eligibility rules remain yours.  [H2]
+Direction: Pair a sample residency requirement with the corresponding application fields. Show human review explicitly; do not depict automatic identity or document authentication.
+Eligibility requirements are often specific to a municipality, park system or individual program. Some require a current local address; others require a matching vehicle registration or proof of age. A document that is acceptable for one program may not be sufficient for another.
+Yodel supports configurable application requirements and, where available, rule checks such as ZIP code or plate-state checks. Your reviewers can assess the supporting documents and make the eligibility decision under your policy.
+Moving applications online does not mean handing eligibility decisions to an automated system. It gives your staff a more organized way to apply the rules your organization has established.
+08  Eligibility verification is part of the pass experience.  [H2]
+Direction: Use a single connected workflow from approved application to pass purchase and field validation. Show vehicle and pedestrian credentials separately.
+An approved application is only useful if the visitor can obtain and use the right pass. Yodel connects eligibility review to the wider ticketing and pass management platform, so agencies can offer qualifying rates without treating verification as an isolated administrative process.
+Vehicle permits  Approved visitors can purchase a qualifying vehicle pass linked to their license plate. Staff can validate plate-based access using Pay by Plate.
+Admission and seasonal passes  Offer eligible visitors the appropriate admission or seasonal pass, with digital delivery and QR validation where configured.
+Digital wallet  Give visitors a convenient place to access their issued passes, subject to the rules and delivery options of each pass type.
+Explore related products
+CTA: Pay by Plate → /products/pay-by-plate; Ticketing → /products/ticketing; Wallet → /products/wallet
+09  Prepare for opening day before the season starts.  [H2]
+Direction: Wide seasonal beach photograph with a small timeline: applications, review, pass sales, opening day. No promised processing times.
+A beach opening in late spring may begin accepting resident applications months earlier. A park system may have a different schedule for annual permit sales. Reviewing eligibility in advance helps separate the administrative work from the pressure of a busy entrance.
+With online applications, agencies can communicate their requirements ahead of time and organize reviews before visitors arrive. Staff at the entrance can focus on validating the issued pass rather than examining residency documents or processing an eligibility application.
+The review turnaround still depends on your staffing and program requirements. Establishing a clear application window and review process helps visitors plan their purchases and gives your team a more predictable way to manage demand.
+10  How public agencies use online verification.  [H2]
+Direction: Two customer evidence panels using approved photography and source-linked captions. Verify current program details and customer attribution before publication.
+Town of Babylon, New York  The town’s beach permit program requires residency and vehicle documentation, including a New York State driver’s license with a Babylon address and matching New York registration. Its online process illustrates how locally defined eligibility requirements can be incorporated into a digital permit program.
+Massachusetts DCR  The Department of Conservation and Recreation offers an online application route for its Senior Parking Pass. Eligible residents can apply online rather than relying solely on a mailed application.
+These programs illustrate two different applications of the same approach: moving eligibility review earlier in the visitor journey while retaining the agency’s own qualification criteria.
+CTA: Explore Yodel for beaches → /areas-we-serve/beaches; Explore Yodel for parks → /areas-we-serve/parks
+11  Collect the evidence your program actually needs.  [H2]
+Direction: Quiet procurement-focused section. Link to the approved privacy information when available; do not add unsupported security badges or retention promises.
+Eligibility applications can contain personal information. Start with the documents necessary to establish qualification, and define who should review them and how the records should be handled. Yodel’s implementation team can discuss your document handling requirements as part of the program setup.
+12  Set up your program with Yodel.  [H2]
+Direction: Four-step onboarding sequence with generous whitespace. No invented rollout timelines.
+You do not have to redesign your eligibility policy to move it online. We work with your team to understand the existing process and configure the application and pass experience around it.
+Define the program  Review eligibility criteria, accepted documents, applicable pass types and pricing with your team.
+Configure the application  Set up the required uploads, review workflow and branded visitor experience.
+Prepare your reviewers  Walk staff through reviewing applications, requesting resubmissions and approving eligible visitors.
+Launch and manage  Make the application available to visitors and manage the program through the Yodel administration interface.
+13  Less paperwork. A clearer process for everyone.  [H2]
+Direction: Four compact outcome statements on a contrasting background. Use no invented savings or processing-time metrics.
+For applicants  Apply from home, receive updates and purchase the appropriate pass after approval.
+For reviewers  Manage supporting documents and application decisions through one review workflow rather than disconnected inboxes.
+For frontline staff  Validate issued passes at the entrance instead of handling routine eligibility checks during peak arrivals.
+For agency leadership  Maintain control over program requirements while introducing a more consistent digital application process.
+14  Discount Pass Verification questions.  [H2]
+Direction: Accessible accordion with complete answers in crawlable HTML.
+What is Discount Pass Verification? It is Yodel’s online application and review workflow for passes that require proof of eligibility, such as resident, senior and veteran permits.
+Can we set our own eligibility requirements? Yes. The application can be configured around the accepted documents and qualification criteria of your program. Your agency determines who qualifies.
+What documents can applicants upload? Programs may request government-issued identification, vehicle registration, proof of address or military service documents. Applicants can submit accepted evidence as photos or PDFs.
+Do applicants need to download an app? No. Visitors can complete the online application and upload their documents through a mobile or desktop browser.
+Does Yodel automatically approve applicants? Staff review applications and determine eligibility. Supported configurable rule checks can assist the review, but do not replace your agency’s eligibility decision.
+What if a document is missing or unreadable? Reviewers can request a resubmission and explain what the applicant needs to provide. The applicant can submit updated evidence.
+Can applicants see the status of their application? Applicants receive email updates at key stages and can check application status through the portal.
+How long does approval take? Turnaround depends on your agency’s review schedule, staffing and the completeness of the submitted documents. Yodel organizes the workflow rather than guaranteeing a processing time.
+15  Program and implementation questions.  [H2]
+Direction: Accessible accordion with complete answers in crawlable HTML.
+Can we verify residency for a beach parking permit? Yes. A program can request proof of residency and vehicle documentation as required by the municipality before the qualifying permit is purchased.
+Can we offer different resident and non-resident prices? Yes. Eligible applicants can proceed to the applicable resident pass purchase after approval, while other visitors can use the standard purchase option.
+Can approved passes be linked to a license plate? Yes, where the program uses a plate-based vehicle pass. Pay by Plate supports validation of the issued vehicle credential.
+Does the workflow support senior and veteran programs? Yes. Your agency can define the proof of age or service documentation it accepts for those programs.
+How are applicant documents handled? Document handling requirements should be reviewed with Yodel during implementation, including access permissions and retention arrangements. Request the current privacy and security documentation for your procurement review.
+Can Yodel help us move an existing application online? Yes. Yodel assists with initial configuration and staff training. Bring your existing program requirements into the implementation discussion.
+16  Make your next pass season easier to manage.  [H2]
+Direction: Full-width conversion section with one clear action. No requirement to prepare documents before booking.
+See how online applications, document review and digital pass purchasing can work together around your existing eligibility policy.
 CTA: Book a demo → /contact
 PAGE 06  /  CONTENT SPECIFICATION
 Parking Enforcement
