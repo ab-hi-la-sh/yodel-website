@@ -236,14 +236,21 @@ Camera-assisted locations. Where compatible automatic license plate recognition 
 Direction: Split section with a permit settings screenshot.
 Decide how many vehicles a pass covers and whether visitors can update a plate. Where resident or other eligibility requirements apply, connect the purchase to a review process before the qualifying rate is offered.
 CTA: Explore eligibility verification → /products/discount-pass-verification
-07  When a vehicle is not paid  [H2]
+07  Identify unpaid vehicles and manage violations.  [H2]
 Direction: Show paid/unpaid status and an example violation record, not an unconfirmed citation printing screen.
-An unpaid plate is a prompt for action, not an automatic citation. Staff can record a violation or follow the agency's policy for reminders and exceptions. Supporting evidence can be retained in the violation record.
+When a vehicle does not have a valid pass, your staff can decide how to proceed based on your agency's enforcement policies.
+Record violations with the vehicle's license plate, photographs and other supporting details.
+Issue payment reminders or accommodate exceptions without recording a violation.
+Maintain a record of violations for reporting and further enforcement.
 CTA: Explore parking enforcement → /products/parking-enforcement
-08  Handle the exceptions before they become support requests  [H2]
-Direction: Two-column scenario list with a vehicle settings screen; use H3 labels for each situation.
-A household with two cars may need different permit rules from a single-vehicle resident program. A visitor may replace a car during the season or arrive in a rental. A veteran or senior program may require documents before a pass can be issued. These are ordinary situations in public parking, and the permit configuration needs to account for them from the outset.
-Yodel supports agency-defined vehicle limits and plate changes where permitted. Eligibility can be reviewed through the Discount Pass Verification workflow. If a plate cannot be matched, staff should confirm the details and follow the organization's policy rather than assume a violation. The goal is to make legitimate access straightforward while retaining control over the use of each pass.
+08  Flexible permit rules for everyday situations.  [H2]
+Direction: Four everyday situations, each with an H3 label and a small vehicle settings visual.
+Not every visitor uses the same vehicle throughout the year. Families own multiple cars, visitors arrive in rental vehicles, and residents may replace their vehicles midway through a season.
+Yodel gives you the flexibility to accommodate these situations without making permit management more complicated for your team.
+Multiple vehicles  Define how many vehicles can be registered against a pass and whether passholders can update their license plates.
+Vehicle changes and rentals  Allow visitors to update their vehicle information within the rules of your permit program, reducing the need for manual intervention.
+Eligibility-based permits  Collect and review supporting documents for resident, senior and veteran pass programs before issuing eligible passes.
+Validation exceptions  Give your enforcement team the flexibility to review unmatched plates and determine the appropriate action based on your agency's policies.
 09  From field checks to agency-wide reporting  [H2]
 Direction: Dashboard detail paired with a sample paid or unpaid plate result.
 The information needed at a parking lot is different from the information needed at headquarters. An attendant needs to know whether a vehicle holds the appropriate pass. A supervisor needs to understand where checks and violations are occurring. Finance needs to see sales by location, pass type and transaction. Connecting these records makes it easier to investigate a question without relying on separate handwritten logs.

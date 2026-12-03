@@ -11,7 +11,8 @@ export const PHOTOS = {
   'park-parking': { w: 1536, h: 598, small: true, src: 'design' },
   'beach': { w: 758, h: 499, src: 'design' },
   'boardwalk': { w: 784, h: 487, src: 'design' },
-  'drive-poster': { w: 1280, h: 720, src: 'film' }, // stills from the home film (client video)
+  'drive-poster': { w: 1280, h: 720, src: 'film' },
+  'pbp-arrival': { w: 1280, h: 720, small: true, src: 'film' }, // film still, car badge blurred // stills from the home film (client video)
   'festival-evening': { w: 765, h: 496, src: 'design' },
   'festival-people': { w: 747, h: 487, src: 'design' },
   'entrance-station': { w: 1920, h: 937, small: true, src: 'stand-in' },
@@ -29,6 +30,7 @@ export const ALT = {
   'park-parking': 'Vehicles parked at a park entrance',
   'beach': 'Public beach on a clear day',
   'boardwalk': 'Boardwalk at a public waterfront',
+  'pbp-arrival': 'A car arriving on a park road, its license plate in view',
   'drive-poster': 'A car on a forest road passing the Silverpine National Park entrance sign',
   'festival-evening': 'Festival grounds in the evening',
   'festival-people': 'Visitors at an outdoor event',

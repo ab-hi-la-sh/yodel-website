@@ -447,3 +447,147 @@
     roles.forEach(function (r, i) { r.addEventListener('mouseenter', function () { if (desktop.matches) pick(i); }); });
   });
 })();
+
+// Pay by Plate: the hero's plate scan (find, read, valid) repeats while the hero is on
+// screen; the settings panel updates its pass preview. Reduced motion shows the result.
+(function () {
+  var hero = document.querySelector('[data-pbscan]');
+  if (hero && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    var states = [['st-scan', 1800], ['st-read', 1400], ['st-ok', 2600]], k = 0, t = null, on = false;
+    var step = function () {
+      hero.classList.remove('st-scan', 'st-read', 'st-ok');
+      hero.classList.add(states[k][0]);
+      t = setTimeout(function () { k = (k + 1) % states.length; if (on) step(); }, states[k][1]);
+    };
+    new IntersectionObserver(function (es) {
+      on = es[0].isIntersecting;
+      if (on && !t) { k = 0; step(); }
+      if (!on) { clearTimeout(t); t = null; }
+    }, { threshold: 0.2 }).observe(hero);
+  }
+  var set = document.querySelector('[data-pbset]');
+  if (!set) return;
+  var v = 2, val = set.querySelector('[data-v]');
+  var prev = function (key, text) { var b = set.querySelector('[data-p="' + key + '"]'); b.textContent = text; b.classList.remove('flash'); void b.offsetWidth; b.classList.add('flash'); };
+  var btns = set.querySelectorAll('[data-d]');
+  var sync = function () { btns[0].disabled = v <= 1; btns[1].disabled = v >= 4; };
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('click', function () {
+      v = Math.min(4, Math.max(1, v + +b.getAttribute('data-d')));
+      val.textContent = v; sync();
+      prev('v', v === 1 ? 'One vehicle' : 'Up to ' + v + ' vehicles');
+    });
+  });
+  sync();
+  var tg = set.querySelectorAll('.pb-toggle');
+  Array.prototype.forEach.call(tg, function (b, i) {
+    b.addEventListener('click', function () {
+      var now = b.getAttribute('aria-checked') !== 'true';
+      b.setAttribute('aria-checked', now);
+      if (i === 0) prev('c', now ? 'Plate updates on' : 'Plate locked for the season');
+      else prev('e', now ? 'Review before resident rate' : 'No eligibility review');
+    });
+  });
+})();
+
+// Pay by Plate: cost points light their chores on the ring; the arrival story swaps the
+// pinned phone's screen as each step reaches the middle of the screen; the road is drawn
+// through the stop pins and a car drives it with the scroll; report roles light their part.
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cost = document.querySelector('[data-pbcost]');
+  if (cost) {
+    var pts = cost.querySelectorAll('.pb-phases li'), chores = cost.querySelectorAll('.pb-chore');
+    var lightPh = function (ph) {
+      Array.prototype.forEach.call(pts, function (p) { p.classList.toggle('on', p.getAttribute('data-ph') === ph); });
+      Array.prototype.forEach.call(chores, function (c) { c.classList.toggle('lit', c.getAttribute('data-ph') === ph); });
+    };
+    Array.prototype.forEach.call(pts, function (p) {
+      var ph = p.getAttribute('data-ph');
+      p.addEventListener('mouseenter', function () { lightPh(ph); });
+      p.addEventListener('focus', function () { lightPh(ph); });
+      p.addEventListener('mouseleave', function () { lightPh(null); });
+      p.addEventListener('blur', function () { lightPh(null); });
+    });
+  }
+
+  var story = document.querySelector('[data-pbstory]');
+  if (story && 'IntersectionObserver' in window) {
+    var sts = story.querySelectorAll('.pb-st'), layers = story.querySelectorAll('.pb-layer'), rail = story.querySelectorAll('.pb-rail i');
+    var show = function (i) {
+      [sts, layers].forEach(function (list) { Array.prototype.forEach.call(list, function (el) { el.classList.toggle('on', +el.getAttribute('data-i') === i); }); });
+      Array.prototype.forEach.call(rail, function (el) { el.classList.toggle('on', +el.getAttribute('data-i') <= i); });
+    };
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) show(+e.target.getAttribute('data-i')); });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    Array.prototype.forEach.call(sts, function (s) { io.observe(s); });
+    show(0);
+  }
+
+  var road = document.querySelector('[data-pbroad]');
+  if (road) {
+    var trip = road.querySelector('.pb-trip'), sv = trip.querySelector('svg'), car = trip.querySelector('.pb-trip-car');
+    var paths = sv.querySelectorAll('path'), done = sv.querySelector('.pb-tr-done'), stops = trip.querySelectorAll('.pb-stop');
+    var total = 0, marks = [], ready = false;
+    var draw = function () {
+      if (window.innerWidth <= 900) { ready = false; return; }
+      var box = trip.getBoundingClientRect();
+      var pts = [{ x: box.width * 0.08, y: 0 }];
+      Array.prototype.forEach.call(stops, function (s) {
+        var r = s.querySelector('.pb-pin').getBoundingClientRect();
+        pts.push({ x: r.left - box.left + r.width / 2, y: r.top - box.top + r.height / 2 });
+      });
+      var end = trip.querySelector('.pb-trip-end').getBoundingClientRect();
+      pts.push({ x: end.left - box.left + end.width / 2, y: end.top - box.top + end.height / 2 });
+      var d = 'M' + pts[0].x + ' ' + pts[0].y;
+      for (var i = 1; i < pts.length; i++) {
+        var a = pts[i - 1], b = pts[i], swing = (i % 2 ? 1 : -1) * box.width * 0.22, my = (b.y - a.y) / 2;
+        d += ' C ' + (a.x + swing) + ' ' + (a.y + my) + ', ' + (b.x - swing) + ' ' + (b.y - my) + ', ' + b.x + ' ' + b.y;
+      }
+      sv.setAttribute('viewBox', '0 0 ' + box.width + ' ' + box.height);
+      Array.prototype.forEach.call(paths, function (p) { p.setAttribute('d', d); });
+      total = done.getTotalLength();
+      done.style.strokeDasharray = total;
+      // where on the road each stop sits
+      marks = [];
+      var step = total / 400, k = 1;
+      for (var L = 0; L <= total && k < pts.length - 1; L += step) {
+        var q = done.getPointAtLength(L);
+        if (Math.abs(q.y - pts[k].y) < 6 && Math.abs(q.x - pts[k].x) < 12) { marks.push(L); k++; }
+      }
+      while (marks.length < stops.length) marks.push(total * (marks.length + 1) / (stops.length + 1));
+      ready = true;
+      trip.classList.add('live');
+      move();
+    };
+    var move = function () {
+      if (!ready) return;
+      var r = trip.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, (window.innerHeight * 0.55 - r.top) / r.height));
+      var L = reduce ? total : p * total;
+      var pt = done.getPointAtLength(L), ahead = done.getPointAtLength(Math.min(total, L + 1));
+      var ang = Math.atan2(ahead.y - pt.y, ahead.x - pt.x) * 180 / Math.PI;
+      car.style.transform = 'translate(' + pt.x + 'px,' + pt.y + 'px)';
+      car.firstElementChild.style.transform = 'rotate(' + (Math.abs(ang) > 90 ? 180 : 0) + 'deg) scaleY(' + (Math.abs(ang) > 90 ? -1 : 1) + ')';
+      done.style.strokeDashoffset = total - L;
+      Array.prototype.forEach.call(stops, function (s, i) { s.classList.toggle('lit', L >= marks[i] - 4); });
+    };
+    var t;
+    window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 150); });
+    window.addEventListener('scroll', function () { window.requestAnimationFrame(move); }, { passive: true });
+    if (document.readyState === 'complete') draw(); else window.addEventListener('load', draw);
+    setTimeout(draw, 600);
+  }
+
+  var rp = document.querySelector('[data-pbrp]');
+  if (rp) {
+    Array.prototype.forEach.call(rp.querySelectorAll('.pb-roles li'), function (li) {
+      var k = li.getAttribute('data-k');
+      var on = function () { rp.setAttribute('data-on', k); Array.prototype.forEach.call(rp.querySelectorAll('.pb-roles li'), function (x) { x.classList.toggle('on', x === li); }); };
+      var off = function () { rp.removeAttribute('data-on'); li.classList.remove('on'); };
+      li.addEventListener('mouseenter', on); li.addEventListener('focus', on);
+      li.addEventListener('mouseleave', off); li.addEventListener('blur', off);
+    });
+  }
+})();

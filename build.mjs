@@ -24,6 +24,7 @@ import { iconFor } from './src/icons.mjs';
 import { readV3 } from './src/v3.mjs';
 import { makePicker } from './src/pick.mjs';
 import { makeHome } from './src/home.mjs';
+import { makePayByPlate } from './src/paybyplate.mjs';
 import { chalk } from './src/chalk.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -514,6 +515,7 @@ function renderV3(model, file) {
     s.btns = v3Buttons(s.btns, i === 0 ? 'hero' : last && !s.faq ? 'cta' : 'section');
     // Linked cards carry the document's shared secondary action, "Explore [product / solution]".
     s.cards.forEach((c) => { if (c.a.href) c.a['link-label'] = `Explore ${c.a.title}`; });
+    if (file === 'PayByPlate') { const r = makePayByPlate({ paras, buttons, picture, faqSection, cta })(s, last); if (r) return r; }
     if (i === 0) {
       if (file === 'Main') { s.leads = s.paras.slice(0, 1); s.paras = s.paras.slice(1); return driveHero(s); }
       const v = HERO[file] ? null : pick(s.dir, { hero: !/no large lifestyle image|utility-first|split contact form/i.test(s.dir) });
