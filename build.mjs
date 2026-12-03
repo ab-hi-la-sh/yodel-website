@@ -26,6 +26,7 @@ import { makePicker } from './src/pick.mjs';
 import { makeHome } from './src/home.mjs';
 import { makePayByPlate } from './src/paybyplate.mjs';
 import { makeChatterpillar } from './src/chatterpillar.mjs';
+import { makeTicketing } from './src/ticketing.mjs';
 import { chalk } from './src/chalk.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -517,6 +518,7 @@ function renderV3(model, file) {
     // Linked cards carry the document's shared secondary action, "Explore [product / solution]".
     s.cards.forEach((c) => { if (c.a.href) c.a['link-label'] = `Explore ${c.a.title}`; });
     if (file === 'PayByPlate') { const r = makePayByPlate({ paras, buttons, picture, faqSection, cta })(s, last); if (r) return r; }
+    if (file === 'Ticketing') { const r = makeTicketing({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (file === 'Chatterpillar') { const r = makeChatterpillar({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (i === 0) {
       if (file === 'Main') { s.leads = s.paras.slice(0, 1); s.paras = s.paras.slice(1); return driveHero(s); }

@@ -803,3 +803,148 @@
     li.addEventListener('mouseleave', off); li.addEventListener('blur', off);
   });
 })();
+
+// Ticketing page (src/ticketing.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.tk-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  // A loop that runs only while its element is on screen and stops for good once clicked.
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+  var tabs = function (root, sel, attrEl, key, ms) {
+    var bs = root.querySelectorAll(sel), cur = 0;
+    var set = function (i) { cur = i; each(bs, function (b, j) { b.classList.toggle('on', j === i); }); attrEl.setAttribute(key, bs[i].getAttribute(key) || i); return bs[i]; };
+    var stop = loop(root, ms, function () { set((cur + 1) % bs.length); });
+    each(bs, function (b, j) { b.addEventListener('click', function () { stop(); set(j); }); });
+    return set;
+  };
+
+  // 01 Hero checkout: quantities step up, the total follows; then the order is paid and resets.
+  var co = document.querySelector('[data-tk-co]');
+  if (co) {
+    var rows = co.querySelectorAll('.tk-co-row'), tot = co.querySelector('[data-tot]'), n = 0;
+    var start = [2, 1, 1];
+    var total = function () { var t = 0; each(rows, function (r) { t += +r.getAttribute('data-p') * +r.querySelector('[data-q]').textContent; }); tot.textContent = t; };
+    loop(co, 1500, function () {
+      n++;
+      if (n % 5 === 4) { co.classList.add('paid'); return; }
+      if (n % 5 === 0) { co.classList.remove('paid'); each(rows, function (r, i) { r.querySelector('[data-q]').textContent = start[i]; }); total(); return; }
+      var r = rows[[0, 1, 0][n % 3]], q = r.querySelector('[data-q]');
+      q.textContent = +q.textContent + 1; q.classList.remove('bump'); void q.offsetWidth; q.classList.add('bump'); total();
+    });
+  }
+
+  // 03 Brand switch: the venue's logo, name and colour on both checkouts.
+  var brand = document.querySelector('[data-tk-brand]');
+  if (brand) {
+    var stage = brand.querySelector('.tk-brand-stage'), sws = brand.querySelectorAll('.tk-swatch button'), bcur = 0;
+    var bset = function (i) {
+      bcur = i; var b = sws[i];
+      each(sws, function (x) { x.classList.toggle('on', x === b); });
+      stage.style.setProperty('--b', b.getAttribute('data-c'));
+      each(stage.querySelectorAll('[data-tk-logo]'), function (x) { x.textContent = b.getAttribute('data-logo'); });
+      each(stage.querySelectorAll('[data-tk-name]'), function (x) { x.textContent = b.getAttribute('data-name'); });
+      each(stage.querySelectorAll('[data-tk-kind]'), function (x) { x.textContent = b.getAttribute('data-kind'); });
+    };
+    var bstop = loop(brand, 3400, function () { bset((bcur + 1) % sws.length); });
+    each(sws, function (b, i) { b.addEventListener('click', function () { bstop(); bset(i); }); });
+  }
+
+  // 04 Punch card: pointing at the pool pass uses a visit.
+  var punch = document.querySelector('.tk-t3');
+  if (punch) {
+    var card = punch.closest('.tk-type'), left = punch.querySelector('[data-tk-left]'), dots = punch.querySelectorAll('.tk-punch i');
+    card.addEventListener('mouseenter', function () {
+      var l = +left.textContent;
+      if (l <= 1) { each(dots, function (d, i) { d.classList.toggle('used', i < 4); }); left.textContent = 6; return; }
+      dots[10 - l].classList.add('used'); left.textContent = l - 1;
+    });
+  }
+
+  // 05 Capacity: tickets sell into the slots; a full slot closes on the visitor's screen and the
+  // choice moves to the next time with room.
+  var cap = document.querySelector('[data-tk-cap]');
+  if (cap) {
+    var arows = cap.querySelectorAll('.tk-adm-row'), vrows = cap.querySelectorAll('.tk-av-row');
+    var init = [].map.call(arows, function (r) { return +r.getAttribute('data-sold'); });
+    var paint = function (i, sold) {
+      var r = arows[i], lim = +r.getAttribute('data-lim'), full = sold >= lim;
+      r.setAttribute('data-sold', sold); r.querySelector('[data-sold-n]').textContent = sold;
+      r.querySelector('.tk-bar b').style.setProperty('--w', sold / lim); r.classList.toggle('full', full);
+      var v = vrows[i]; v.classList.toggle('full', full); v.querySelector('em').textContent = full ? 'Full' : (lim - sold) + ' left';
+      if (full && v.classList.contains('on')) { v.classList.remove('on'); for (var k = i + 1; k < vrows.length; k++) if (!vrows[k].classList.contains('full')) { vrows[k].classList.add('on'); break; } }
+    };
+    each(arows, function (r, i) { paint(i, init[i]); });
+    loop(cap, 700, function () {
+      var open = [].filter.call(arows, function (r) { return +r.getAttribute('data-sold') < +r.getAttribute('data-lim'); });
+      if (open.length <= 2) { each(vrows, function (v, i) { v.classList.toggle('on', i === 1); }); each(arows, function (r, i) { paint(i, init[i]); }); return; }
+      var r = open[0], i = [].indexOf.call(arows, r);
+      paint(i, Math.min(+r.getAttribute('data-lim'), +r.getAttribute('data-sold') + 2 + Math.round(Math.random() * 2)));
+    });
+  }
+
+  // 06 Cart: switching an add-on off removes it from the total and greys its credential.
+  var cart = document.querySelector('[data-tk-cart]');
+  if (cart) {
+    var boxes = cart.querySelectorAll('input[type=checkbox]'), ttl = cart.querySelector('[data-tk-tot]');
+    var price = { adm: 36, park: 10, ride: 30 };
+    each(boxes, function (b) {
+      b.addEventListener('change', function () {
+        var off = [], t = price.adm;
+        each(boxes, function (x) { var k = x.getAttribute('data-k'); x.closest('.tk-cart-row').classList.toggle('off', !x.checked); if (x.checked) t += price[k]; else off.push(k); });
+        cart.setAttribute('data-off', off.join(' ')); ttl.textContent = t;
+      });
+    });
+  }
+
+  // 07 Delivery: email or text changes the notification on the phone.
+  var sw = document.querySelector('[data-tk-sw]'), dart = document.querySelector('[data-tk-deliv]');
+  if (sw && dart) {
+    var dbs = sw.querySelectorAll('button'), dcur = 0;
+    var dset = function (i) { dcur = i; each(dbs, function (b, j) { b.classList.toggle('on', j === i); }); dart.setAttribute('data-m', dbs[i].getAttribute('data-m')); };
+    var dstop = loop(dart, 3200, function () { dset((dcur + 1) % dbs.length); });
+    each(dbs, function (b, i) { b.addEventListener('click', function () { dstop(); dset(i); }); });
+  }
+
+  // 08 Live code: the active ticket's code redraws; both codes are scanned in turn.
+  var live = document.querySelector('[data-tk-live]');
+  if (live) {
+    var cells = live.querySelectorAll('.tk-pr-live .tk-pr-qr g rect[width="1"]'), tick = 0;
+    loop(live, 1000, function () {
+      tick++;
+      if (tick % 4 === 0) each(cells, function (c) { c.style.opacity = Math.random() < .45 ? 0 : 1; });
+      if (tick % 6 === 2) { live.classList.remove('scanned'); live.classList.add('scan'); }
+      if (tick % 6 === 3) { live.classList.remove('scan'); live.classList.add('scanned'); }
+    });
+  }
+
+  // 09 Validation: scans cycle; offline, they queue; back online, they synchronize.
+  var val = document.querySelector('[data-tk-val]');
+  if (val) {
+    var res = val.querySelectorAll('.tk-sc-r'), vi = 0, q = val.querySelector('[data-q]'), sync = val.querySelector('.tk-sc-sync'), btn = val.querySelector('.tk-net-btn');
+    var show = function () { each(res, function (r, j) { r.classList.toggle('on', j === vi); }); };
+    show();
+    loop(val, 2200, function () { vi = (vi + 1) % res.length; show(); if (val.getAttribute('data-net') === 'off') q.textContent = +q.textContent + 1; });
+    btn.addEventListener('click', function () {
+      var off = val.getAttribute('data-net') === 'on';
+      val.setAttribute('data-net', off ? 'off' : 'on');
+      if (!off) { sync.querySelector('span').textContent = q.textContent + ' scans synchronized'; sync.classList.remove('go'); void sync.offsetWidth; sync.classList.add('go'); q.textContent = 0; }
+    });
+  }
+
+  // 11 Eligibility: submitted, clearer copy requested, resubmitted, approved.
+  var elig = document.querySelector('[data-tk-elig]');
+  if (elig) { var es = 0; loop(elig, 2400, function () { es = (es + 1) % 4; elig.setAttribute('data-s', es); }); }
+
+  // 12 Analytics: sales and validation views.
+  var an = document.querySelector('[data-tk-an]');
+  if (an) tabs(an, '.tk-an-tabs button', an, 'data-v', 5000);
+})();

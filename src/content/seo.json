@@ -37,8 +37,8 @@
   "num": "04",
   "name": "Ticketing",
   "url": "/products/ticketing",
-  "title": "Online & Timed-Entry Ticketing Software | Yodel",
-  "description": "Sell general admission, timed-entry tickets and day-use reservations. Configure capacity and add-ons, deliver digital tickets and scan at entry.",
+  "title": "Online Ticketing Software for Public Venues | Yodel",
+  "description": "Sell admission, timed-entry tickets and day-use reservations with Yodel. Offer branded checkout, digital tickets, mobile scanning and on-site sales.",
   "schema": [
    "WebPage",
    "BreadcrumbList"

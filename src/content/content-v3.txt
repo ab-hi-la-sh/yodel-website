@@ -274,55 +274,108 @@ CTA: Book a demo → /contact
 PAGE 04  /  CONTENT SPECIFICATION
 Ticketing
 URL  /products/ticketing
-Title tag  Online & Timed-Entry Ticketing Software | Yodel  (47 characters)
-Meta description  Sell general admission, timed-entry tickets and day-use reservations. Configure capacity and add-ons, deliver digital tickets and scan at entry.  (144 characters)
+Title tag  Online Ticketing Software for Public Venues | Yodel
+Meta description  Sell admission, timed-entry tickets and day-use reservations with Yodel. Offer branded checkout, digital tickets, mobile scanning and on-site sales.
 Primary search theme  Online ticketing software for public venues
-Supporting terms  timed-entry ticketing software, general admission, day-use reservations, QR ticket validation
-Page intent  Own commercial ticketing and capacity-control intent; venue pages cover sector-specific operations.
+Supporting terms  admission ticketing software; timed-entry ticketing software; day-use reservation system; QR code ticketing; digital ticketing for parks; mobile ticket scanning; venue ticketing software
+Page intent  Commercial investigation by venue operators, recreation directors, municipal teams and event managers in the US and Canada. Source: Yodel_Ticketing_Website_Content_and_SEO.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  General admission; timed tickets; day-use reservations; digital QR tickets; add-ons; ticket transfers; on-site sales; capacity planning.
+Related subject matter  Ticket configuration, general admission, time slots, capacity limits, advance sales, add-ons, mobile payments, digital delivery, dynamic QR, transfers, entry validation, offline scanning, reporting and onboarding.
 01  Hero  [H1]
-Direction: Large destination image and actual branded checkout showing dates and ticket types.
+Direction: Use a large venue photograph alongside an actual mobile checkout. Keep the headline and supporting text separate from the image, with ample space around the two actions.
 Online ticketing built for public venues.
-Sell admission, timed-entry tickets and day-use reservations through a branded online experience, with digital delivery and mobile validation for your team.
-CTA: Book a demo → /contact
-02  Sell directly to the people coming to your venue  [H2]
-Direction: Large checkout sequence with brief supporting copy; no stock marketplace logos.
-Visitors often arrive at a ticket page after reading about a destination on its own website. Asking them to create another account or navigate an unfamiliar marketplace can interrupt that journey. Yodel provides a branded purchase page hosted on Yodel Portal, linked directly from your website, event information or an on-site QR sign.
-The agency defines what is available for purchase, including ticket types, dates, prices and applicable add-ons. The visitor can complete the transaction in a browser using supported payment options, and receive a digital credential. No app download is required for the normal web purchase flow. This is particularly helpful for occasional visitors who may only use the service once a year.
-03  Sell the right ticket for every visit  [H2]
-Direction: Three visual cards with a small supporting sentence each.
-General admission  Offer entry without requiring visitors to choose a time slot.
-Timed entry  Set capacity by date or arrival window and stop sales when a slot fills.
-Day-use reservations  Manage paid or free reservations when limited space makes advance planning important.
-04  One order can cover more than one part of the visit  [H2]
-Direction: Show a realistic order with admission and optional parking or cooler pass; distinguish separate credentials.
-A family planning a day at a fair may need several admission tickets, parking and ride credits. A park visitor may need an entry reservation and a vehicle pass. When these are sold separately, visitors have to find the right purchase pages and keep track of multiple transactions. Staff at each checkpoint also need to know which credential applies to them.
-Yodel supports configurable add-ons within the purchase experience. Admission and parking can be represented by distinct credentials even when they are bought together. This lets the agency sell related items in one order while preserving the validation rules required at each entrance or location. Vehicle access can also use Pay by Plate where that is the appropriate model.
-05  Protect the integrity of the ticket  [H2]
-Direction: Use an animation or sequence comparing a live dynamic QR with a captured image; avoid implying screenshots are impossible.
-A static ticket can be copied or forwarded without the venue's knowledge. That creates uncertainty for both the buyer and the attendant, especially when several people arrive with the same credential. Yodel uses moving QR codes designed to make captured screenshots unsuitable for reuse. Staff validate the active ticket rather than relying on a printed image alone.
-Legitimate sharing is a separate issue. If your event allows a buyer to give a ticket to a friend or family member, configure the permitted transfer behavior. A transfer link provides an intentional way to move the credential under those rules. This preserves flexibility for visitors without treating unrestricted copying as the same thing as an authorized transfer.
-CTA: Explore the wallet → /products/wallet; On-site sales → /products/mobile-cashier
-06  Plan for the peak, not just the average day  [H2]
-Direction: Split section with time-slot availability and a staffed entrance; include practical connectivity note.
-Capacity management is particularly useful when demand is concentrated into a short period. A park may need to release day-use reservations for a holiday weekend, while a museum may stagger admission throughout the afternoon. Yodel lets an operator define availability by day or time slot, and stop sales when the configured limit is reached. Free reservations can use the same general purchase flow at a zero price.
-The reservation limit is not automatically a live count of everyone inside the venue. No-shows, departures and walk-up visitors can affect actual occupancy. Plan the admission rules, scanning process and any separate occupancy procedures together. Where network coverage is unreliable, confirm supported offline scanning behavior and how devices synchronize before the event.
-07  Keep online and on-site sales connected  [H2]
-Direction: Show branded portal beside Clover Flex and an admin sales view.
-Advance sales can reduce work at an entrance, but there will always be people who arrive without a ticket. Some locations also need an attended payment option for visitors who prefer to buy in person. Mobile Cashier gives staff a supported handheld sales and validation workflow alongside the online purchase experience.
-For managers, the important distinction is between a ticket being sold and a visitor actually being admitted. Yodel's available sales and validation reporting helps teams review both activities. A venue can use those records to understand when people buy, when they arrive and how the configured ticket types perform, rather than relying only on the number of tickets issued.
-08  Ticketing questions  [H2]
-Direction: Accordion.
-Can we sell both timed and untimed tickets? Yes. Choose the ticket type and capacity rules that fit each event or location.
-Can visitors transfer tickets? Where enabled, the visitor transfers the ticket through a link under the rules you set.
-Can staff sell tickets on site? Yes. Mobile Cashier supports staffed, handheld payment and validation workflows.
-Can we offer parking and admission in the same order? Yes, where configured, visitors can buy admission and related add-ons together, while the resulting credentials retain their own validation rules.
-Do visitors need an app to purchase? No. The branded purchase page opens in a web browser.
-Can we offer free timed reservations? Yes, a reservation can be configured with a zero price. Capacity and validation requirements should be agreed during setup.
-09  See your visitor journey on Yodel  [H2]
-Direction: Short CTA.
-Explore how advance sales, ticket delivery and entry validation work together for your venue.
+Sell admission, manage timed entry and offer day-use reservations with Yodel. Give visitors an easy way to buy tickets online and your team a simpler way to manage entry.
+CTA: Book a demo → /contact; See how it works → /products/ticketing#ticketing-experience
+02  Make the most of every visitor’s time.  [H2]
+Direction: Use a candid entrance photograph with an editorial text column. Avoid exaggerated before-and-after claims.
+A busy Saturday at a park or a festival should not mean long lines at the entrance, staff sorting through paper tickets or visitors moving between separate websites to buy admission and parking. For venues with limited capacity, the challenge begins even earlier: managing demand before people arrive.
+Yodel brings online ticket sales, on-site purchases, digital ticket delivery and entry validation into one platform. Your team can configure what visitors buy, how many tickets are available and how each ticket is checked, while maintaining a consistent purchasing experience across the venue.
+03  Your venue. Your ticketing experience.  [H2]
+Direction: Use a generous desktop and mobile checkout composition. Show payment options and the ticket selection screen; do not suggest checkout is hosted on the agency’s own domain.
+Visitors who discover your venue on your website can follow a direct link to a purchase page with your name, logo and colors. The same page can be accessed from an event listing or a QR sign at the entrance.
+The checkout is hosted on Yodel Portal and works in a mobile or desktop browser. Visitors can choose their tickets and add-ons, pay by card, Apple Pay or Google Pay, and receive their tickets digitally without downloading an app.
+CTA: See the digital wallet → /products/wallet
+04  Sell the right ticket for every visit.  [H2]
+Direction: Four spacious visual cards; use a distinct example of each ticket type rather than four generic icons.
+General admission  Offer admission without requiring a specific arrival window. Set ticket types and prices around the needs of your venue or event.
+Timed entry  Offer tickets for defined dates and arrival windows, with a capacity limit for each slot. Visitors can plan ahead and staff can prepare for expected arrivals.
+Day-use reservations  Offer paid or free reservations for parks and recreation areas where parking or visitor capacity is limited.
+Multi-visit passes  Sell packs of visits for facilities such as pools and beaches, with each admission deducted when the pass is scanned. Explore Wallet → /products/wallet
+05  Manage demand before visitors arrive.  [H2]
+Direction: Show a real calendar or time-slot configuration beside a visitor availability screen. Use a short caption to distinguish sales limits from live occupancy.
+The busiest days are often the hardest to manage. A popular lake may fill its parking lot early in the morning, while a museum may need to spread arrivals across the afternoon. Selling admission in advance gives visitors more certainty and helps teams prepare for the day.
+Set availability by date or time slot and limit how many tickets can be sold. When a slot fills, visitors can choose another available time. Use the same reservation process for free admission when the goal is managing access rather than collecting a fee.
+A reservation limit controls tickets issued, while entry scans help you understand arrivals. Together they provide useful information for planning staffing and admission procedures.
+06  Sell more than admission in a single checkout.  [H2]
+Direction: Use a large realistic cart with admission, parking and ride credits. Show the resulting credentials individually; avoid implying all items share one QR code.
+A family visiting a fair may need admission, parking and ride credits. A day at a recreation area may also involve a cooler pass or a vehicle permit. Visitors should not have to make a separate purchase for each part of their visit.
+Configure related items as add-ons so visitors can buy them together. Each ticket or pass retains its own validation rules, allowing parking attendants, entrance staff and activity operators to check the appropriate credential. For vehicle access, Pay by Plate can link the parking pass directly to a license plate.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+07  Tickets that are ready when visitors arrive.  [H2]
+Direction: Use a large phone visual showing a ticket and wallet. Show only confirmed wallet-compatible credential types.
+Once a purchase is complete, visitors can access their digital tickets through Yodel Portal and keep them in their Yodel Wallet. Supported passes can also be saved to Apple Wallet or Google Wallet for easy access at the venue.
+Tickets can be delivered by email or text, depending on the configured delivery method. Visitors do not need to print a confirmation or search for a paper ticket at the entrance.
+CTA: Explore Yodel Wallet → /products/wallet
+08  Reduce ticket copying without restricting legitimate sharing.  [H2]
+Direction: Use a live-code animation or a sequence comparing an active ticket with an expired screenshot. Pair it with a real transfer screen. Avoid guarantees of fraud elimination.
+Static QR codes can be forwarded or captured in screenshots, creating problems when multiple people try to enter using the same ticket. Yodel uses dynamic QR codes designed to prevent reuse of captured screenshots, helping staff validate the active ticket at entry.
+When visitors need to give a ticket to someone else, your organization can decide whether transfers are allowed. Where enabled, the ticket holder can share a transfer link so the recipient receives the ticket according to your rules. This gives families and groups flexibility while helping venues maintain control over admission.
+09  Give your team the tools to keep people moving.  [H2]
+Direction: Show staff scanning a visitor’s ticket at a real entrance, with the actual validation result enlarged alongside the photograph. Keep offline configuration details in the FAQ.
+On busy days, admission staff need to know whether a ticket is valid without navigating a complicated system. Yodel allows staff to scan digital tickets using compatible phones, or a Clover Flex handheld where payment collection is also required.
+Use mobile validation across entrances and checkpoints to check the appropriate ticket or add-on. Supported offline scanning workflows allow teams to continue checking tickets when connectivity is interrupted, with records synchronizing when the device reconnects.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+10  Connect advance sales with walk-up purchases.  [H2]
+Direction: Use a large handheld product photograph and a genuine sales interface. Show the device in an attended booth or front-desk environment.
+Not everyone plans their visit in advance. Some visitors arrive at the gate without a ticket, and many public facilities still need an attended purchase option.
+With Mobile Cashier, staff can sell tickets, accept card payments, scan passes and print receipts using a Clover Flex handheld. Online and on-site sales can be managed within the same Yodel operation, helping teams avoid separate ticketing processes for different visitors.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+11  Make special admission rates easier to administer.  [H2]
+Direction: Use a paired applicant upload and staff review visual with synthetic personal information. Do not imply automatic approval or universal eligibility rules.
+Resident pricing, senior discounts and veteran programs are valuable public services, but checking eligibility at the entrance can slow down admission and create unnecessary paperwork.
+Where a ticket or pass requires proof of eligibility, Yodel allows applicants to submit supporting documents online. Your staff can review applications, request a clearer document or approve eligibility before the visitor purchases the applicable discounted pass.
+CTA: Explore Discount Pass Verification → /products/discount-pass-verification
+12  Understand ticket sales and visitor arrivals.  [H2]
+Direction: Use a large dashboard with realistic sample data and distinct sales and validation views. Do not label scans as live occupancy or unique visitors without verification.
+Knowing how many tickets were sold is useful, but it does not always tell you how many visitors arrived or when your entrances were busiest. Yodel brings sales and validation records into reporting that helps teams understand both sides of the operation.
+Review revenue, ticket types and validation activity by location. Finance teams can examine the transactions behind reported sales, while operations managers can use arrival patterns to inform staffing and future ticket availability.
+CTA: Explore Analytics → /products/analytics
+13  Ticketing for the places people visit.  [H2]
+Direction: Use five large destination photographs with concise text beneath each. Link each card to its own industry page.
+Parks  Manage day-use reservations, admission fees and related vehicle passes, particularly at locations with seasonal demand. Explore Parks → /areas-we-serve/parks
+Beaches  Sell daily and seasonal admission, multi-visit packs and resident passes ahead of arrival. Explore Beaches → /areas-we-serve/beaches
+Fairs and festivals  Combine admission, parking and activity add-ons, with advance sales and staffed gate purchases. Explore Fairs and Festivals → /areas-we-serve/fairs-and-festivals
+Pools  Offer individual admissions, visit packs and capacity-limited sessions with mobile validation at the front desk. Explore Pools → /areas-we-serve/pools
+Museums  Manage general admission, timed entry, free reservations and exhibition add-ons. Explore Museums → /areas-we-serve/museums
+14  Digital admission in practice.  [H2]
+Direction: Use approved Long Beach photography and a real ticket screen. Publish the named example only after checking the original municipal information and securing any required permissions. Do not claim measured queue or cost reductions.
+City of Long Beach, New York  Long Beach introduced digital beach passes in 2021, replacing plastic passes with tickets visitors could access on their phones. Daily admission can be purchased online or through QR codes at beach booths, with eligibility review for passes requiring proof of age or residency.
+CTA: Explore customer stories → /resources/case-studies
+15  Get started with the ticketing setup that suits your venue.  [H2]
+Direction: Use a simple four-step sequence with generous spacing and no promised implementation timeline.
+01  Configure your ticketing program  We work with your team to understand ticket types, prices, availability, add-ons and admission rules.
+02  Set up your branded purchase page  Yodel configures your initial portal experience and helps you prepare the links and QR signs visitors will use.
+03  Prepare your team  Walk through the purchase and validation experience with staff, including any on-site sales and connectivity requirements.
+04  Manage your operation  After launch, your team can manage routine ticketing changes through the administration interface.
+16  Ticketing questions  [H2]
+Direction: Use an accessible accordion. Keep all answers in crawlable HTML.
+Can we sell both timed and untimed tickets? Yes. Configure general admission or tickets for specific arrival windows, depending on the needs of each location or event.
+Can we offer free reservations? Yes. Configure a reservation with a zero price and set availability for the relevant date or time slot.
+Do visitors need to download an app? No. Visitors can buy tickets through a branded Yodel Portal page in their browser.
+Which payment methods are supported? Online checkout supports card payments, Apple Pay and Google Pay. The options presented depend on the payment setup and visitor device.
+Can visitors buy parking and admission together? Yes, where configured. Admission and related add-ons can be purchased in the same order, with separate validation rules where needed.
+How does Yodel prevent ticket sharing through screenshots? Dynamic QR codes are designed to make captured screenshots unsuitable for reuse. They help reduce unauthorized sharing, but are not a guarantee against every form of fraud.
+Can visitors transfer tickets to friends or family? Yes, where your organization allows transfers. The ticket holder uses a transfer link subject to the rules configured for the ticket type.
+What equipment do staff need to scan tickets? Staff can use a compatible smartphone with a camera. Clover Flex is also an option for attended sales and validation.
+Can we scan tickets without an internet connection? Supported offline scanning workflows allow scans to be recorded and synchronized later. Credential compatibility, device preparation and duplicate checks should be reviewed during setup. Buying a new ticket online still requires connectivity.
+Can staff sell tickets on site? Yes. Mobile Cashier supports staffed ticket sales, card payments, validation and receipt printing using a Clover Flex handheld.
+Does a time-slot limit show how many people are inside? Not necessarily. A capacity limit controls ticket availability, while validation records show scanned arrivals. Departures and no-shows can affect actual occupancy.
+Can we verify eligibility for discounted tickets? Yodel supports online document collection and staff review for applicable resident, senior and veteran pass programs.
+Can we keep our existing reservation system? Yodel can operate alongside existing reservation workflows. The appropriate setup depends on which services and systems your organization wants to retain.
+Can we see ticket sales and admission activity? Yes. Yodel reporting supports sales and validation views, allowing teams to review transactions and entry activity separately.
+17  See how ticketing would work for your venue.  [H2]
+Direction: Full-width conversion section, concise text and a single primary action.
+Whether you manage a single attraction or several recreation locations, we can show you how ticket sales, visitor access and on-site operations fit together on Yodel.
 CTA: Book a demo → /contact
 PAGE 05  /  CONTENT SPECIFICATION
 Discount Pass Verification
