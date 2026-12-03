@@ -61,7 +61,9 @@ for p in seo:
     blocks = re.findall(r"<(?:h1|h2|h3|p|summary|div class=\"yd-accordion-body\"|span class=\"mark\"|a|button|label|option)[^>]*>([\s\S]*?)</(?:h1|h2|h3|p|summary|div|span|a|button|label|option)>", main)
     extra = []
     for b in blocks:
-        t = norm(re.sub(r"<[^>]+>", " ", b)).replace("optional", "").strip(" ()")
+        raw = norm(re.sub(r"<[^>]+>", " ", b))
+        t = raw.replace("optional", "").strip(" ()")
+        if raw in docnorm: continue
         # Allowed by the document's shared interface copy: "Explore [product / solution]"
         # card links; the form's select prompt and the hidden spam-trap label.
         if t.startswith("explore ") or t in ("select one", "leave this empty"): continue

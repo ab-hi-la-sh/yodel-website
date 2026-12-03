@@ -591,3 +591,215 @@
     });
   }
 })();
+
+// Chatterpillar page (src/chatterpillar.mjs). Every part reads complete without this.
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn, opts) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, opts || { threshold: 0.25 }).observe(el);
+  };
+
+  // 01 Hero conversation: plays opening hours, then a reported issue, on a loop while in view.
+  // A preset question plays that conversation and stops the loop.
+  var demo = document.querySelector('[data-cpdemo]');
+  if (demo) {
+    var log = demo.querySelector('.cp-log'), chips = demo.querySelectorAll('[data-cp-play]');
+    var timers = [], auto = true, visible = false, order = ['hours', 'issue'], k = 0, running = false;
+    var clear = function () { timers.forEach(clearTimeout); timers = []; };
+    var play = function (name, done) {
+      clear(); running = true;
+      var tpl = demo.querySelector('[data-cp-script="' + name + '"]');
+      var parts = Array.prototype.slice.call(tpl.content.children);
+      each(chips, function (c) { c.classList.toggle('on', c.getAttribute('data-cp-play') === name); });
+      var t = 300;
+      parts.forEach(function (p) {
+        var bot = p.classList.contains('cp-row');
+        if (bot && !reduce) {
+          timers.push(setTimeout(function () { var ty = document.createElement('div'); ty.className = 'cp-row cp-typing'; ty.innerHTML = p.querySelector('.cp-av').outerHTML + '<div class="cp-b cp-a"><i></i><i></i><i></i></div>'; log.appendChild(ty); }, t));
+          t += 900;
+        }
+        timers.push(setTimeout(function () { var ty = log.querySelector('.cp-typing'); if (ty) ty.remove(); log.appendChild(p.cloneNode(true)); while (log.children.length > 7) log.removeChild(log.firstElementChild); }, t));
+        t += bot ? 1500 : 900;
+      });
+      timers.push(setTimeout(function () { running = false; if (done) done(); }, t + 2200));
+    };
+    var loop = function () { if (!auto || !visible) return; play(order[k++ % order.length], loop); };
+    each(chips, function (c) {
+      c.tabIndex = 0;
+      c.addEventListener('click', function () { auto = false; play(c.getAttribute('data-cp-play')); });
+    });
+    demo.removeAttribute('aria-hidden');
+    demo.querySelector('.cp-chat').setAttribute('aria-hidden', 'true');
+    demo.querySelector('.cp-chips').removeAttribute('aria-hidden');
+    if (reduce) return;
+    log.innerHTML = '';
+    seen(demo, function (v) { visible = v; if (v && auto && !running) loop(); });
+  }
+
+  // 03 Outcomes replay on hover.
+  each(document.querySelectorAll('[data-cpplay]'), function (el) {
+    el.addEventListener('mouseenter', function () {
+      if (reduce) return;
+      el.classList.add('replay'); void el.offsetWidth; el.classList.remove('replay');
+    });
+  });
+
+  // 04 Knowledge map: a source lights its lane and changes the answer; cycles until chosen.
+  var arch = document.querySelector('[data-cparch]');
+  if (arch) {
+    var srcs = arch.querySelectorAll('.cp-srcbtn'), cur = 0, timer = null, chosen = false;
+    var set = function (i) {
+      cur = i; arch.setAttribute('data-on', i);
+      each(srcs, function (b) { b.setAttribute('aria-pressed', +b.getAttribute('data-k') === i ? 'true' : 'false'); });
+    };
+    each(srcs, function (b) { b.addEventListener('click', function () { chosen = true; clearInterval(timer); set(+b.getAttribute('data-k')); }); });
+    if (!reduce) seen(arch, function (v) {
+      clearInterval(timer);
+      if (v && !chosen) timer = setInterval(function () { set((cur + 1) % srcs.length); }, 3600);
+    });
+  }
+
+  // 04 Retrieval lens: three visitor questions; each shows what keyword-only search finds
+  // beside what keyword + semantic search finds. Cycles while in view until a tab is chosen.
+  var lens = document.querySelector('[data-cplens]');
+  if (lens) {
+    var ltabs = lens.querySelectorAll('.cp-lens-tabs button'), lcur = 0, ltimer, lchosen = false;
+    var lset = function (i) {
+      lcur = i; lens.setAttribute('data-q', i);
+      each(ltabs, function (t) { var on = +t.getAttribute('data-q') === i; t.classList.toggle('on', on); });
+    };
+    each(ltabs, function (t) { t.addEventListener('click', function () { lchosen = true; clearInterval(ltimer); lset(+t.getAttribute('data-q')); }); });
+    if (!reduce) seen(lens, function (v) {
+      clearInterval(ltimer);
+      if (v && !lchosen) ltimer = setInterval(function () { lset((lcur + 1) % ltabs.length); }, 5200);
+    });
+  }
+
+  // 07b Smaller requests, sorted: each new request drops in under the assistant, then
+  // travels to its lane (311 and support, or the task backlog); the lane count ticks up.
+  var sorter = document.querySelector('[data-cpsort]');
+  if (sorter && !reduce) {
+    var feed = [].map.call(sorter.querySelectorAll('[data-feed] span'), function (x) { return [x.getAttribute('data-l'), x.textContent]; });
+    var drop = sorter.querySelector('[data-drop]'), si = 0, stimer, ids = { a: 483, b: 1049 };
+    var lane = { a: sorter.querySelector('.cp-sl-a'), b: sorter.querySelector('.cp-sl-b') };
+    var step = function () {
+      var it = feed[si++ % feed.length], l = it[0];
+      var fly = document.createElement('span');
+      fly.className = 'cp-fly ' + l; fly.textContent = it[1]; drop.appendChild(fly);
+      setTimeout(function () {
+        var ul = lane[l].querySelector('ul'), r = ul.getBoundingClientRect(), f = fly.getBoundingClientRect();
+        var dx = (r.left + r.width / 2) - (f.left + f.width / 2), dy = r.top + 22 - (f.top + f.height / 2);
+        fly.style.animation = 'none'; void fly.offsetWidth;
+        fly.style.transform = 'translate(calc(-50% + ' + dx + 'px),' + dy + 'px) scale(.8)'; fly.style.opacity = '0';
+        setTimeout(function () {
+          fly.remove();
+          var li = document.createElement('li'); li.className = 'new';
+          var id = l === 'a' ? 'Case 00' + (ids.a++) : '#' + (ids.b++);
+          li.innerHTML = '<span></span><em></em>'; li.firstChild.textContent = it[1]; li.lastChild.textContent = id;
+          ul.insertBefore(li, ul.firstChild);
+          while (ul.children.length > 4) ul.removeChild(ul.lastChild);
+          var n = lane[l].querySelector('[data-n]'); n.textContent = +n.textContent + 1;
+        }, 650);
+      }, 1100);
+    };
+    seen(sorter, function (v) { clearInterval(stimer); if (v) { step(); stimer = setInterval(step, 2400); } });
+  }
+
+  // 05 Settings console: the capability being read lights its block; the controls work.
+  var cfg = document.querySelector('[data-cpcfg]');
+  if (cfg) {
+    var caps = cfg.querySelectorAll('.cp-cap'), blks = cfg.querySelectorAll('.cp-blk'), con = cfg.querySelector('.cp-con');
+    var light = function (i) {
+      con.classList.add('cp-cfg-live');
+      each(caps, function (c) { c.classList.toggle('on', +c.getAttribute('data-i') === i); });
+      each(blks, function (b) { b.classList.toggle('on', +b.getAttribute('data-b') === i); });
+    };
+    if ('IntersectionObserver' in window && window.innerWidth > 900) {
+      var cio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) light(+e.target.getAttribute('data-i')); }); }, { rootMargin: '-45% 0px -45% 0px' });
+      each(caps, function (c) { cio.observe(c); });
+    }
+    each(caps, function (c) { c.addEventListener('focus', function () { light(+c.getAttribute('data-i')); }); c.addEventListener('mouseenter', function () { light(+c.getAttribute('data-i')); }); });
+    var sticky = cfg.querySelector('.cp-ctl-sticky');
+    sticky.removeAttribute('aria-hidden');
+    each(sticky.querySelectorAll('button, input'), function (el) { el.tabIndex = 0; });
+    var ans = cfg.querySelector('[data-cp-ans]'), greet = cfg.querySelector('[data-cp-greet]'), pname = cfg.querySelector('[data-cp-pname]'), prev = cfg.querySelector('.cp-prev');
+    var swap = function (el, text) { el.style.opacity = 0; setTimeout(function () { el.textContent = text; el.style.opacity = 1; }, 180); };
+    var range = cfg.querySelector('[data-cp-prec]');
+    range.setAttribute('aria-label', 'Response precision');
+    var band = -1;
+    range.addEventListener('input', function () {
+      var v = +range.value, b = v >= 65 ? 2 : v >= 30 ? 1 : 0;
+      if (b === band) return; band = b;
+      swap(ans, [
+        'The snack bar by Lot A is open 10 AM to 6 PM, and there are cafés along Main Street, a short walk away.',
+        'I don’t have restaurant listings, but the snack bar by Lot A is open 10 AM to 6 PM.',
+        'I can help with North Beach park information. For local dining, the town visitor center can help.'][b]);
+    });
+    var greets = ['Hi there! How can I help you today?', 'Good afternoon. How may I assist you?', 'How can I help?'];
+    each(cfg.querySelectorAll('[data-cp-tone] button'), function (b) {
+      b.addEventListener('click', function () {
+        each(cfg.querySelectorAll('[data-cp-tone] button'), function (x) { x.classList.toggle('on', x === b); });
+        swap(greet, greets[+b.getAttribute('data-t')]); light(1);
+      });
+    });
+    var names = ['North Beach', 'State Parks', 'City Recreation'];
+    each(cfg.querySelectorAll('[data-cp-asst] button'), function (b) {
+      b.addEventListener('click', function () {
+        each(cfg.querySelectorAll('[data-cp-asst] button'), function (x) { x.classList.toggle('on', x === b); });
+        swap(pname, names[+b.getAttribute('data-a')]); light(2);
+      });
+    });
+    each(cfg.querySelectorAll('[data-cp-sw] button'), function (b) {
+      b.setAttribute('aria-label', 'Color ' + b.getAttribute('data-c'));
+      b.addEventListener('click', function () {
+        each(cfg.querySelectorAll('[data-cp-sw] button'), function (x) { x.classList.toggle('on', x === b); });
+        prev.style.setProperty('--cp-c', b.getAttribute('data-c')); light(3);
+      });
+    });
+  }
+
+  // 06 and 02: numbers count up when they arrive.
+  each(document.querySelectorAll('.cp-wal [data-count], .cp-qs [data-count]'), function (el) {
+    var to = +el.getAttribute('data-count'), dec = +(el.getAttribute('data-dec') || 0);
+    if (reduce) return;
+    el.textContent = (0).toFixed(dec);
+    seen(el, function (v) {
+      if (!v || el._done) return; el._done = true;
+      var t0 = null, delay = el.closest('.cp-wal') ? 2700 : 900;
+      setTimeout(function () {
+        var step = function (t) { t0 = t0 || t; var p = Math.min(1, (t - t0) / 1100); el.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec); if (p < 1) requestAnimationFrame(step); };
+        requestAnimationFrame(step);
+      }, delay);
+    });
+  });
+
+  // 07 Task story: the step being read sets the stage.
+  var flow = document.querySelector('[data-cpflow]');
+  if (flow && 'IntersectionObserver' in window) {
+    var stage = flow.querySelector('.cp-flow-sticky'), sts = flow.querySelectorAll('.cp-st');
+    var showS = function (i) { stage.setAttribute('data-s', i); each(sts, function (s) { s.classList.toggle('on', +s.getAttribute('data-i') === i); }); };
+    var fio = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) showS(+e.target.getAttribute('data-i')); }); }, { rootMargin: '-45% 0px -45% 0px' });
+    if (window.innerWidth <= 900) { stage.setAttribute('data-s', 3); each(sts, function (s) { s.classList.add('on'); }); }
+    else { each(sts, function (s) { fio.observe(s); }); showS(0); }
+  }
+
+  // 08 CRM: a system's name shows its case; cycles until one is chosen.
+  var crm = document.querySelector('[data-cpcrm]');
+  if (crm) {
+    var ns = crm.querySelectorAll('.cp-crm-n'), ci = 0, ct = null, cchosen = false;
+    var cset = function (i) { ci = i; crm.setAttribute('data-on', i); each(ns, function (b) { b.setAttribute('aria-pressed', +b.getAttribute('data-k') === i ? 'true' : 'false'); }); };
+    each(ns, function (b) { b.addEventListener('click', function () { cchosen = true; clearInterval(ct); cset(+b.getAttribute('data-k')); }); });
+    if (!reduce) seen(crm, function (v) { clearInterval(ct); if (v && !cchosen) ct = setInterval(function () { cset((ci + 1) % ns.length); }, 3200); });
+  }
+
+  // 09 Reporting: a capability lights the part of the dashboard it describes.
+  var rp = document.querySelector('[data-cprp]');
+  if (rp) each(rp.querySelectorAll('.cp-rcaps li'), function (li) {
+    var on = function () { rp.setAttribute('data-on', li.getAttribute('data-k')); };
+    var off = function () { rp.removeAttribute('data-on'); };
+    li.addEventListener('mouseenter', on); li.addEventListener('focus', on);
+    li.addEventListener('mouseleave', off); li.addEventListener('blur', off);
+  });
+})();

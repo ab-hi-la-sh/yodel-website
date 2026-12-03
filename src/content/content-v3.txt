@@ -583,62 +583,146 @@ CTA: Book a demo → /contact
 PAGE 10  /  CONTENT SPECIFICATION
 Chatterpillar
 URL  /products/chatterpillar
-Title tag  AI Visitor Assistant for Parks & Recreation | Chatterpillar  (59 characters)
-Meta description  Chatterpillar by Yodel answers visitor questions from agency information, routes unresolved requests and helps staff capture everyday operational issues.  (153 characters)
-Primary search theme  AI visitor assistant for parks and recreation
-Supporting terms  parks and recreation chatbot, municipal AI assistant, visitor information chatbot, operational request routing
-Page intent  New proposed product page; separate AI visitor service intent from ticketing.
-Schema  WebPage, BreadcrumbList
-Related subject matter  AI visitor assistant; agency knowledge base; retrieval-based answers; public information; support escalation; operational tasks; QR deployment.
+Title tag  AI Chatbot for Parks, Recreation & Municipalities · Yodel
+Meta description  Help visitors find answers, report facility issues and connect with staff. Chatterpillar is an AI support solution for parks, recreation and municipalities.
+Primary search theme  AI chatbot for parks and recreation
+Supporting terms  municipal AI chatbot, AI visitor assistant, AI chatbot for local government, facility issue reporting, QR code chatbot, RAG chatbot for government
+Page intent  Commercial investigation. Source: Chatterpillar_Website_Content_and_SEO.pdf (December 2026).
+Schema  SoftwareApplication, BreadcrumbList
+Related subject matter  AI visitor assistance; knowledge base; keyword and semantic retrieval; operational task management; CRM escalation; Yodel Wallet; QR deployment.
 01  Hero  [H1]
-Direction: Wide recreation setting paired with an authentic assistant conversation about hours or park rules.
-AI-powered visitor assistance for parks and recreation.
-Help visitors find answers in your agency’s own information, route unresolved requests to staff and capture everyday facility issues that need attention.
-CTA: Book a demo → /contact
-02  The information already exists. Finding it is the hard part.  [H2]
-Direction: Show an agency handbook, web pages and a conversational answer with fictional content.
-Most recreation agencies have already published the information visitors need: opening hours, pass requirements, rules for pets, boat launch fees and seasonal notices. But it may be spread across a website, a PDF handbook and documents maintained by different departments. A visitor who cannot locate the right answer will often call or email the agency, even when the answer is publicly available.
-Chatterpillar brings those information sources into organization-level knowledge bases. Documents, PDFs, spreadsheets and website content can be prepared for retrieval by the assistant. When someone asks a question, the system looks for relevant passages using keyword and semantic matching and provides that material to the language model. This enables an assistant to respond using the agency's own information rather than relying solely on general knowledge.
-03  Start with your own information  [H2]
-Direction: Diagram from approved source materials to assistant; avoid claiming perfect accuracy.
-Build a knowledge base from agency documents and website content. Configure the assistant's behavior and how closely it should stay within the supplied information. Visitors can access it through a website embed or a standalone page linked from a QR sign.
-04  Configure the assistant around your service  [H2]
-Direction: Show assistant configuration, knowledge selection and response settings as separate crops.
-A visitor assistant for a lake may need different source material from one used on a town's recreation website. Each Chatterpillar assistant can select the relevant knowledge bases and define its behavior, appearance and deployment. Agencies can prepare common questions and answers as structured content, alongside more general documents. Known question-and-answer material is prioritized during retrieval.
-The precision setting controls how closely the assistant should stay within the supplied knowledge versus drawing on general model knowledge. For a question about a local permit policy, a more restrictive configuration may be appropriate. For general visitor guidance, the agency may choose a different balance. Reliable answers depend on the quality of your sources, testing and a clear path to human assistance.
-05  When a question needs a person  [H2]
-Direction: Two branching conversation examples, one answered and one routed.
-Answer routine enquiries  Surface relevant information from the agency knowledge base.
-Route unresolved requests  Send questions that need further attention to the appropriate human-support workflow.
-Capture everyday issues  Record matters such as a damaged bench or a full bin as assignable tasks where configured, rather than losing them in an inbox.
-06  Not every issue needs a formal service request  [H2]
-Direction: Three examples: broken bench, full bin and locked gate; show an assignable task record rather than implying emergency dispatch.
-A visitor who notices a damaged bench or an overflowing trash bin may not know whom to contact. The issue might not justify a formal 311 request, but it still needs attention. If it is reported through an ordinary email inbox, it can become difficult to track alongside other public inquiries.
-Chatterpillar can capture these smaller operational issues and route them into a task backlog for staff assignment. When a question cannot be resolved by the assistant, it can be directed to human support or an appropriate CRM ticket workflow. This creates a distinction between questions that can be answered from existing information and requests that require someone to act. Emergency reporting should continue through the agency's designated emergency channels.
-07  Useful beyond the office  [H2]
-Direction: Large on-site photograph with QR signage and a small mobile assistant view.
-Deploy an assistant at a park entrance, facility or trailhead where visitors need information on the spot. Keep agency guidance consistent across supported channels; visitors need connectivity to use the assistant.
-08  Make assistance available where the question arises  [H2]
-Direction: Wide website embed example and QR-linked standalone assistant at a destination.
-A visitor at a trailhead may want to know whether a pass is valid at another location. Someone planning a family outing may need to understand parking, accessibility or opening hours before leaving home. A website embed provides assistance during planning, while a standalone assistant accessed through a QR sign can help at a location with connectivity.
-Keeping answers useful also requires maintaining the underlying information. Chatterpillar supports website ingestion and a paid crawler option for ongoing website updates. Agencies should establish who owns source content, review answers to common questions and update material when fees or rules change. The assistant should reflect the information the agency intends to communicate, not become a parallel source of policy.
-09  Start with the questions your staff answer most  [H2]
-Direction: Implementation narrative with example knowledge-base inventory and test questions.
-A useful first deployment does not require uploading every document the organization has ever produced. Begin with the public information that generates recurring inquiries, such as pass eligibility, payment instructions, opening times and facility rules. Configure a focused assistant, test representative questions and identify which requests should be handed to a person. Add further sources and assistants as the service becomes useful to more teams.
-For managers, the potential benefit is not simply having a chatbot on the website. It is allowing staff to spend less time repeating information and giving unresolved requests a clearer path to the right team. The outcome depends on the quality of the source material, deployment and ongoing management.
-10  Chatterpillar questions  [H2]
-Direction: Accordion.
-Where does the assistant get its answers? From the knowledge sources you select, including documents and website content, with behavior controlled through configuration.
-Does it replace our support team? No. It can handle routine questions and route matters that require staff judgment.
-Can we use it on our existing website? Yes. Website embedding and standalone deployment are supported.
-Does Chatterpillar replace our public website? No. It makes existing information easier to find, using selected agency knowledge sources. The website remains an important authoritative source.
-What if an answer is not in our knowledge base? The assistant’s configuration determines how closely it stays to agency sources. Unresolved requests can be routed to staff; no AI system can guarantee every answer.
-Can we use separate assistants for separate locations? Assistants can select different knowledge bases and behavior settings. Configure each around the intended audience and service.
-Can it report a maintenance issue? It can capture minor operational issues and route them to an assignable task backlog. Emergencies should follow the designated emergency channels.
-11  Make visitor information easier to find  [H2]
-Direction: CTA with a link to relevant webinar only when available.
-See how Chatterpillar could answer questions and route requests for your agency.
-CTA: Book a demo → /contact; Explore webinars → /resources/webinars
+Direction: Large split-screen hero. Content on the left, an interactive Chatterpillar conversation on the right. Demonstrate a visitor asking about park operating hours, followed by reporting a facility issue. Avoid generic AI illustrations.
+AI-powered visitor assistance. Built for public services.
+Give visitors the information they need, wherever they are. Chatterpillar answers questions using your organization’s knowledge, connects visitors with customer support and helps your team manage everyday operational requests.
+CTA: Book a demo → /contact; Explore how it works → /products/chatterpillar#how-it-works
+02  Your team has more important things to do than answer the same question twice.  [H2]
+Direction: Large editorial headline with two supporting visual panels. One showing repetitive visitor enquiries and another showing everyday facility maintenance issues. Keep the presentation relatable rather than overly dramatic.
+What time does the park close? Can I bring my dog? Where can I buy a seasonal pass? Is the boat launch open?
+For parks, recreation departments and municipalities, these questions make up a considerable portion of everyday visitor enquiries. The information usually exists somewhere on the organization’s website, in a handbook or within a policy document. Finding it, however, isn’t always easy.
+Then there are the smaller operational issues. An overflowing trash can, a damaged picnic table or a restroom that needs attention. These may not warrant a formal 311 request, but they still need to reach someone who can address them.
+Chatterpillar helps organizations manage both, making information more accessible to the public while giving staff a structured way to handle requests that require their attention.
+03  More than answers. A better way to manage visitor requests.  [H2]
+Direction: Three spacious visual cards with distinct product illustrations. Each card should demonstrate an actual interaction and its outcome, rather than using decorative icons alone.
+From a simple question about opening hours to an issue that requires staff intervention, Chatterpillar helps visitors get to the right outcome.
+Answer visitor questions  Provide relevant answers using your organization’s documents, policies, FAQs and website content, without requiring visitors to search through multiple sources.
+Connect visitors with support  When a question requires human assistance, route the request to your customer support team or create a ticket within your existing CRM.
+Capture operational issues  Turn everyday facility and maintenance requests into assignable tasks, giving your team a way to track issues that might otherwise go unreported.
+04  Make the information you already have easier to find.  [H2]
+Direction: Use a large knowledge architecture illustration showing multiple information sources feeding into Chatterpillar, followed by a visitor receiving a relevant answer. Accompany this with an actual knowledge base interface screenshot. Illustration sequence: Handbooks, PDFs, FAQs / Excel and website → Your organization’s knowledge (keyword + semantic retrieval) → Chatterpillar → Relevant visitor response.
+Your organization has spent years building policies, visitor guides, operating procedures and public information. Chatterpillar makes that knowledge accessible through a simple conversation.
+Bring information from multiple sources into a centralized knowledge base. Instead of asking visitors to navigate website menus, download PDFs or contact your office, Chatterpillar retrieves relevant information and uses it to formulate an answer.
+Handbooks and guides  Make visitor regulations, facility guidelines, operating procedures and seasonal information accessible without requiring people to read lengthy documents.
+PDFs and documents  Use existing policies, application instructions, permit requirements and other organizational documents as sources of information.
+Spreadsheets and FAQs  Upload structured questions and answers for common enquiries, giving your organization greater control over how frequently asked questions are addressed.
+Website content  Bring information from your existing website into the knowledge base, making important details easier to discover through natural conversation.
+Find the right information, not just matching words.
+Chatterpillar combines keyword-based retrieval with semantic search to understand what a visitor is asking, even when their wording differs from the information in your documents.
+Frequently asked questions can be prioritized over broader document searches, helping the assistant deliver established answers to common enquiries.
+05  AI that works within the parameters you set.  [H2]
+Direction: Alternating image and text sections, using actual screenshots of the assistant configuration, precision slider and preset intents. Avoid presenting all five capabilities in a conventional feature grid.
+Public agencies need to be particularly careful about the information they provide. An incorrect answer about eligibility, parking regulations or facility access can create confusion for visitors and additional work for staff.
+Chatterpillar gives your organization control over the knowledge, behavior and scope of each AI assistant.
+Control response precision  Determine how closely the assistant should adhere to your organization’s knowledge base. A higher precision setting restricts responses more closely to the information you provide, while a lower setting allows broader conversational coverage.
+Define how your assistant communicates  Configure its tone, personality, response instructions and fallback behavior. Establish how it should respond when information is unavailable or a request requires human assistance.
+Create assistants for different purposes  Configure individual assistants with different knowledge bases and instructions. A beach visitor assistant, for example, may need different information from one supporting a statewide park system or a municipal recreation department.
+Customize the visitor experience  Configure the appearance of your assistant to complement your organization’s website and visual identity.
+Make common requests easier  Add predefined action buttons for frequently requested services, such as reporting a facility issue or asking a common question, so visitors can begin an interaction without having to type a message.
+06  Help visitors with more than general information.  [H2]
+Direction: Large conversational interface alongside a Yodel Wallet screen. Make the account integration the focal point. Do not depict purchasing through the assistant until that functionality is released. Illustrative conversation (sample data): Hi! How can I help you today? / Can you tell me my Yodel Wallet balance? / Here’s your current wallet balance. / Yodel Wallet: $25.00 available balance.
+A visitor asking about their pass or wallet balance needs information specific to their account, not another set of instructions explaining where to find it.
+Chatterpillar integrates with the Yodel Wallet, allowing visitors to retrieve their wallet balance directly through a conversation.
+For organizations already using Yodel for ticketing, digital passes and vehicle permits, this connects visitor assistance with the platform their visitors already use.
+It also gives agencies an opportunity to make account-related information more accessible without adding to the volume of routine customer support enquiries.
+CTA: Explore Yodel Wallet → /products/wallet
+07  Not every issue needs a 311 ticket.  [H2]
+Direction: This should be one of the largest and most prominent sections on the page. Show a visitor conversation transitioning into an actual task management interface, including the task description, assignee, comments and status. Use facility photography to establish real-world context.
+A visitor notices a broken bench at a park. Someone finds a restroom that needs cleaning. A family arrives at a picnic area where a trash can is overflowing.
+These are everyday operational issues that matter to the visitor experience. Yet they often go unreported because the process of raising a formal service request feels disproportionate to the problem.
+Chatterpillar provides a simpler way to capture these requests and make them available to the staff responsible for addressing them.
+Rather than sending every issue into a formal 311 or customer support system, smaller operational requests can be recorded in a dedicated task backlog.
+From a visitor’s report to a resolved issue.
+01  Capture the issue  A visitor reports a problem through Chatterpillar, either by typing a message or selecting a predefined action.
+02  Create a task  The request is captured in the operational backlog, giving staff a central place to review incoming issues.
+03  Assign responsibility  Allocate the task to the appropriate team member and add comments as the issue is investigated or addressed.
+04  Track and resolve  Follow the progress of the request through to closure, maintaining a record of the work undertaken.
+Give smaller requests the attention they deserve.
+By maintaining a separate workflow for everyday operational issues, your organization can keep formal customer service channels focused on requests that require them, while still addressing the smaller problems that affect the quality of public facilities.
+08  Connect with the customer support systems you already use.  [H2]
+Direction: Spacious integration logo row, followed by a simple visual showing a visitor request being escalated into a CRM support ticket. The section should communicate compatibility and continuity rather than focus heavily on integration architecture.
+Some questions need more than an AI-generated answer. A visitor may have an issue with a payment, a specific permit application or a request that requires an authorized member of staff.
+When Chatterpillar cannot resolve a question, it can direct the visitor to human assistance or route the request into your organization’s customer support system.
+This allows agencies to introduce AI-powered visitor assistance without having to replace their existing CRM and established support processes.
+HubSpot • Salesforce • ServiceNow
+Chatterpillar supports MCP-based communication for connected integrations, enabling the assistant to interact with supported external systems rather than being limited to static information retrieval.
+09  Understand what visitors need and how your team responds.  [H2]
+Direction: Lead with a large, actual Chatterpillar reporting dashboard. Place the four supporting capabilities underneath. Use a dashboard that demonstrates task volume, resolution rates, assignee tracking and timeline activity.
+Introducing an AI assistant should give your organization more visibility into visitor services, not less.
+Chatterpillar maintains a history of conversations and provides reporting for each assistant, helping managers understand the requests being received, the issues that require staff attention and how those issues are being resolved.
+Conversation history  Review previous visitor interactions to understand the questions being asked, identify gaps in your knowledge base and improve the information available to the public.
+Conversation exports  Export conversation records in CSV format for further analysis, internal reporting or service improvement initiatives.
+Task creation and resolution  Monitor the volume of operational requests being captured and understand how effectively your team is progressing them towards resolution.
+Staff assignment and timelines  See how tasks are distributed across team members and follow activity over time, giving supervisors greater visibility into operational responsibilities.
+Over time, these insights can help agencies identify recurring visitor concerns, improve public information and make more informed decisions about where staff attention is needed.
+10  Available wherever visitors need assistance.  [H2]
+Direction: Three large photographic panels with embedded product interfaces. Give particular prominence to on-site QR deployment, which differentiates Chatterpillar from a conventional website chatbot.
+Visitor questions don’t always arise while someone is browsing your website. They happen at park entrances, beach access points, parking lots and facilities where a member of staff may not be available.
+Chatterpillar can be deployed across both digital and physical visitor touchpoints.
+On your website  Embed Chatterpillar into your existing website so visitors can get help while exploring facilities, planning their visit or looking for permit information.
+At your physical locations  Provide access to a standalone assistant through QR codes placed at entrances, parking areas, trailheads and recreation facilities with internet connectivity.
+Across departments and destinations  Configure different assistants for different locations or services, with information and response behavior relevant to each operating environment.
+Visitors can access assistance through their browser without downloading another application.
+11  Keep your visitor information current.  [H2]
+Direction: Split layout with knowledge management copy on the left and an illustration of website content being updated and reflected in the knowledge base on the right. Mention that automated web crawling is an optional add-on.
+Park operating hours change with the seasons. Beaches introduce new permit requirements. Facilities close for maintenance, and municipalities update their policies.
+An AI assistant is only useful when the information it works with remains relevant.
+Your team can update the Chatterpillar knowledge base by adding or replacing documents, revising frequently asked questions and updating the information available to each assistant.
+For organizations that regularly publish information on their websites, an optional automated web crawler can keep website-derived knowledge current as content changes, reducing the need for repeated manual uploads.
+Your existing website can remain an important source of public information, with Chatterpillar providing a more convenient way for visitors to find it.
+12  Built around the way public services operate.  [H2]
+Direction: Use a large photographic grid with six destination-specific cards. Each card should contain enough text to communicate a distinct operational use case. Avoid small thumbnail imagery.
+Different organizations face different visitor enquiries and operational demands. Chatterpillar allows you to configure the assistant around the services you provide, the information you maintain and the requests your staff need to manage.
+Parks and recreation  Answer questions about operating hours, park regulations, day-use fees, annual permits and available facilities. Capture maintenance requests from visitors across multiple recreation locations. → /areas-we-serve/parks
+Beaches  Help visitors understand beach access requirements, resident eligibility, seasonal passes, parking regulations and facility information without adding to the workload of seasonal staff. → /areas-we-serve/beaches
+Municipalities  Make public policies, service information and frequently requested guidance easier for residents to access. Route requests requiring staff attention into established support systems.
+Events and public venues  Help guests find information about admission, parking, venue rules, operating schedules and facilities, particularly during periods of high visitor demand. → /areas-we-serve/fairs-and-festivals
+Recreation facilities  Provide information about session schedules, admission requirements, pass programs and facility guidelines, while making it easier to report everyday operational issues. → /areas-we-serve/pools
+Trails and remote destinations  Make trail regulations, fee information and facility guidance more accessible through QR-linked assistants, while giving visitors a channel for reporting issues when staff are not present. → /areas-we-serve/trails
+13  We’ll help you get started. You’ll have control from there.  [H2]
+Direction: Four-step horizontal implementation timeline on desktop, stacked vertically on mobile. Use minimal visual elements and generous spacing. This section should reduce concerns about implementation effort and ongoing vendor dependency.
+Introducing AI into your visitor services does not need to become a lengthy internal technology project.
+Yodel assists with the initial implementation of Chatterpillar, helping your organization prepare its knowledge base, configure its assistants and establish the appropriate visitor support workflows.
+01  Bring your information together  Identify the documents, website content, policies and frequently asked questions that your assistant should draw from.
+02  Configure your assistant  Establish its knowledge sources, response behavior, precision settings, appearance and escalation instructions.
+03  Connect and deploy  Configure the relevant support integrations and make the assistant available through your website or QR-linked standalone pages.
+04  Manage it on your terms  Following implementation and training, your team can update knowledge sources, adjust assistant settings, review conversations and manage operational tasks without depending on Yodel for every routine change.
+14  Better visitor services without adding to your team’s workload.  [H2]
+Direction: A spacious, contrasting background section with large typography and four outcome statements. Avoid unverified percentage improvements, numerical claims or artificial statistics.
+Chatterpillar helps public agencies extend the reach of their existing teams by making routine information easier to access and requests easier to manage.
+Reduce repetitive enquiries  Give visitors direct access to information that would otherwise require a phone call, email or visit to a staffed information desk.
+Make information more accessible  Allow visitors to ask questions naturally instead of navigating multiple pages, documents and policy resources.
+Improve operational responsiveness  Capture everyday facility issues in a structured workflow, giving staff greater visibility into requests that need their attention.
+Make better use of staff time  Help customer support and operational teams spend less time responding to routine questions and more time addressing requests that require their expertise.
+15  Frequently asked questions  [H2]
+Direction: Expandable FAQ accordion. All questions and answers should remain accessible and crawlable in the page’s HTML.
+What is Chatterpillar? Chatterpillar is an AI-powered visitor assistance and operational support solution for parks, recreation agencies and municipalities. It answers questions using your organization’s information, routes unresolved enquiries to customer support and captures everyday operational issues as assignable tasks.
+How is Chatterpillar different from a conventional website chatbot? Beyond answering questions, Chatterpillar supports operational task management, CRM integrations, configurable AI behavior and connected visitor services through the Yodel Wallet. It can also be deployed at physical locations using QR codes.
+Does Chatterpillar use our own information to answer questions? Yes. Your organization can create knowledge bases using handbooks, PDFs, spreadsheets, structured FAQs and website content. Each assistant can be configured to draw from the knowledge bases relevant to its purpose.
+How does Chatterpillar retrieve information? Chatterpillar uses retrieval-augmented generation (RAG), combining keyword matching and semantic similarity to retrieve relevant content before generating a response. Documents can be processed using general chunking, structured Q&A pairs or whole-document retrieval. Structured Q&A content can be prioritized for frequently asked questions.
+Can we control how strictly the AI follows our information? Yes. A configurable precision setting determines how closely the assistant should adhere to your knowledge base. You can also define response instructions and fallback behavior for questions it cannot adequately answer. These controls help reduce off-source responses but do not guarantee that every AI-generated answer will be correct.
+What happens when Chatterpillar cannot answer a question? The assistant can direct the visitor to human assistance or route the request into a supported CRM, depending on your organization’s configuration and escalation workflow.
+Does Chatterpillar replace our existing 311 system? It does not need to. Chatterpillar complements established public service workflows by capturing smaller operational issues that may not require a formal 311 request, while supporting escalation for matters that require customer service intervention.
+Which CRM systems does Chatterpillar support? Chatterpillar supports integrations with HubSpot, Salesforce and ServiceNow. The appropriate configuration depends on your existing support processes and integration requirements.
+Can we create different assistants for different departments? Yes. Each assistant can have its own knowledge base selection, response instructions, appearance and deployment configuration.
+Can visitors access Chatterpillar without downloading an app? Yes. Chatterpillar can be embedded into an existing website or deployed as a standalone browser-based assistant that visitors can access through a link or QR code.
+Can Chatterpillar automatically update information from our website? An optional web crawler add-on can keep website-derived knowledge current as content changes. Your team can also manually update documents and other knowledge sources.
+Can visitors check their Yodel Wallet balance? Yes. Chatterpillar integrates with the Yodel Wallet, allowing visitors to retrieve their wallet balance through the assistant.
+Can we review conversations and operational requests? Yes. Chatterpillar maintains conversation logs, supports CSV conversation exports and provides per-assistant reporting on task creation, resolution rates, assignees and timeline activity.
+Do we need technical staff to manage Chatterpillar? Yodel assists with the initial implementation and training. Following onboarding, authorized agency staff can manage knowledge sources, configure assistant behavior and handle operational tasks through the administration interface.
+16  Give visitors a better way to get help.  [H2]
+Direction: Full-width conversion section with a deep Yodel green background, large white typography, a yellow primary button and a subtle conversational interface visual.
+See how Chatterpillar can work with your organization’s existing information, visitor services and operational processes.
+From answering everyday questions to helping your team manage facility requests, we’ll show you how the platform can be configured around the needs of your organization.
+CTA: Book a demo → /contact; Explore Yodel products → /products
 PAGE 11  /  CONTENT SPECIFICATION
 Areas We Serve
 URL  /areas-we-serve

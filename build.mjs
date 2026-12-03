@@ -25,6 +25,7 @@ import { readV3 } from './src/v3.mjs';
 import { makePicker } from './src/pick.mjs';
 import { makeHome } from './src/home.mjs';
 import { makePayByPlate } from './src/paybyplate.mjs';
+import { makeChatterpillar } from './src/chatterpillar.mjs';
 import { chalk } from './src/chalk.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -516,6 +517,7 @@ function renderV3(model, file) {
     // Linked cards carry the document's shared secondary action, "Explore [product / solution]".
     s.cards.forEach((c) => { if (c.a.href) c.a['link-label'] = `Explore ${c.a.title}`; });
     if (file === 'PayByPlate') { const r = makePayByPlate({ paras, buttons, picture, faqSection, cta })(s, last); if (r) return r; }
+    if (file === 'Chatterpillar') { const r = makeChatterpillar({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (i === 0) {
       if (file === 'Main') { s.leads = s.paras.slice(0, 1); s.paras = s.paras.slice(1); return driveHero(s); }
       const v = HERO[file] ? null : pick(s.dir, { hero: !/no large lifestyle image|utility-first|split contact form/i.test(s.dir) });
@@ -691,6 +693,8 @@ function jsonLd(file) {
       if (parentPath) crumbs.push({ name: nameOf(PARENT[parentPath]), url: ORIGIN + parentPath });
       crumbs.push({ name: p.name, url });
       graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
+    } else if (type === 'SoftwareApplication') {
+      graph.push({ '@type': 'SoftwareApplication', '@id': url + '#software', name: p.name, url, description: p.description, applicationCategory: 'BusinessApplication', operatingSystem: 'Web browser', publisher: { '@id': org['@id'] } });
     } else graph.push({ '@type': type, '@id': url + '#page', url, name: p.title, description: p.description, isPartOf: { '@id': ORIGIN + '/#website' } });
   }
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
@@ -708,6 +712,9 @@ function page(file, main) {
 <meta name="description" content="${esc(p.description)}">${PRODUCTION ? '' : '\n<meta name="robots" content="noindex, nofollow">'}
 <link rel="canonical" href="${url}">
 <meta name="theme-color" content="#F8F7F2">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yodel Pass">
 <meta property="og:title" content="${esc(p.title)}">
@@ -752,6 +759,9 @@ fs.cpSync(path.join(ROOT, 'assets/js'), path.join(OUT, 'assets/js'), { recursive
 fs.cpSync(path.join(ROOT, 'assets/img'), path.join(OUT, 'assets/img'), { recursive: true });
 fs.cpSync(path.join(ROOT, 'assets/drive'), path.join(OUT, 'assets/drive'), { recursive: true });
 fs.cpSync(path.join(ROOT, 'assets/logos'), path.join(OUT, 'assets/logos'), { recursive: true });
+// Favicon: the Yodel "Y" mark (SVG, ICO for older browsers, PNGs for home screens).
+for (const f of ['favicon.svg', 'apple-touch-icon.png', 'icon-512.png']) fs.copyFileSync(path.join(ROOT, 'assets', f), path.join(OUT, 'assets', f));
+fs.copyFileSync(path.join(ROOT, 'favicon.ico'), path.join(OUT, 'favicon.ico'));
 
 const built = [];
 // Pages come from the V3 content document; page numbers match seo.json.

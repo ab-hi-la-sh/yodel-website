@@ -103,10 +103,10 @@
   "num": "10",
   "name": "Chatterpillar",
   "url": "/products/chatterpillar",
-  "title": "AI Visitor Assistant for Parks & Recreation | Chatterpillar",
-  "description": "Chatterpillar by Yodel answers visitor questions from agency information, routes unresolved requests and helps staff capture everyday operational issues.",
+  "title": "AI Chatbot for Parks, Recreation & Municipalities · Yodel",
+  "description": "Help visitors find answers, report facility issues and connect with staff. Chatterpillar is an AI support solution for parks, recreation and municipalities.",
   "schema": [
-   "WebPage",
+   "SoftwareApplication",
    "BreadcrumbList"
   ]
  },
