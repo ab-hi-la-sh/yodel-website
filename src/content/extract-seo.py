@@ -1,7 +1,7 @@
-"""Pull per-page SEO fields from the approved content rewrite (content-rewrite.txt) into seo.json."""
+"""Pull per-page SEO fields from the approved V3 content (content-v3.txt) into seo.json."""
 import json, re, pathlib
 here = pathlib.Path(__file__).parent
-lines = (here / "content-rewrite.txt").read_text(encoding="utf-8").splitlines()
+lines = (here / "content-v3.txt").read_text(encoding="utf-8").splitlines()
 pages, cur = [], None
 for i, l in enumerate(lines):
     m = re.match(r"PAGE (\d\d)\s+/\s+CONTENT SPECIFICATION", l)

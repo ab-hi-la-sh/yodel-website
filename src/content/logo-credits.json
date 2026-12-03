@@ -1,0 +1,78 @@
+{
+ "ma-dcr": {
+  "name": "Massachusetts DCR",
+  "source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Massachusetts_Department_of_Conservation_and_Recreation.svg",
+  "licence": "Public domain (official insignia)",
+  "attribution": null
+ },
+ "mn-dnr": {
+  "name": "Minnesota DNR",
+  "source": "https://commons.wikimedia.org/wiki/File:MinnesotaDNR2018Logo.jpg",
+  "licence": "Public domain (trademarked)",
+  "attribution": null
+ },
+ "long-beach": {
+  "name": "City of Long Beach, NY",
+  "source": "https://www.longbeachny.gov/ (site footer logo)",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "babylon": {
+  "name": "Town of Babylon, NY",
+  "source": "https://commons.wikimedia.org/wiki/File:Town_of_Babylon_Seal.png",
+  "licence": "Public domain (official seal)",
+  "attribution": null
+ },
+ "merced": {
+  "name": "Merced Irrigation District",
+  "source": "https://mercedid.org/ (site header logo, cropped to the MID lockup)",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "sutter": {
+  "name": "Sutter County, CA",
+  "source": "https://commons.wikimedia.org/wiki/File:Seal_of_Sutter_County,_California.png",
+  "licence": "Public domain (official insignia)",
+  "attribution": null
+ },
+ "alaska-dotpf": {
+  "name": "Alaska DOT&PF",
+  "source": "https://commons.wikimedia.org/wiki/File:DOTPF-logo-color-600res-4x4.jpg",
+  "licence": "CC BY-SA 4.0",
+  "attribution": {
+   "by": "Dot.ask.907",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:DOTPF-logo-color-600res-4x4.jpg"
+  }
+ },
+ "vfw": {
+  "name": "Veterans of Foreign Wars",
+  "source": "Client-supplied screenshot of the current site's customer logos (2026-12-03); replace with the original file",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "myrtle-beach": {
+  "name": "City of Myrtle Beach, SC",
+  "source": "Client-supplied screenshot of the current site's customer logos (2026-12-03); replace with the original file",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "evanston": {
+  "name": "City of Evanston, IL",
+  "source": "Client-supplied screenshot of the current site's customer logos (2026-12-03); replace with the original file",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "belmont-stakes": {
+  "name": "Belmont Stakes",
+  "source": "Client-supplied screenshot of the current site's customer logos (2026-12-03); replace with the original file",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ },
+ "saratoga": {
+  "name": "Saratoga Race Course",
+  "source": "Client-supplied screenshot of the current site's customer logos (2026-12-03); replace with the original file",
+  "licence": "Owner's mark; permission needed",
+  "attribution": null
+ }
+}

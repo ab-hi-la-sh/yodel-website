@@ -1,0 +1,109 @@
+// What each page shows in its picture slots. The content document's art direction for each
+// section (src/content/content-rewrite.txt, "Direction:" lines) decides the pairing.
+import { phone, browser, handheld, panel, screens as s, sourcesDiagram, metricsDiagram } from './mocks.mjs';
+
+// Photographs on disk (assets/img/<name>.webp, plus <name>-800.webp where wide enough).
+// Source: "design" = Yodel Design System concept images; "stand-in" = Wikimedia Commons,
+// credited in the footer when the licence asks (src/content/photo-credits.json).
+export const PHOTOS = {
+  'lakeside-trail': { w: 1536, h: 511, small: true, src: 'design' },
+  'lakeside-wide': { w: 1536, h: 521, small: true, src: 'design' },
+  'park-parking': { w: 1536, h: 598, small: true, src: 'design' },
+  'beach': { w: 758, h: 499, src: 'design' },
+  'boardwalk': { w: 784, h: 487, src: 'design' },
+  'drive-poster': { w: 1280, h: 720, src: 'film' }, // stills from the home film (client video)
+  'festival-evening': { w: 765, h: 496, src: 'design' },
+  'festival-people': { w: 747, h: 487, src: 'design' },
+  'entrance-station': { w: 1920, h: 937, small: true, src: 'stand-in' },
+  'fair-night': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'museum-gallery': { w: 1920, h: 1440, small: true, src: 'stand-in' },
+  'outdoor-pool': { w: 1920, h: 1440, small: true, src: 'stand-in' },
+  'public-pool': { w: 1920, h: 934, small: true, src: 'stand-in' },
+  'trailhead': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'visitor-desk': { w: 1920, h: 1249, small: true, src: 'stand-in' },
+};
+
+export const ALT = {
+  'lakeside-trail': 'Families walking a lakeside trail in a park',
+  'lakeside-wide': 'Wide view of a lakeside recreation area',
+  'park-parking': 'Vehicles parked at a park entrance',
+  'beach': 'Public beach on a clear day',
+  'boardwalk': 'Boardwalk at a public waterfront',
+  'drive-poster': 'A car on a forest road passing the Silverpine National Park entrance sign',
+  'festival-evening': 'Festival grounds in the evening',
+  'festival-people': 'Visitors at an outdoor event',
+  'entrance-station': 'Staffed entrance station at a recreation site',
+  'fair-night': 'Fairground with rides and stalls lit up at night',
+  'museum-gallery': 'Museum gallery with exhibits in glass cases',
+  'outdoor-pool': 'Outdoor public swimming pool on a summer day',
+  'public-pool': 'Swimmers in a public pool with water slides',
+  'trailhead': 'Trail marker at a grassy trailhead',
+  'visitor-desk': 'Information desk in a park visitor center',
+};
+
+// A slot: { photo, inset } photo with a product screen over one corner;
+//         { mock, ground } a product screen on a tinted ground;
+//         { photo } a photograph alone; { pair: [a, b], ground } two screens.
+const stage = (photo, inset) => ({ photo, inset });
+const solo = (mock, ground = 'mint') => ({ mock, ground });
+const pair = (a, b, ground = 'sky') => ({ pair: [a, b], ground });
+
+const plateV = () => phone(s.plateValid());
+const plateU = () => phone(s.plateUnpaid());
+const tix = (...a) => phone(s.ticket(...a));
+const chat = (r) => phone(s.chat(r));
+
+// Asset slots in the order they appear on each design page.
+export const FRAMES = {
+  About: [{ photo: 'lakeside-wide' }],
+  Analytics: [solo(browser(s.dashboard({ rows: ['Region north', 'Lake park', 'North beach', 'Main lot'] })), 'sky'), solo(panel(metricsDiagram(), 'mk-plain'), 'paper')],
+  Areas: [solo(browser(s.dashboard({ title: 'Location report', rows: ['Lake park', 'North beach', 'Trailhead lot', 'Fairgrounds'] })), 'sky')],
+  Beaches: [pair(phone(s.application()), browser(s.queue())), stage('entrance-station', tix('Seasonal beach pass', 'Valid all season', 'Resident')), { photo: 'boardwalk' }],
+  Blog: [{ photo: 'lakeside-wide' }],
+  Chatterpillar: [stage('lakeside-trail', chat(false)), stage('visitor-desk', panel(s.enquiries(), 'mk-float')), solo(panel(sourcesDiagram(), 'mk-plain'), 'paper'), stage('trailhead', chat(true))],
+  DiscountPass: [pair(phone(s.application()), browser(s.queue())), stage('visitor-desk', panel(s.notices(), 'mk-float')), { photo: 'beach' }],
+  Enforcement: [stage('park-parking', plateV()), stage('entrance-station', plateU()), solo(panel(s.states(), 'mk-float'), 'sunwash'), solo(browser(s.dashboard({ title: 'Repeat plates', filter: 'Beach lot B', rows: ['••• 7730', '••• 2915', '••• 0482', '••• 6611'] })), 'sky')],
+  Fairs: [stage('festival-evening', tix('Fair admission', 'Sat 14 Jun', 'Admission')), { photo: 'festival-people' }],
+  Main: [stage('visitor-desk', chat(true))],
+  MobileCashier: [stage('festival-evening', handheld(s.handheld())), pair(browser(s.checkout()), handheld(s.handheld()), 'mint')],
+  Museums: [stage('museum-gallery', tix('Timed entry', 'Sat 14 Jun · 11:00', 'Museum admission')), pair(tix('Timed entry', 'Sat 14 Jun · 11:00', 'Museum admission'), handheld(s.handheld()), 'sunwash')],
+  Parking: [solo(panel(s.settings(), 'mk-float'), 'sky'), stage('entrance-station', plateV()), { photo: 'festival-evening' }],
+  Parks: [{ photo: 'visitor-desk' }, stage('entrance-station', tix('Day-use vehicle pass', 'Today', 'Vehicle')), { photo: 'trailhead' }],
+  PayByPlate: [solo(panel(s.settings(), 'mk-float'), 'sky'), solo(panel(s.states(), 'mk-float'), 'sunwash')],
+  Pools: [stage('public-pool', phone(s.punch())), stage('outdoor-pool', handheld(s.handheld()))],
+  Products: [{ trio: [browser(s.checkout()), plateV(), browser(s.dashboard())], ground: 'mint' }],
+  Resources: [{ photo: 'park-parking' }],
+  Ticketing: [stage('lakeside-wide', browser(s.checkout())), pair(browser(s.checkout()), tix(), 'mint'), solo(browser(s.summary()), 'sky'), stage('fair-night', tix()), solo(browser(s.slots()), 'sunwash')],
+  Trails: [stage('entrance-station', tix('Trailhead day pass', 'Today', 'Day-use fee')), stage('lakeside-wide', browser(s.dashboard({ title: 'Sites', rows: ['North trailhead', 'Lake loop', 'Ridge lot', 'Falls trail'] })))],
+  Wallet: [solo(phone(s.wallet(), 'mk-phone-lg'), 'sunwash'), { trio: [phone(s.confirm()), tix(), phone(s.validated())], ground: 'mint', phones: true }],
+  Webinars: [{ photo: 'lakeside-trail' }],
+};
+
+// Heroes that already carry a photograph in the design: the photograph to use (a sharper or
+// closer subject where one exists) and the small product detail the direction asks for.
+export const HERO = {
+  About: { photo: 'boardwalk' },
+  Areas: { photo: 'lakeside-wide' },
+  Beaches: { photo: 'beach', inset: tix('Seasonal beach pass', 'Valid all season', 'Resident') },
+  CaseStudies: { photo: 'lakeside-wide' },
+  Fairs: { photo: 'fair-night', inset: tix('Fair admission', 'Sat 14 Jun', 'Admission') },
+  Parking: { photo: 'park-parking', inset: plateV() },
+  Parks: { photo: 'lakeside-wide', inset: tix('Day-use vehicle pass', 'Today', 'Vehicle') },
+  PayByPlate: { photo: 'lakeside-trail', inset: plateV() },
+  Trails: { photo: 'trailhead', inset: tix('Trailhead day pass', 'Today', 'Day-use fee') },
+};
+
+// Linked destination cards become photograph tiles.
+export const AREA_PHOTO = {
+  '/areas-we-serve/parks': 'lakeside-wide',
+  '/areas-we-serve/beaches': 'beach',
+  '/areas-we-serve/parking': 'park-parking',
+  '/areas-we-serve/fairs-and-festivals': 'fair-night',
+  '/areas-we-serve/pools': 'public-pool',
+  '/areas-we-serve/museums': 'museum-gallery',
+  '/areas-we-serve/trails': 'trailhead',
+};
+
+// Home: the Pay by Plate section gets the wide operational photograph the direction names.
+export const SECTION_PHOTO = {
+};

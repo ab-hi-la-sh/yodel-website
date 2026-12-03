@@ -1,0 +1,51 @@
+{
+ "trailhead": {
+  "id": "f95486006",
+  "by": "NPS/Diane Renkin",
+  "licence": "Public domain",
+  "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Mountain_Trailhead_(849e148a-b5bf-4f52-805a-421b8f94376d).jpg"
+ },
+ "fair-night": {
+  "id": "f47450892",
+  "by": "Martybiniasz",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Erie_County_Fair_Midway,_2013.jpg"
+ },
+ "entrance-station": {
+  "id": "f192298777",
+  "by": "Rick Obst",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_station_at_Beachside_State_Recreation_Site.jpg"
+ },
+ "visitor-desk": {
+  "id": "f148326924",
+  "by": "NPS",
+  "licence": "Public domain",
+  "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Front_Desk_of_the_Visitor_Center._(a3c3817e-1dd8-b71c-0794-16968decc1ee).JPG"
+ },
+ "outdoor-pool": {
+  "id": "f33589557",
+  "by": "Cjp24",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mussidan-Swimming_pool.jpg"
+ },
+ "public-pool": {
+  "id": "f54580639",
+  "by": "Airman 1st Class Mozer Da Cunha",
+  "licence": "Public domain",
+  "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Barksdale_families_celebrate_summer_at_the_2015_Pool_Bash_150612-F-VO743-044.jpg"
+ },
+ "museum-gallery": {
+  "id": "f17821944",
+  "by": "Daderot",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Ajmera_Gallery_interior_-_Royal_Ontario_Museum_-_DSC09556.JPG"
+ }
+}

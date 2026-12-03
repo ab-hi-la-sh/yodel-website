@@ -6,7 +6,7 @@ Usage: python3 tools/check-copy.py
 """
 import html, json, re, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-doc = (ROOT / "src/content/content-rewrite.txt").read_text(encoding="utf-8").splitlines()
+doc = (ROOT / "src/content/content-v3.txt").read_text(encoding="utf-8").splitlines()
 seo = json.loads((ROOT / "src/content/seo.json").read_text(encoding="utf-8"))
 
 def norm(s):
@@ -22,12 +22,19 @@ for line in doc:
     if line.startswith("Pre-publication approval register"): cur = None
     if cur and line.strip(): secs[cur].append(line.strip())
 docnorm = norm(" ".join(doc))
-skip = re.compile(r"^(URL|Title tag|Meta description|Primary search theme|Supporting terms|Page intent|Schema|Direction:|CTA:|PAGE \d\d)")
+skip = re.compile(r"^(URL|Title tag|Meta description|Primary search theme|Supporting terms|Page intent|Schema|Related subject matter|Direction:|CTA:|PAGE \d\d)")
 fails = 0
+# Sentences the client approved setting as separate, shorter points (2026-12-03).
+SPLITS = {
+    "Visitors can purchase without downloading an app, while your teams validate tickets or vehicle passes and manage the activity in one connected platform.":
+        ["No app to download", "Validate tickets and plates on a phone", "Run it all from one platform"],
+}
 for p in seo:
     f = ROOT / "dist" / ("index.html" if p["url"] == "/" else p["url"][1:] + ".html")
     page = f.read_text(encoding="utf-8")
     main = re.search(r"<main[^>]*>([\s\S]*)</main>", page).group(1)
+    # Product-screen illustrations (decorative, aria-hidden) are not copy.
+    main = re.sub(r"<!--mock-->[\s\S]*?<!--/mock-->", "", main)
     text = norm(re.sub(r"<[^>]+>", " ", main) + " " + " ".join(re.findall(r'alt="([^"]*)"', main)))
     units = []
     for l in secs[p["num"]][1:]:
@@ -40,7 +47,14 @@ for p in seo:
         for part in re.split(r"\s{2,}|\s•\s|\? ", l):
             part = re.sub(r"→\s*\S+", "", part).strip()
             if len(part) > 3: units.append(part)
-    missing = [u for u in units if norm(u) not in text]
+    # A paragraph may be set as separate sentences (with headings or illustrations between):
+    # each sentence must still appear word for word.
+    def found(u):
+        if norm(u) in text: return True
+        if u in SPLITS: return all(norm(x) in text for x in SPLITS[u])
+        sents = re.split(r"(?<=[.!?])\s+(?=[A-Z])", u)
+        return len(sents) > 1 and all(found(x) for x in sents)
+    missing = [u for u in units if not found(u)]
     # The location list is rendered as select options, not one sentence.
     missing = [u for u in missing if not (u.startswith("Type of location (optional:") and all(norm(o) in text for o in u.split(":", 1)[1].strip(" )").split(", ")))]
     # Reverse: block-level text inside main that the document does not contain.
@@ -51,6 +65,8 @@ for p in seo:
         # Allowed by the document's shared interface copy: "Explore [product / solution]"
         # card links; the form's select prompt and the hidden spam-trap label.
         if t.startswith("explore ") or t in ("select one", "leave this empty"): continue
+        # Home film closing line, approved by the client in chat (2026-11-30).
+        if t == "the license plate is the pass. introducing pay by plate": continue
         if len(t) > 3 and t not in docnorm: extra.append(t)
     status = "OK " if not missing and not extra else "FIX"
     fails += bool(missing or extra)
