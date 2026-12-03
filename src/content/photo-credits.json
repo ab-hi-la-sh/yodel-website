@@ -47,5 +47,19 @@
   "licence": "CC0",
   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:Ajmera_Gallery_interior_-_Royal_Ontario_Museum_-_DSC09556.JPG"
+ },
+ "pe-windshield": {
+  "id": "f5047519",
+  "by": "ThorRune",
+  "licence": "Public domain",
+  "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
+ },
+ "pe-lot": {
+  "id": "f178073328",
+  "by": "Tim Hatfield",
+  "licence": "CC0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bus_Transfer_Parking_Lot.jpg"
  }
 }

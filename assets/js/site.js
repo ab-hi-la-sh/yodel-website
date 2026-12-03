@@ -948,3 +948,85 @@
   var an = document.querySelector('[data-tk-an]');
   if (an) tabs(an, '.tk-an-tabs button', an, 'data-v', 5000);
 })();
+
+// Parking Enforcement page (src/enforcement.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.pe-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  // A loop that runs only while its element is on screen and stops for good once clicked.
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+
+  // Plate checks (hero, mobile panel): read the plate, check the records, show the valid pass.
+  each(document.querySelectorAll('[data-pe-chk]'), function (c) {
+    var s = 2;
+    loop(c, 1400, function () { s = (s + 1) % 4; c.setAttribute('data-s', Math.min(s, 2)); });
+  });
+
+  // 03 Workflow: a light moves through the three stalls in turn.
+  var flow = document.querySelector('[data-pe-flow]');
+  if (flow) {
+    var ws = flow.querySelectorAll('.pe-wf'), wi = -1;
+    var wset = function (i) { wi = i; each(ws, function (w, j) { w.classList.toggle('on', j === i); }); };
+    wset(0);
+    loop(flow, 2200, function () { wset((wi + 1) % ws.length); });
+  }
+
+  // 05 Pass programs: the staff screen shows the chosen program's credential.
+  var prog = document.querySelector('[data-pe-prog]');
+  if (prog) {
+    var pcs = prog.querySelectorAll('.pe-pg'), pvs = prog.querySelectorAll('.pe-pg-v'), pi = 0;
+    var pset = function (i) { pi = i; each(pcs, function (x, j) { x.classList.toggle('on', j === i); }); each(pvs, function (x, j) { x.classList.toggle('on', j === i); }); };
+    var pstop = loop(prog, 3200, function () { pset((pi + 1) % pcs.length); });
+    each(pcs, function (x, j) {
+      x.addEventListener('click', function () { pstop(); pset(j); });
+      x.addEventListener('mouseenter', function () { pstop(); pset(j); });
+    });
+  }
+
+  // 06 Decisions: the unmatched plate shows the outcome of whichever response is chosen. The
+  // three are equal choices; the loop only demonstrates each in turn until a card is chosen.
+  var dec = document.querySelector('[data-pe-dec]'), dcards = document.querySelector('[data-pe-dec-cards]');
+  if (dec && dcards) {
+    var un = dec.querySelector('.pe-d-un'), dcs = dcards.querySelectorAll('.pe-dc'), keys = ['', 'rec', '', 'rem', '', 'none'], di = 0;
+    var dset = function (k) { un.setAttribute('data-a', k); each(dcs, function (x) { x.classList.toggle('on', x.getAttribute('data-k') === k); }); };
+    var dstop = loop(dcards, 1700, function () { di = (di + 1) % keys.length; dset(keys[di]); });
+    each(dcs, function (x) { x.addEventListener('click', function () { dstop(); dset(x.getAttribute('data-k')); }); });
+  }
+
+  // 07 Violation record: pointing at a field in the list marks it on the record.
+  var rec = document.querySelector('[data-pe-rec]');
+  if (rec) {
+    var fs = rec.querySelectorAll('.pe-rf'), ri = 0;
+    var rset = function (i) {
+      each(fs, function (x, j) { x.classList.toggle('on', j === i); });
+      each(rec.querySelectorAll('.pe-rec [data-f]'), function (x) { x.classList.toggle('on', +x.getAttribute('data-f') === i); });
+    };
+    var rstop = loop(rec, 2400, function () { ri = (ri + 1) % fs.length; rset(ri); });
+    rset(0);
+    each(fs, function (x, j) { x.addEventListener('mouseenter', function () { rstop(); rset(j); }); });
+  }
+
+  // 09 Reporting: choosing a location reshapes the figures (sample data).
+  var rep = document.querySelector('[data-pe-rep]');
+  if (rep) {
+    var rp = rep.querySelector('.pe-rp'), chips = rep.querySelectorAll('.pe-rp-f span'), kb = rep.querySelectorAll('.pe-rp-kpi b');
+    var data = [[4812, 236, 141, 9], [1904, 71, 44, 3], [2210, 128, 79, 5], [698, 37, 18, 1]], li = 0;
+    var lset = function (i) {
+      li = i; rp.setAttribute('data-loc', i);
+      each(chips, function (c, j) { c.classList.toggle('on', j === i); });
+      each(kb, function (b, j) { b.textContent = data[i][j].toLocaleString('en-US'); });
+    };
+    var lstop = loop(rep, 3000, function () { lset((li + 1) % chips.length); });
+    each(chips, function (c, j) { c.addEventListener('click', function () { lstop(); lset(j); }); });
+    // The dashboard is hidden from screen readers; its chips stay pointer-only.
+  }
+})();

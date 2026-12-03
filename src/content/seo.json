@@ -60,7 +60,7 @@
   "name": "Parking Enforcement",
   "url": "/products/parking-enforcement",
   "title": "LPR Parking Enforcement Software | Yodel",
-  "description": "Validate plate-linked parking passes using mobile LPR or supported cameras. Record violations with photo evidence and review activity across public lots.",
+  "description": "Validate digital parking permits with mobile LPR or supported ALPR cameras. Record violations, review evidence and manage enforcement across public lots.",
   "schema": [
    "WebPage",
    "BreadcrumbList"

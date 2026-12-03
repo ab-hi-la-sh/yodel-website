@@ -22,6 +22,8 @@ export const PHOTOS = {
   'public-pool': { w: 1920, h: 934, small: true, src: 'stand-in' },
   'trailhead': { w: 1920, h: 1280, small: true, src: 'stand-in' },
   'visitor-desk': { w: 1920, h: 1249, small: true, src: 'stand-in' },
+  'pe-windshield': { w: 1632, h: 1224, small: true, src: 'stand-in' },
+  'pe-lot': { w: 1920, h: 1080, small: true, src: 'stand-in' },
 };
 
 export const ALT = {
@@ -40,6 +42,8 @@ export const ALT = {
   'outdoor-pool': 'Outdoor public swimming pool on a summer day',
   'public-pool': 'Swimmers in a public pool with water slides',
   'trailhead': 'Trail marker at a grassy trailhead',
+  'pe-windshield': 'Paper slip tucked under a parked car’s windshield wiper',
+  'pe-lot': 'Aerial view of a public parking lot',
   'visitor-desk': 'Information desk in a park visitor center',
 };
 
