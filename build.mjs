@@ -29,6 +29,9 @@ import { makeChatterpillar } from './src/chatterpillar.mjs';
 import { makeTicketing } from './src/ticketing.mjs';
 import { makeEnforcement } from './src/enforcement.mjs';
 import { makeDiscountPass } from './src/discountpass.mjs';
+import { makeWallet } from './src/wallet.mjs';
+import { makeCashier } from './src/cashier.mjs';
+import { makeAnalytics } from './src/analytics.mjs';
 import { chalk } from './src/chalk.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -521,6 +524,9 @@ function renderV3(model, file) {
     s.cards.forEach((c) => { if (c.a.href) c.a['link-label'] = `Explore ${c.a.title}`; });
     if (file === 'PayByPlate') { const r = makePayByPlate({ paras, buttons, picture, faqSection, cta })(s, last); if (r) return r; }
     if (file === 'DiscountPass') { const r = makeDiscountPass({ paras, buttons, picture, faqSection })(s); if (r) return r; }
+    if (file === 'Wallet') { const r = makeWallet({ paras, buttons, picture, faqSection })(s); if (r) return r; }
+    if (file === 'Analytics') { const r = makeAnalytics({ paras, buttons, picture, faqSection })(s); if (r) return r; }
+    if (file === 'MobileCashier') { const r = makeCashier({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (file === 'Enforcement') { const r = makeEnforcement({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (file === 'Ticketing') { const r = makeTicketing({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (file === 'Chatterpillar') { const r = makeChatterpillar({ paras, buttons, picture, faqSection })(s); if (r) return r; }

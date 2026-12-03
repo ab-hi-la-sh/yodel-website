@@ -592,144 +592,370 @@ CTA: Book a demo → /contact
 PAGE 07  /  CONTENT SPECIFICATION
 Wallet
 URL  /products/wallet
-Title tag  Digital Ticket & Pass Wallet | Yodel  (36 characters)
-Meta description  Deliver digital tickets, permits and multi-visit passes with Yodel Wallet. Configure transfers and supported Apple Wallet and Google Wallet access.  (147 characters)
-Primary search theme  Digital ticket and pass management
-Supporting terms  mobile passes, digital punch cards, Apple Wallet passes, Google Wallet passes, pass transfers
-Page intent  Shared credential capability, not a fintech wallet or standalone app proposition.
+Title tag  Digital Ticket & Pass Wallet for Public Venues | Yodel
+Meta description  Deliver digital tickets, seasonal passes and multi-visit packs with Yodel Wallet. Manage pass transfers and mobile validation for parks and public venues.
+Primary search theme  Digital ticket and pass management software
+Supporting terms  Digital pass wallet, mobile ticket wallet, digital admission passes, digital punch cards, multi-visit passes, ticket transfer software, Apple Wallet passes, Google Wallet passes.
+Page intent  Commercial investigation by venue operators and public agencies; avoid targeting consumer finance or cryptocurrency wallet searches. Source: Yodel_Wallet_Website_Content_and_SEO.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Mobile passes; digital punch cards; Apple Wallet; Google Wallet; credential transfers; repeat visits; passholder messages.
+Related subject matter  Credential delivery and retrieval; mobile admission; configurable transfer rules; dynamic QR validation; repeat-visit packs; plate-linked permits; passholder communication; visitor support.
 01  Hero  [H1]
-Direction: Oversized phone UI with three authentic credential examples and ample surrounding space.
-Digital passes that are easy to find and use.
-Yodel Wallet gives visitors a digital place to access their tickets, passes and multi-visit credentials. Your organization controls how those credentials are issued, shared and used.
-CTA: Book a demo → /contact
-02  A credential that follows the visitor  [H2]
-Direction: Show the same sample ticket in browser and supported wallet representations; do not imply all formats support every credential.
-The purchase is only the first part of the visitor experience. A person may buy a seasonal pass weeks before their first trip, or purchase several tickets for a group and need to find them again at the gate. If a ticket is difficult to retrieve, staff end up resolving questions that have little to do with the actual admission process.
-Yodel delivers digital credentials after purchase and lets visitors retrieve them through the portal. Supported passes can also be added to Apple Wallet or Google Wallet. A vehicle permit follows a different validation model: the plate is associated with the purchase, so a visitor does not need to display the phone at every vehicle check. These two models serve different access requirements within the same experience.
-03  Sharing, on your terms  [H2]
-Direction: Three short rule cards using real transfer states.
-Non-transferable  Keep a personal credential with the original holder.
-Gift transfers  Allow an eligible pass to be sent to another person through a transfer link.
-Family access  Configure sharing limits or vehicle allowances for applicable pass types.
-04  Build repeat visits into the pass program  [H2]
-Direction: Show one multi-visit pass with remaining visits and a separate family transfer scenario.
-A public pool or beach may serve the same residents many times throughout the summer. Selling a pack of admissions can make those visits more convenient, but the operator still needs a reliable way to track how many have been used. A digital punch card represents the remaining visits in the visitor's account, and staff validate a visit when the person arrives.
-Sharing should reflect the type of pass. A personal seasonal pass may not be transferable, while a multi-visit pack may allow individual admissions to be given to friends or family. Yodel's configurable rules let agencies distinguish these situations rather than apply a single sharing policy to every credential.
-CTA: Explore pool solutions → /areas-we-serve/pools
-05  Help visitors before they reach the gate  [H2]
-Direction: Use three message examples: closure, renewal and arrival instructions; validate messaging availability.
-The best time to resolve an access question is often before a visitor leaves home. A passholder may need to know that an entrance is closed, that a seasonal pass is about to expire or that a different access point is in use. With passholder messaging enabled, agencies can communicate relevant updates to active passholders. This complements the agency's public website and on-site signage rather than replacing them.
-06  Wallet questions  [H2]
-Direction: Accordion.
-Do visitors need to download Yodel? No. Supported passes can be accessed through a browser; wallet options depend on the credential type.
-How does Yodel discourage unauthorized sharing? Dynamic QR codes are designed to limit screenshot reuse, and vehicle passes can be linked to license plates. Transfers follow configured rules.
-Can visitors change a vehicle on a pass? Yes, where the permit rules allow it.
-Can a vehicle permit be shared like an admission ticket? A plate-linked permit follows the agency’s vehicle and transfer rules. It is not the same as forwarding a QR admission ticket.
-07  Give visitors a simpler way to arrive  [H2]
-Direction: Short CTA.
-See how Yodel delivers and validates digital credentials for your organization.
-CTA: Book a demo → /contact
+Direction: Split hero with an oversized mobile screen showing genuine examples of a day ticket, seasonal pass and multi-visit pack. Keep the hero free of feature badges; use ample negative space.
+Every pass, ready for the next visit.
+Give visitors one place to find and use their digital tickets, seasonal passes and multi-visit packs. With Yodel Wallet, your agency decides how passes are shared, transferred and validated, while visitors enjoy a simpler way to access the places they love.
+CTA: Book a demo → /contact; See how the wallet works → /products/wallet#how-it-works
+02  A ticket should be easy to find long after it is purchased.  [H2]
+Direction: Editorial split with a real visitor arriving at a facility and a clear wallet interface. Avoid staged images of frustrated customers.
+A family may buy beach passes weeks before their vacation. A resident may use the same pool pass throughout the summer. At a busy entrance, neither should have to search through old emails or remember where they left a paper ticket.
+For staff, replacing lost passes, checking remaining visits and dealing with shared tickets can slow down admission. Yodel Wallet brings digital credentials into a single visitor experience, so people can retrieve what they bought and your team can validate it according to the rules of your program.
+The wallet is part of the Yodel platform, connecting the purchase of a ticket or pass to its use at your venue. It is not a separate payment account that visitors need to set up before buying.
+03  From checkout to the visitor’s phone.  [H2]
+Direction: Three-screen sequence: branded checkout, delivery confirmation and wallet view. Use actual screens and distinguish payment methods from wallet storage.
+Visitors buy tickets or passes through your branded Yodel Portal page, whether they follow a link from your website or scan a sign on site. After purchase, the digital credential is delivered by email or text, depending on the configured delivery method. Visitors can retrieve their purchases in the portal without downloading an app.
+For supported credentials, Apple Wallet and Google Wallet offer another convenient way to keep a pass close at hand. Visitors can use the wallet experience that suits them rather than having to learn a new application for every destination.
+Buy online  Choose a ticket or pass, complete checkout in a browser and pay using supported payment methods, including Apple Pay and Google Pay.
+Receive the pass  Open the digital credential from the purchase confirmation or retrieve it through Yodel Portal.
+Keep it handy  Add eligible credentials to Apple Wallet or Google Wallet, or return to the Yodel Wallet when it is time to visit.
+04  One wallet for different kinds of visits.  [H2]
+Direction: Four generously spaced cards with one authentic credential example per card. Do not imply vehicle passes require QR validation.
+Single-day tickets  Keep admission tickets and timed-entry reservations available for the day of the visit, with the relevant date and entry details.
+Annual and seasonal passes  Give regular visitors a digital credential they can return to throughout the validity period, without carrying a physical card.
+Multi-visit packs  Sell a set number of admissions and let visitors see how many visits remain after each validation.
+Vehicle passes  Give passholders access to their vehicle permit details while staff validate the associated license plate through Pay by Plate.
+05  Let visitors share passes when your rules allow it.  [H2]
+Direction: Show three distinct rule examples, supported by a real transfer screen. Use short labels and avoid suggesting all pass types support the same options.
+Not every ticket needs the same sharing policy. A personal senior pass may need to stay with its approved holder, while someone buying several fair tickets may want to send individual admissions to friends. A family pool pass may be used differently again.
+Yodel allows your organization to configure transfer and sharing rules by pass type. Where transfers are permitted, a visitor can send a link to the recipient rather than forwarding a screenshot of the original ticket.
+Personal passes  Restrict transfers for credentials intended for an individual holder, including eligibility-based passes where applicable.
+Gift and group tickets  Allow eligible tickets to be transferred through a link when a buyer wants to give admission to someone else.
+Family and multi-visit access  Apply the sharing limits appropriate to the program, including vehicle allowances for applicable permits.
+06  Keep ticket sharing under control.  [H2]
+Direction: Use a large active QR demonstration alongside the transfer flow. Label any sample QR as nonfunctional; avoid promises of absolute fraud prevention.
+A screenshot of a static QR ticket can circulate among several people, leaving attendants to determine which copy is legitimate. Yodel uses moving QR codes designed to make captured screenshots unsuitable for reuse.
+Visitors who are allowed to share a ticket can use the transfer process instead. This gives agencies a way to accommodate genuine changes in plans while reducing unauthorized duplication. At the entrance, staff scan the active credential using a supported mobile device or Clover Flex handheld.
+For vehicle permits, the license plate provides a different way to validate access. Staff can check the registered plate instead of asking the visitor to display a ticket.
+Related links
+CTA: Explore Ticketing → /products/ticketing; Explore Pay by Plate → /products/pay-by-plate
+07  Make repeat visits easier to buy and manage.  [H2]
+Direction: Show a large multi-visit pass with an illustrative 7 of 10 visits remaining, beside the staff validation screen. Use actual UI and sample data.
+At a public pool or beach, many visitors return several times in a season. Paper punch cards require people to remember to bring them and staff to track the remaining admissions manually. Selling individual tickets for every visit can be equally inconvenient for regular guests.
+With digital multi-visit packs, agencies can offer a set number of admissions in one purchase. Each time a visitor uses a qualifying admission, staff validate it and the remaining visit count is updated in the wallet. Where the program permits, individual visits can be shared with friends or family.
+Flexible pack sizes  Offer multi-visit options alongside single admissions and set the prices that work for your facility.
+Clear remaining visits  Give passholders a way to check how many admissions they have left before arriving.
+Sharing that fits the program  Configure whether admissions are reserved for one holder or can be transferred under your rules.
+Related link
+CTA: Explore Yodel for pools → /areas-we-serve/pools
+08  Manage vehicle passes without another card to carry.  [H2]
+Direction: Use a vehicle details screen and a plate validation screen with fictitious registration details. Keep the distinction between QR tickets and plate-linked permits visible.
+An annual parking permit should not become unusable simply because a resident replaces their car. Nor should every family need to contact the permit office whenever a vehicle change is allowed under the program.
+Yodel links vehicle passes to license plates. Visitors can manage their registered vehicles within the limits set by the agency, while staff check the plate in the field. This can reduce routine requests for replacement stickers and simplify access for returning passholders.
+Your agency determines how many vehicles can be associated with a pass and whether changes are permitted. A vehicle permit does not need to behave like a transferable admission ticket.
+Related link
+CTA: Explore Pay by Plate → /products/pay-by-plate
+09  Keep visitors informed before they arrive.  [H2]
+Direction: Three compact notification examples, using actual supported messaging formats. Verify availability and delivery channels before publishing.
+A change in opening hours, a temporary closure or an approaching renewal date can affect people who already hold a pass. Relying only on a notice at the entrance means some visitors may not find out until they arrive.
+With passholder messaging enabled, agencies can send relevant updates to active passholders. Use it to communicate changes that matter to the people who have already purchased access, alongside your usual website announcements and signage.
+Examples
+Seasonal pass renewal reminders; temporary facility closures; changes to entrance arrangements.
+10  Help visitors find answers about their passes.  [H2]
+Direction: Show an actual wallet balance lookup in Chatterpillar using sample data. Do not imply that purchases, transfers or renewals can be completed in chat.
+Questions about a pass do not always need a call to the office. Visitors can retrieve their purchases through Yodel Portal and review the details of their credentials. For organizations using Chatterpillar, the AI visitor assistant can also retrieve a visitor’s Yodel Wallet balance through its live wallet integration.
+This connects routine visitor assistance with the same platform used for ticketing and passes. For requests that need staff attention, Chatterpillar can route the visitor to customer support.
+Related link
+CTA: Explore Chatterpillar → /products/chatterpillar
+11  Give your staff a clearer way to validate access.  [H2]
+Direction: Pair staff scanning photography with actual validation and reporting screens. Do not equate recorded scans with total attendance.
+Whether your team is admitting visitors at a museum, checking beach passes or validating pool visits, the credential needs to work with the admission process. Yodel connects digital passes to mobile scanning and, for vehicle permits, license plate validation.
+Sales and validation records are available through Yodel Analytics, helping managers distinguish purchases from recorded use. This is particularly useful for seasonal and multi-visit programs, where a single purchase may represent several visits.
+Related links
+CTA: Explore Ticketing → /products/ticketing; Explore Analytics → /products/analytics
+12  Built for the way people return to your venues.  [H2]
+Direction: Six photographic cards, each linking to its relevant industry page. Avoid duplicating the full industry-page copy.
+Parks  Give visitors access to day-use tickets and annual permits, with plate-based validation for vehicle programs where appropriate. → /areas-we-serve/parks
+Beaches  Offer daily and seasonal beach passes and multi-visit packs, with sharing and eligibility rules suited to local policies. → /areas-we-serve/beaches
+Pools  Replace paper punch cards with digital visit packs and make remaining admissions easy to check. → /areas-we-serve/pools
+Fairs and festivals  Let buyers manage multiple admission tickets and eligible add-ons in one digital experience, with controlled transfers to their group. → /areas-we-serve/fairs-and-festivals
+Museums  Keep timed-entry and general admission tickets accessible from purchase to arrival. → /areas-we-serve/museums
+Parking  Help regular visitors manage digital vehicle permits and update registered plates where the agency allows it. → /areas-we-serve/parking
+13  Set up passes around the way your organization operates.  [H2]
+Direction: Three-step implementation sequence with generous spacing. Avoid fixed rollout timelines. (Brief section 14. Brief section 13, Long Beach customer evidence, is omitted until the story and permission are confirmed, as the brief directs.)
+Yodel helps configure your branded portal and initial pass programs. Together, we establish how visitors receive credentials, which passes can be transferred, how multi-visit admissions are used and which vehicle rules apply.
+Your team can then manage the configured programs through the Yodel administration interface. The goal is to make the visitor experience straightforward without asking your organization to give up control over access policies.
+Define your passes  Identify ticket types, validity periods, eligibility requirements and sharing rules.
+Configure the experience  Set up the branded purchase journey and appropriate credential delivery and validation methods.
+Prepare your team  Walk through visitor retrieval, transfers, scanning and common exceptions before launch.
+14  Yodel Wallet questions.  [H2]
+Direction: Accessible accordion with all answers present in crawlable HTML. Keep the FAQ separate from the main product narrative.
+What is Yodel Wallet? Yodel Wallet is the digital credential experience within Yodel, where visitors can access purchased tickets, passes and multi-visit credentials. It connects to the agency’s ticketing and validation workflows.
+Do visitors need to download an app? No. Visitors can purchase and retrieve supported passes in a web browser through Yodel Portal.
+Can visitors add passes to Apple Wallet or Google Wallet? Yes, for supported credential types. The available wallet options depend on the pass and its configuration.
+How do visitors find a pass they have already purchased? They can use the delivery message or sign in to Yodel Portal using the account information associated with their purchase.
+Can visitors transfer tickets to friends or family? Yes, where your program allows transfers. Eligible credentials can be sent through a transfer link, subject to the rules you configure.
+Can we prevent a personal pass from being transferred? Pass types can have different transfer rules, including restrictions on sharing personal credentials.
+How do digital punch cards work? Visitors buy a pack of admissions. Staff validate each use, and the remaining number of visits is reflected in the visitor’s wallet.
+Can families share multi-visit packs? Sharing depends on the rules of the particular program. Eligible visits may be transferred where permitted.
+How does Yodel discourage screenshot sharing? Moving QR codes are designed to prevent captured screenshots from remaining valid for reuse. Authorized transfers are handled separately.
+Can visitors change the vehicle on a pass? Yes, within the vehicle limits and plate-change rules established by the agency.
+Can a pass be used without internet connectivity? Connectivity requirements depend on the credential and validation method. For remote sites, discuss the supported offline display and scanning options with Yodel before deployment.
+Can we send messages to passholders? Where passholder messaging is enabled, agencies can communicate relevant updates to active passholders.
+Can visitors check their wallet balance through Chatterpillar? Yes. Chatterpillar supports wallet balance lookup through its Yodel integration.
+Can staff sell and validate passes on site? Yodel supports mobile validation and on-site sales through Mobile Cashier on Clover Flex, alongside online purchasing.
+15  Make every visit easier to manage.  [H2]
+Direction: Full-width conversion section with a single large headline and a subtle wallet visual. Keep secondary links understated.
+See how Yodel Wallet connects digital ticket delivery, repeat visits and access validation for your organization.
+CTA: Book a demo → /contact; Explore Yodel products → /products
 PAGE 08  /  CONTENT SPECIFICATION
 Analytics
 URL  /products/analytics
-Title tag  Park Revenue & Visitation Analytics | Yodel  (43 characters)
-Meta description  Review ticket and pass sales, revenue and validation activity across locations. Give finance, operations and leadership relevant reporting views.  (145 characters)
+Title tag  Park Revenue & Visitation Analytics | Yodel
+Meta description  Review revenue, ticket sales and pass validation across parks and public venues with Yodel Analytics, built for finance, operations and leadership.
 Primary search theme  Park revenue and visitation analytics
-Supporting terms  pass sales reporting, revenue reconciliation, location dashboards, validation reporting
-Page intent  Reporting for institutional buyers; differentiate sales, scans and observed visits.
+Supporting terms  Park revenue reporting; ticketing analytics; park visitation reporting; pass sales reporting; multi-location ticketing reports
+Page intent  Commercial investigation by public venue operators, finance directors and recreation administrators in the United States and Canada. Source: Yodel_Analytics_Website_Content_and_SEO.pdf.
 Schema  WebPage, BreadcrumbList
-Related subject matter  Revenue by location; transaction reporting; visitation and validation; refunds; role-based dashboards; reconciliation; seasonal trends.
+Related subject matter  Revenue and finance; visitor activity; multi-location operations; product performance; enforcement; administration.
 01  Hero  [H1]
-Direction: Wide real dashboard with a location-level drill-down; leave clear space around the interface.
-Revenue and visitation reporting across your locations.
-Yodel Analytics gives finance, operations and leadership a connected view of ticket and pass sales, revenue and validation activity, from individual transactions to multi-location reports.
-CTA: Book a demo → /contact
-02  Give finance and operations a common starting point  [H2]
-Direction: Two large report crops with transaction details and validation activity; separate sales from attendance.
-When different locations sell passes in different ways, assembling a weekly report can become a project in itself. Finance may have totals from payment records while operations has counts from gate checks. A single sales total cannot explain which pass types are being used or how visitor arrivals are distributed. The first step is to establish consistent definitions for the measures each team relies on.
-Yodel's reporting provides views of revenue, pass sales and validation activity across configured locations. Finance can review the transactions behind a total, while operators can examine recorded checks by location and time. These measures tell different parts of the story: a ticket purchased today may be used next week, and a seasonal permit may account for many visits.
-Finance  Review revenue by location, day and pass type. Examine fees, refunds and transactions to support reconciliation.
-Operations  Understand recorded entry patterns, validation activity and unpaid vehicles to help plan staff coverage.
-Leadership  Compare performance across locations and periods, and identify changes in demand.
-03  From an agency-wide view to a single sale  [H2]
-Direction: Large dashboard sequence with three zoom levels, no fabricated numbers.
-Start with a regional or agency-level report. Narrow the view to a location or ticket type, then open the transactions behind the totals. Role-based access can limit which locations individual users see.
-04  Measure what actually happens  [H2]
-Direction: Quiet explanatory section; distinguish three metrics with a simple diagram.
-Ticket sales show purchase activity. Validation records show credentials checked at entry or in the field. These are different measures, particularly at sites without continuous validation. Use the relevant view when assessing revenue, demand or visitation.
-05  Make the numbers useful for decisions  [H2]
-Direction: Three narrative examples beside a dashboard, no invented statistics.
-Season planning. Compare available sales and validation trends across periods to understand how demand changes. This can inform discussions about staffing and the mix of daily and annual passes, alongside other local operational data.
-Location management. Review the activity associated with each park or entrance rather than relying solely on an agency-wide total. A location that sells a large number of permits may need a different service model from one that records most of its activity through repeat visits.
-Financial review. Trace reported revenue to transaction records and review available refund and fee information. Confirm report definitions and reconciliation procedures with your finance team so the numbers are interpreted consistently.
-06  Reporting within Yodel  [H2]
-Direction: Small technical detail section, not the hero.
-Reporting is delivered through the Yodel admin using Amazon QuickSight. Standard views support day-to-day operations; discuss specialized reporting and export requirements during implementation.
-07  Reporting access and implementation  [H2]
-Direction: Show a location hierarchy and role example, not sensitive live data.
-An agency with multiple sites may need headquarters staff to see the whole operation while local teams see only their assigned locations. Yodel's role-based reporting can support location-specific access. Yodel’s standard reporting environment uses Amazon QuickSight within the hosted administration system. Discuss the exact dashboards, data exports and any custom reporting requirements before implementation.
-The goal is to give each team a reliable view of the activity it is responsible for, without requiring everyone to work from the same spreadsheet or interpret metrics outside their role.
-08  Reporting questions  [H2]
-Direction: Accordion.
-Can we filter by park or pass type? Yes. Supported reports allow location and pass-type filters and transaction drill-down.
-Can access be limited by role? Yes. Role-based and location-level permissions help teams see the reports relevant to them.
-Can we export reports? Discuss the formats and delivery schedules your finance team requires with Yodel.
-Do sales reports tell us how many visitors are inside? Not necessarily. Sales, recorded validations and physical occupancy measure different things. Use the appropriate report alongside your other operational information.
-09  See your operation in context  [H2]
-Direction: Compact CTA with actual report preview if available.
-Explore reporting views for finance, frontline operations and leadership.
-CTA: Book a demo → /contact
+Direction: Wide split hero with a real Yodel dashboard showing a location filter and revenue trend. Keep the hero short; avoid decorative charts with invented figures.
+Understand how your venues perform.
+Bring ticket sales, revenue and pass validation activity into one reporting environment. Yodel Analytics gives finance, operations and leadership the information they need to manage individual venues or an entire network of public facilities.
+CTA: Book a demo → /contact; Explore reporting → /products/analytics#reporting
+02  The information you need should not take days to put together.  [H2]
+Direction: Editorial text with a generous image area showing an agency-wide dashboard and a location-level detail view. Avoid suggesting that external systems are automatically consolidated.
+A park system may collect daily vehicle fees at one location, sell annual permits across several others and operate ticketed events during the summer. A municipal recreation department may have beach admissions, parking permits and pool passes to account for. Each program generates activity that needs to be understood at both the local and agency level.
+When sales records, payment information and entry checks sit in different systems, even a straightforward question about weekend revenue or visitor demand can require several people to assemble an answer. And the number of passes sold rarely tells the whole story of how a venue is being used.
+Yodel brings reporting for its ticketing, pass and validation workflows into the same administration environment. Teams can review activity across locations, examine the transactions behind revenue totals and use recorded validations to better understand how visitors arrive.
+03  Know where your revenue comes from.  [H2]
+Direction: Use a large actual revenue dashboard above four compact explanatory blocks. Highlight the transaction drill-down with a cropped screenshot. Confirm fee and refund fields before showing them.
+Finance teams need more than a total at the end of the day. They need to understand which locations generated revenue, which passes were purchased and which transactions contributed to the total. That becomes especially important when a single agency operates different fee schedules, permit programs and sales channels.
+Revenue by location  Review sales across participating parks, beaches or facilities and narrow the report to the location you are responsible for.
+Revenue by pass type  Understand the contribution of daily admission, annual permits, seasonal passes and other configured products.
+Transaction-level detail  Examine individual purchases behind reported totals, giving finance staff a clearer starting point for reconciliation and investigation.
+Fees and refunds  Review available fee and refund information in the reporting environment to support your financial review processes.
+04  From the entire agency to a single transaction.  [H2]
+Direction: Show three successive crops of the same real report: agency or region, location, transaction. Use subtle connecting lines and generous spacing. No fabricated geographic hierarchy.
+A statewide park system and a town with three beaches have different reporting needs, but both need to understand performance at the location level without losing sight of the overall operation.
+Start with the broader view, narrow it to a region or location where that hierarchy is configured, then examine the relevant pass types and transactions. A finance director can review the overall picture while a local manager focuses on the activity at their own site.
+This makes it easier to identify where a change in revenue originated and investigate it without relying on a separate report from each facility.
+05  Understand when visitors arrive, not just when they buy.  [H2]
+Direction: Pair an actual scan activity report with a large gate or park entrance photograph. Use three small explanatory labels for sales, validations and physical attendance; do not label scan counts as total attendance.
+A family may buy tickets several days before visiting a museum. An annual vehicle permit may be purchased once and used throughout the season. At an unstaffed trailhead, a visitor may pay for parking without encountering a ranger. These are different patterns of activity, and each tells you something different about your operation.
+Yodel records ticket and pass sales as well as validation activity, giving operations teams a way to examine recorded arrivals and checks alongside purchasing trends.
+Entry activity  Review recorded ticket scans at participating entrances to understand when credentials are being presented.
+Vehicle validation  Examine plate checks and recorded unpaid vehicles where Pay by Plate and Parking Enforcement are deployed.
+Repeat visits  Review recorded usage of eligible multi-visit and seasonal credentials where the applicable validation data is available.
+Sales and validations measure different things. At locations where not every arrival is scanned, validation activity is an indicator of recorded use rather than a complete count of visitors.
+06  Plan around the way people actually visit.  [H2]
+Direction: Feature a real period comparison report beside a seasonal venue image. No predictive analytics or automated staffing claims.
+Seasonal operations rarely follow a predictable daily pattern. Beach attendance can concentrate around summer weekends, park reservations can sell out ahead of holidays, and a fair can experience a rush at several entrances at once.
+Comparing sales and recorded validation activity across available dates and locations helps managers recognize patterns that may not be apparent from a monthly revenue total. Use those observations alongside local knowledge to plan staffing, review operating hours and assess which pass programs are being used.
+For example, a park manager reviewing a busy weekend can look at advance purchases separately from recorded entry checks. The difference can help frame decisions about where attendants are needed and whether additional purchasing or validation options would be useful.
+07  See how each pass program is performing.  [H2]
+Direction: Use report crops showing pass-type filters and a product breakdown. Link naturally to Ticketing and Discount Pass Verification. Do not imply application approval analytics unless verified.
+An annual permit, a single-day ticket and a ten-visit pass serve different purposes. Looking at their sales together without distinguishing the product types can obscure which programs visitors actually choose.
+Yodel reporting allows teams to examine sales by configured ticket or pass type. Compare the mix of daily and annual vehicle permits, review seasonal admission sales or examine demand for the ticket types offered at an event.
+Where eligibility-based products are configured, use the relevant sales data to understand how those pass programs contribute to the broader operation. This gives agencies a practical basis for reviewing fee schedules and deciding which purchasing options to offer next season.
+08  Make better use of your enforcement team’s time.  [H2]
+Direction: Show a verified enforcement reporting view and a mobile plate validation image. Mask all plate numbers and personal information. Avoid maps or hotspot features unless supported.
+Checking a parking lot is only one part of enforcement. Supervisors also need to understand where unpaid vehicles are being identified and whether certain locations or periods require more attention.
+Where Yodel Parking Enforcement is in use, reports on recorded violations and repeat offenders can help teams review patterns across their operation. Staff can use those records alongside agency policy when planning patrols or investigating recurring compliance issues.
+Because the information comes from recorded checks and violations, it reflects the activity your team has captured. It is not a complete measure of unpaid parking across every vehicle or location.
+CTA: Explore Parking Enforcement → /products/parking-enforcement
+09  Bring online and on-site sales into the same conversation.  [H2]
+Direction: Show online checkout and a Clover Flex device side by side, connected to a real sales report. Confirm sales-channel and device-level filters before depicting them.
+Visitors do not all purchase in the same way. Some buy before leaving home, others scan a sign on arrival, and some prefer to purchase from an attendant. For an agency, the challenge is understanding how those purchasing options contribute to its overall ticketing operation.
+Yodel connects its branded online purchasing experience with supported on-site sales through Mobile Cashier. Reporting within the platform gives teams access to the resulting transaction activity without treating online ticketing and in-person sales as unrelated operations.
+Use available reporting views to review the sales associated with each participating location and the products sold there. Where channel-level breakdowns are configured, compare advance purchases with on-site transactions to inform how you serve walk-up visitors.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+10  One reporting environment. Different questions to answer.  [H2]
+Direction: Four audience tabs or a spacious two-by-two editorial grid. Show different actual dashboard crops per audience; keep the full text in accessible HTML.
+Finance  Review transaction activity, revenue by location and pass type, and available fee and refund details. Give your team the information it needs to support reconciliation and financial reporting.
+Operations  Examine recorded entry activity, validation checks and enforcement records. Understand how activity varies across locations and periods to support staff allocation and service planning.
+Leadership  Review the broader performance of your agency’s ticketing and permit programs. Compare locations and reporting periods to identify changes worth investigating and support decisions about future operations.
+Local managers  Focus on the facilities you oversee, with access configured to reflect your responsibilities. Review local activity without needing to work through unrelated agency-wide information.
+11  Reporting built into your Yodel administration environment.  [H2]
+Direction: Large real administrative dashboard with a smaller access hierarchy illustration. Keep QuickSight as a supporting technology detail, not the main sales message. Confirm permissions and export capabilities before launch.
+Yodel Analytics uses Amazon QuickSight within the Yodel admin. Teams can work with standard reporting views that draw on the activity captured through Yodel’s ticketing and pass workflows.
+For agencies with multiple locations, role-based reporting can help restrict the information available to individual users. Headquarters staff may need a broader view, while a facility manager may only need access to the locations they oversee.
+If your finance team requires a particular report format or your operations team has a specialized reporting requirement, discuss it with Yodel during implementation. This allows the reporting setup to reflect the decisions and processes it needs to support.
+12  Reporting across a statewide park operation.  [H2]
+Direction: Conditional copy. The named Minnesota DNR example is held until Minnesota DNR and Yodel confirm the reporting description and permission; the first paragraph runs as an anonymous use-case introduction.
+Managing revenue across a statewide park system requires a different level of visibility from managing a single entrance. A central view helps leadership review activity across regions, while detailed reports help local teams understand the transactions taking place at individual parks.
+CTA: Explore customer stories → /resources/case-studies
+13  Start with the questions your team needs to answer.  [H2]
+Direction: Compact three-step sequence: identify reporting needs, configure and review, train the team. Avoid promises about implementation timelines or unlimited custom reports.
+Yodel works with your organization during onboarding to configure the ticketing and pass programs that feed its reporting environment. As part of that process, identify the locations, product categories and reporting views that matter to your team.
+Review sample reports with finance and operations, establish appropriate access for different users and agree how the available data fits into your existing financial and operational processes. Your team can then use the reporting environment as part of its everyday administration.
+14  Reporting for the places you manage.  [H2]
+Direction: Large destination images in a varied grid, with each card linking to its industry page. Do not present hypothetical use cases as named customer deployments.
+Parks  Review day-use fees, annual permit sales and recorded vehicle checks across individual parks or a wider park system. Use location and seasonal comparisons to support operational planning. → /areas-we-serve/parks
+Beaches  Understand seasonal and daily pass sales, resident and non-resident product activity, and recorded admissions at participating access points. → /areas-we-serve/beaches
+Parking  Review parking payments, permit sales and recorded enforcement activity by participating location. Identify recurring issues that merit further investigation. → /areas-we-serve/parking
+Fairs & festivals  Examine ticket sales and recorded gate validations across the event. Review the performance of admission and configured add-on products. → /areas-we-serve/fairs-and-festivals
+Pools  Review admission and multi-visit pass sales alongside recorded credential usage, helping managers understand demand for different purchasing options. → /areas-we-serve/pools
+Museums  Examine general and timed admission sales and recorded entry activity to understand how visitors purchase tickets and arrive throughout the day. → /areas-we-serve/museums
+Trails  Review digital day-use and parking fee collection at participating trailheads, even where continuous entry counting is not available. → /areas-we-serve/trails
+15  Analytics questions  [H2]
+Direction: Accessible FAQ accordion. Keep answers in the HTML.
+What is Yodel Analytics? Yodel Analytics is the reporting environment within Yodel for reviewing ticket and pass sales, revenue, recorded validations and related operational activity across configured locations.
+Can we see revenue by park or facility? Yes. Supported reports allow you to review revenue by location and narrow the view to relevant ticket or pass types.
+Can we drill down to individual transactions? Yes. Supported revenue reports provide transaction-level detail behind aggregated totals.
+Can we compare different reporting periods? Available reporting views support period-based analysis. The specific date ranges and comparisons can be reviewed during a demonstration.
+Can we report on different ticket and permit types? Yes. Sales reporting can distinguish configured ticket and pass types, helping teams understand the contribution of different programs.
+Does Analytics count everyone inside a venue? No. Recorded validations represent checks or scans captured by Yodel. They do not necessarily equal physical attendance or live occupancy, particularly where not every arrival is validated.
+Can we review parking violations? Where Parking Enforcement is deployed, available violation and repeat-offender reports help teams review recorded enforcement activity.
+Can we review online and on-site sales? Yodel reporting covers transactions captured through its platform, including supported Mobile Cashier sales. Ask about the specific sales-channel breakdowns available for your deployment.
+Can finance teams use the reports for reconciliation? Transaction and revenue reporting provides information to support reconciliation. Your team should establish the applicable definitions for fees, refunds, settlement and accounting alongside its existing financial processes.
+Can access be restricted to certain locations? Role-based and location-level reporting access can be configured according to the organization’s requirements. Yodel can review the relevant permission setup with your team.
+What technology powers Yodel Analytics? The reporting environment is built on Amazon QuickSight within the Yodel admin.
+Can we export reports? Discuss your required file formats, delivery schedules and data scope with Yodel to establish the options available for your reporting setup.
+Can we request a specialized report? Share the reporting requirements with Yodel during implementation. The team can assess whether standard views meet your needs or whether additional configuration or custom reporting is required.
+Does Yodel help us set up reporting? Yodel assists with initial implementation. Review your reporting needs, location structure and user responsibilities with the team as part of onboarding.
+16  See your operation in the numbers.  [H2]
+Direction: Clean full-width conversion section with a real report preview and one prominent primary action.
+Explore how Yodel brings ticket sales, revenue and validation reporting together. We’ll walk your finance and operations teams through the available dashboards and discuss the reporting requirements of your locations.
+CTA: Book a demo → /contact; Explore Yodel products → /products
 PAGE 09  /  CONTENT SPECIFICATION
 Mobile Cashier
 URL  /products/mobile-cashier
-Title tag  Mobile Ticketing Point of Sale | Yodel Mobile Cashier  (53 characters)
-Meta description  Sell tickets and passes at staffed entrances, take card payments, scan credentials and print receipts with Yodel Mobile Cashier on Clover Flex.  (143 characters)
-Primary search theme  Mobile ticketing point of sale
-Supporting terms  handheld ticket sales, event gate POS, Clover Flex ticketing, on-site pass sales
-Page intent  New proposed product page; own on-site sales rather than online ticketing.
-Schema  WebPage, BreadcrumbList
-Related subject matter  Handheld ticket sales; Clover Flex; attended payment; mobile ticket scanning; receipt printing; walk-up admission.
+Title tag  Mobile Ticketing POS for Parks & Public Venues - Yodel
+Meta description  Sell tickets, accept card payments, print receipts and validate digital passes with Yodel Mobile Cashier, a portable ticketing POS for public venues.
+Primary search theme  Mobile ticketing POS
+Supporting terms  On-site ticketing software; mobile ticketing system; handheld ticketing system; ticketing POS system; parks and recreation POS; event ticketing POS; Clover Flex ticketing; walk-up ticket sales
+Page intent  Commercial investigation by recreation directors, venue operators, event managers, parking operators and finance teams in the United States and Canada. Source: Yodel_Mobile_Cashier_Website_Content_and_SEO.pdf.
+Schema  SoftwareApplication, BreadcrumbList
+Related subject matter  Mobile ticketing; point of sale; recreation; events; hardware; admission management; connected operations.
 01  Hero  [H1]
-Direction: Large actual Clover Flex device photography beside a staffed venue entrance.
-On-site ticket sales and validation in one handheld.
-Yodel Mobile Cashier brings on-site ticket sales, card payments and credential scanning together on a Clover Flex handheld. Serve visitors who arrive without a pass while keeping sales connected to your wider operation.
-CTA: Book a demo → /contact
-02  Walk-up sales remain part of public access  [H2]
-Direction: Editorial split showing a staffed entrance and a visitor buying in advance.
-Not everyone plans a visit in advance. Families arrive at a pool without having bought a pass, visitors stop at a park on a road trip and a fair may have a substantial number of walk-up purchases. Removing every attended payment option in favor of online sales can create a new barrier for people who need help at the point of arrival.
-Mobile Cashier is Yodel's supported handheld option for locations that sell and validate in person. Running on Clover Flex, it combines card payment, credential scanning and receipt printing in one device. Agencies can introduce online purchasing while retaining an attended workflow where it is useful. Confirm cash handling, receipt requirements and payment configuration for the specific deployment.
-03  One handheld for the essentials  [H2]
-Direction: Three product-detail close-ups; use actual device capabilities.
-Sell  Issue eligible tickets or passes on site and accept card payments.
-Scan  Validate digital credentials presented by visitors.
-Print  Provide receipts from the handheld where configured.
-04  Where Mobile Cashier fits  [H2]
-Direction: Three location photos with short labels.
-Fairs and festivals  Handle walk-up admission and validation at staffed entrances. → /areas-we-serve/fairs-and-festivals
-Beaches and parks  Offer an on-site purchase option at booths and visitor centers. → /areas-we-serve/beaches
-Pools and museums  Support front-desk sales alongside digital tickets. → /areas-we-serve/pools
-05  Match the handheld workflow to the venue  [H2]
-Direction: Three contextual photos: beach booth, fair gate and pool reception.
-At a beach booth, the attendant may sell a daily pass to a visitor who has not purchased online and scan an existing pass for the next person. At a fairground, staff may need to handle both walk-up admission and tickets bought weeks earlier. At a pool desk, the same team may sell an admission and validate a multi-visit pass. These situations require different ticket types but share a need for a straightforward on-site workflow.
-Mobile Cashier is not a requirement for every entrance. Locations that only validate digital credentials can use supported phones instead. Choose the handheld where the combined sales and scanning functions justify it, and plan device connectivity, charging and staff training before a busy period.
-06  Keep the operation connected  [H2]
-Direction: Actual admin report showing on-site and online sales, subject to confirmation.
-Use the same pass types and purchasing rules across supported channels. Sales and validation activity can be reviewed alongside online transactions in Yodel reporting.
-07  Connect the counter to the wider operation  [H2]
-Direction: Show sample handheld sale followed by its matching admin record.
-An attended sale should not become a separate reporting exercise simply because it happens at a physical entrance. Yodel's connected sales and validation environment lets operators review activity from the available online and on-site channels. For finance, agree on payment settlement and reconciliation procedures; for operations, decide which team is responsible for the devices and what happens if connectivity is interrupted. These details matter more than adding another terminal to the counter.
-08  Mobile Cashier questions  [H2]
-Direction: Accordion.
-Is Mobile Cashier required for scanning? No. Supported phones can validate credentials. The handheld is useful where staff also need on-site payment and receipt functions.
-Which device does it use? Mobile Cashier runs on Clover Flex. Confirm device, payment and connectivity requirements for your site.
-Do all entrances need a Clover Flex? No. If staff only need to validate digital credentials, supported mobile devices may be sufficient.
-Can we use Mobile Cashier in a location with limited coverage? Discuss the device and payment connectivity requirements before deployment. Offline validation does not imply offline card payment.
-09  See the handheld workflow  [H2]
-Direction: Compact CTA.
-Explore on-site sales and validation as part of your Yodel setup.
-CTA: Book a demo → /contact
+Direction: Large Clover Flex device visual alongside a realistic ticket sales interface. Show the device being used at a public venue rather than a conventional retail counter.
+Sell tickets. Accept payments. Validate entry.
+Bring on-site ticket sales, payment collection and pass validation together with Yodel Mobile Cashier. Give your frontline teams the flexibility to serve visitors at entrances, ticket booths and recreation facilities using a single handheld device.
+CTA: Book a demo → /contact; Explore how it works → /products/mobile-cashier#how-it-works
+02  Online ticketing doesn't mean the end of on-site sales.  [H2]
+Direction: Editorial split section with photography of a staffed park entrance or fairground ticket booth. Use a generous text area and a large operational photograph.
+Not every visitor plans their trip in advance. Some arrive without a ticket, others prefer to pay in person, and families may decide to purchase additional passes or activities once they reach the venue.
+For organizations managing busy entrances, these transactions can create additional work, particularly when payment terminals, ticketing systems and admission scanners operate independently.
+Yodel Mobile Cashier brings these functions together. Staff can sell tickets, accept card payments, print receipts and validate existing passes using a Clover Flex handheld connected to the Yodel platform.
+Whether you operate a permanent admission booth or a temporary entrance during a seasonal event, your team can manage on-site transactions alongside advance online sales.
+03  Everything your team needs at the point of entry.  [H2]
+Direction: Six spacious feature blocks with product interface close-ups. Use actual device screenshots wherever available, rather than generic POS illustrations.
+On-site ticket sales  Sell admission tickets, day passes and other configured ticket types directly from the handheld. Give walk-up visitors access to your ticketing options without directing them to a separate online checkout.
+Integrated payments  Accept card payments through the Clover Flex terminal, bringing ticket selection and payment collection into the same transaction rather than managing them through separate systems.
+Ticket and pass validation  Scan digital tickets and passes directly from a visitor's phone. Staff can manage new purchases and validate existing tickets using the same handheld device.
+Vehicle pass validation  Check license plate-based vehicle passes using Yodel's validation capabilities, reducing the need for separate equipment at locations that manage both pedestrian and vehicle access.
+Receipt printing  Provide printed receipts for in-person transactions using the device's integrated printer, without connecting an external receipt printer at the counter.
+Portable operations  Move your point of sale to where visitors need it. Mobile Cashier is particularly useful for seasonal entrances, temporary ticket booths and venues that need flexibility during peak periods.
+04  One device. From purchase to admission.  [H2]
+Direction: A horizontal product walkthrough with five screenshots. Make the payment and ticket validation steps visually prominent. Stack vertically on mobile.
+Staff should not have to switch between multiple systems to complete a straightforward ticket sale. Mobile Cashier brings the essential steps of an in-person transaction into one workflow.
+Select the ticket  Choose from the ticket types, passes and prices configured for your location.
+Accept payment  Complete the purchase using the integrated payment terminal.
+Issue the ticket  Provide the visitor with their purchased credential and transaction receipt.
+Validate entry  Scan eligible tickets and passes using the same handheld device.
+Review transactions  Access sales and validation information through Yodel's administrative and reporting tools.
+05  Powerful enough for the counter. Portable enough for the gate.  [H2]
+Direction: Oversized Clover Flex product image with individual callouts identifying its components. Keep the background clean and allow the hardware to dominate the section.
+Mobile Cashier runs on Clover Flex, a portable point-of-sale device that combines payment processing, scanning and receipt printing in a compact handheld.
+Instead of installing a conventional cashier setup at every entrance, agencies can equip their teams with a device that supports both sales and validation.
+Integrated card payment terminal • Touchscreen interface • Built-in camera and scanning capabilities • Integrated receipt printer • Rechargeable, portable hardware • Connected Yodel ticketing experience
+For venues with limited counter space or changing entry arrangements, this provides a practical alternative to maintaining multiple pieces of dedicated equipment.
+06  Connect your online and on-site ticket sales.  [H2]
+Direction: Large connected workflow illustration showing online checkout on one side and Clover Flex on the other, connected to the Yodel administration and reporting platform.
+A visitor who purchases a ticket at home and one who buys at the entrance should not create two separate administrative processes for your organization.
+Yodel connects advance online ticketing and in-person sales within the same platform. Your organization can offer a branded online purchasing experience while retaining a staffed payment option for visitors who prefer to buy on arrival.
+Online purchases  Visitors purchase tickets through your branded Yodel Portal using their own devices, receive digital passes and present them for validation when they arrive.
+On-site purchases  Staff assist walk-up visitors, select the appropriate tickets, accept payments and issue credentials using Mobile Cashier.
+One Yodel platform  Ticket configuration | Sales | Pass validation | Reporting
+For your finance and operations teams, this makes it easier to review transactions across sales channels and understand how visitors purchase and use their passes.
+CTA: Explore Yodel Ticketing → /products/ticketing
+07  Be ready for your busiest days.  [H2]
+Direction: Large photograph of a busy outdoor event or park entrance, followed by four supporting operational use cases. Avoid making this another hardware-focused section.
+A typical weekday at a recreation facility can look very different from a holiday weekend. Fairs may open additional entrances, beaches may need extra cashiers during the summer, and parks may experience a sudden increase in walk-up visitors.
+Installing permanent payment infrastructure to accommodate occasional peaks can be expensive and impractical.
+With Mobile Cashier, organizations can plan portable points of sale around their operational needs. Staff can handle purchases and validate tickets at designated locations without requiring a full cashier counter at every entrance.
+Seasonal operations  Equip temporary ticket booths and seasonal employees with the tools they need to manage visitor admissions.
+Multiple entrances  Support sales and validation across different access points, particularly at venues where visitors do not all arrive through a central gate.
+Peak visitor demand  Provide additional in-person purchasing options during holidays, busy weekends and special events.
+Temporary venues  Manage ticket sales at fairs, festivals and outdoor events where permanent payment infrastructure may not be practical.
+08  Give visitors the option to buy more than admission.  [H2]
+Direction: Use a large transaction interface illustrating ticket selection and associated purchases. Only demonstrate product combinations supported by Mobile Cashier.
+Ticket sales are often only one part of the visitor's purchase. A family arriving at a fair may also need parking or ride credits. Someone visiting a recreation area may need a vehicle pass or another available add-on.
+By bringing on-site sales into the Yodel ticketing platform, agencies can offer relevant configured products at the point of purchase rather than sending visitors to different counters or payment systems.
+This creates a more convenient purchasing experience while supporting opportunities for additional revenue.
+Admission tickets  Sell available general admission and day-use tickets to visitors arriving at your venue.
+Parking passes  Offer vehicle access credentials alongside admission where the location requires separate parking fees.
+Additional activities and amenities  Offer configured extras such as ride credits, cooler passes and other eligible purchases.
+Visit packs and passes  Support the sale of available multi-visit or seasonal credentials according to your organization's ticketing configuration.
+09  Less equipment. Fewer systems for staff to manage.  [H2]
+Direction: Large before-and-after equipment comparison. Let the illustration communicate the difference rather than adding excessive supporting text.
+Traditional admission booths may require a payment terminal, a computer, a ticket scanner and a separate receipt printer. Each introduces additional equipment, maintenance and training requirements.
+Mobile Cashier consolidates several of these functions into a single handheld device.
+Conventional setup  Computer | Payment terminal | Scanner | Printer
+Yodel Mobile Cashier  Sales, payments, validation and receipts.
+Illustrative comparison. Equipment requirements depend on the location and deployment.
+The benefit goes beyond reducing physical equipment. Staff have fewer systems to learn, fewer interfaces to navigate and a more consistent way to handle everyday visitor transactions.
+10  Understand what happens at every point of sale.  [H2]
+Direction: Full-width reporting dashboard followed by four supporting capability descriptions. Use actual Yodel reporting screens rather than illustrative financial metrics.
+Selling tickets is only part of managing a venue. Your finance and operations teams also need to understand where transactions occur, which tickets are purchased and how those tickets are used.
+Mobile Cashier works within the wider Yodel reporting environment, helping organizations review on-site sales alongside their digital ticketing operations.
+Sales performance  Review ticket and pass sales to understand which admission types and products contribute to revenue.
+Location-level reporting  Understand sales activity across participating locations and use that information to support operational planning.
+Validation activity  Review recorded ticket scans and pass validations to better understand visitor arrival patterns.
+Financial oversight  Give finance teams access to transaction information that supports revenue reporting and reconciliation.
+With a clearer picture of sales and validation activity, managers can make more informed decisions about staffing, entrance arrangements and purchasing options.
+CTA: Explore Yodel Analytics → /products/analytics
+11  Built for the places where people arrive.  [H2]
+Direction: Spacious destination photography grid. Each industry card should link to its corresponding Areas We Serve page.
+Parks  Collect day-use fees and sell available passes at staffed entrances. Give rangers and attendants a portable way to manage purchases and validate visitor credentials. → /areas-we-serve/parks
+Beaches  Sell daily beach admission and available pass types at seasonal access points, while validating tickets purchased online before visitors arrive. → /areas-we-serve/beaches
+Fairs & Festivals  Manage walk-up ticket sales, advance ticket validation and available add-ons across multiple event entrances, without installing a permanent cashier station at every gate. → /areas-we-serve/fairs-and-festivals
+Pools  Sell daily admission and available visit packs at the front desk. Validate existing digital passes and simplify the purchasing experience for returning visitors. → /areas-we-serve/pools
+Museums & Attractions  Assist walk-up visitors with admission purchases while scanning tickets bought in advance. Support both online and in-person purchasing within the same ticketing operation. → /areas-we-serve/museums
+Parking  Collect available parking fees at attended locations and validate vehicle passes without requiring separate systems for payment collection and access checks. → /areas-we-serve/parking
+12  Mobile ticketing in practice.  [H2]
+Direction: Large customer photograph with the verified outcome displayed prominently. Confirm the precise hardware deployed before identifying this as a specific Mobile Cashier customer implementation.
+Alaska DOT&PF: Connecting advance purchases with tollbooth operations.
+The Anton Anderson Memorial Tunnel in Whittier, Alaska, previously relied on paper tickets and manually tracked commercial accounts.
+With Yodel, prepaid trips moved to an online purchasing experience, supported by handheld validation at the tollbooth.
+According to Yodel's case study, 25% of tunnel sales moved online in the first year. The deployment demonstrates how digital purchasing and staffed points of entry can work alongside one another, without requiring every visitor to follow the same purchasing journey.
+25%
+Of tunnel sales moved online in the first year.
+Source: Yodel's Alaska DOT&PF case study, as referenced in the original website content.
+CTA: Read the case study → /resources/case-studies
+13  We help you get your team up and running.  [H2]
+Direction: Four-step implementation timeline with simple illustrations. This section should reassure prospective customers about adoption and staff training.
+Your on-site purchasing experience should reflect the way your venue operates, from the types of tickets you sell to the locations where visitors arrive.
+Yodel assists with the initial configuration and onboarding so your team can introduce Mobile Cashier alongside your existing ticketing operations.
+Understand your operation  We work with you to understand your entrances, sales channels, ticket types and staffing requirements.
+Configure your ticketing experience  Set up the relevant ticket types, pricing, passes and purchasing options within the Yodel platform.
+Prepare your handheld devices  Configure the applicable Mobile Cashier and payment environment for your on-site operation.
+Train your frontline teams  Introduce staff to the purchase, payment and validation workflows they will use during everyday operations.
+Following implementation, your administrative team can manage supported ticket configurations through Yodel, with ongoing assistance available when required.
+14  A better experience on both sides of the counter.  [H2]
+Direction: Four large editorial blocks on a contrasting background. Use outcome-oriented headlines and avoid unverified performance statistics.
+For your visitors  Purchase tickets in person when needed, without being redirected to another service. Enjoy a more convenient admission experience whether buying ahead or arriving without a ticket.
+For your frontline staff  Manage ticket sales, card payments, receipts and pass validation from one handheld, reducing the need to move between separate devices and interfaces.
+For your operations team  Deploy staffed points of sale around the needs of your venue, including seasonal entrances, temporary events and periods of increased visitor demand.
+For finance and leadership  Bring on-site transactions into the wider Yodel reporting environment, providing greater visibility into revenue and ticketing activity across your operation.
+15  Frequently asked questions  [H2]
+Direction: Expandable FAQ accordion. Ensure all answers are accessible in the page HTML.
+What is Yodel Mobile Cashier? Mobile Cashier is Yodel's handheld point-of-sale and ticket validation solution. Running on Clover Flex, it allows staff to sell configured tickets and passes, accept card payments, print receipts and validate visitor credentials.
+Does Mobile Cashier work with Yodel's online ticketing system? Yes. Mobile Cashier is part of the Yodel platform, connecting on-site purchases with online ticketing, pass management and reporting.
+What hardware does Mobile Cashier use? Mobile Cashier runs on Clover Flex, a portable payment terminal with an integrated touchscreen, scanning capabilities and receipt printer.
+Can visitors buy tickets without downloading an app? Yes. Visitors can purchase tickets directly from staff using Mobile Cashier. Those purchasing online can also use the browser-based Yodel Portal.
+Can staff scan tickets purchased online? Yes. Staff can validate supported digital tickets and passes purchased through Yodel's online ticketing experience using the handheld device.
+Can we accept card payments on site? Yes. Mobile Cashier supports integrated card payment collection through the Clover Flex payment environment.
+Can Mobile Cashier print receipts? Yes. Clover Flex includes an integrated receipt printer for supported in-person transactions.
+Can we use Mobile Cashier at multiple entrances? Mobile Cashier can support distributed sales and validation operations. Device allocation and location configuration are established according to your venue's requirements.
+Can we sell parking passes using Mobile Cashier? Yodel supports parking and vehicle pass programs. The available on-site purchase options depend on your location's ticket and pass configuration.
+Can we validate vehicle passes using the handheld? Yodel supports license plate-based validation using compatible mobile devices, including Clover Flex in supported configurations.
+Does Mobile Cashier work without internet connectivity? Connectivity requirements vary between payment processing and credential validation. These requirements should be established during implementation, particularly for remote facilities and temporary outdoor events.
+Can we keep our existing online ticketing experience? Mobile Cashier is designed to work with Yodel's ticketing environment. If your organization uses another ticketing provider, our team can assess the appropriate deployment and integration requirements.
+Can we review Mobile Cashier transactions in Yodel Analytics? On-site sales are part of the wider Yodel reporting environment. Available reporting views can be reviewed during a demonstration.
+Does Yodel help with setup and training? Yes. Yodel assists with initial implementation, ticketing configuration and staff onboarding so your team can begin managing on-site sales and validation.
+16  Take your ticketing operation beyond the counter.  [H2]
+Direction: Full-width Yodel green conversion section with large typography, a yellow primary CTA and a prominent Clover Flex product image.
+See how Yodel Mobile Cashier brings on-site sales, payment collection and pass validation together for your parks, recreation facilities and public venues.
+CTA: Book a demo → /contact; Explore Yodel Ticketing → /products/ticketing
 PAGE 10  /  CONTENT SPECIFICATION
 Chatterpillar
 URL  /products/chatterpillar

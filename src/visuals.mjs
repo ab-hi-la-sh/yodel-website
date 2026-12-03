@@ -25,6 +25,8 @@ export const PHOTOS = {
   'pe-windshield': { w: 1632, h: 1224, small: true, src: 'stand-in' },
   'pe-lot': { w: 1920, h: 1080, small: true, src: 'stand-in' },
   'dp-beach-chairs': { w: 1920, h: 960, small: true, src: 'stand-in' },
+  'mc-fee-booth': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'mc-tunnel': { w: 1920, h: 1280, small: true, src: 'stand-in' },
 };
 
 export const ALT = {
@@ -46,6 +48,8 @@ export const ALT = {
   'pe-windshield': 'Paper slip tucked under a parked car’s windshield wiper',
   'pe-lot': 'Aerial view of a public parking lot',
   'dp-beach-chairs': 'Empty lifeguard chairs on a quiet beach at dawn',
+  'mc-fee-booth': 'Entrance fee booth under a canopy at a park entrance',
+  'mc-tunnel': 'Toll gate at the entrance to a single-lane mountain tunnel',
   'visitor-desk': 'Information desk in a park visitor center',
 };
 

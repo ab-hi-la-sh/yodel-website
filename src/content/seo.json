@@ -70,8 +70,8 @@
   "num": "07",
   "name": "Wallet",
   "url": "/products/wallet",
-  "title": "Digital Ticket & Pass Wallet | Yodel",
-  "description": "Deliver digital tickets, permits and multi-visit passes with Yodel Wallet. Configure transfers and supported Apple Wallet and Google Wallet access.",
+  "title": "Digital Ticket & Pass Wallet for Public Venues | Yodel",
+  "description": "Deliver digital tickets, seasonal passes and multi-visit packs with Yodel Wallet. Manage pass transfers and mobile validation for parks and public venues.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -82,7 +82,7 @@
   "name": "Analytics",
   "url": "/products/analytics",
   "title": "Park Revenue & Visitation Analytics | Yodel",
-  "description": "Review ticket and pass sales, revenue and validation activity across locations. Give finance, operations and leadership relevant reporting views.",
+  "description": "Review revenue, ticket sales and pass validation across parks and public venues with Yodel Analytics, built for finance, operations and leadership.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -92,8 +92,8 @@
   "num": "09",
   "name": "Mobile Cashier",
   "url": "/products/mobile-cashier",
-  "title": "Mobile Ticketing Point of Sale | Yodel Mobile Cashier",
-  "description": "Sell tickets and passes at staffed entrances, take card payments, scan credentials and print receipts with Yodel Mobile Cashier on Clover Flex.",
+  "title": "Mobile Ticketing POS for Parks & Public Venues - Yodel",
+  "description": "Sell tickets, accept card payments, print receipts and validate digital passes with Yodel Mobile Cashier, a portable ticketing POS for public venues.",
   "schema": [
    "WebPage",
    "BreadcrumbList"

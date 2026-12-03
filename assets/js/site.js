@@ -1103,3 +1103,255 @@
     each(dots, function (d, j) { d.addEventListener('click', function () { mstop(); mset(j); }); });
   }
 })();
+
+// Yodel Wallet page (src/wallet.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.wl-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+
+  // Hero and delivery wallets: each card is lifted out of the stack in turn.
+  each(document.querySelectorAll('[data-wl-stack] .wl-w-cards'), function (c) {
+    var n = c.children.length, i = n - 1;
+    c.setAttribute('data-open', i);
+    loop(c, 2600, function () { i = (i + 1) % n; c.setAttribute('data-open', i); });
+  });
+
+  // 03 Delivery: the pass travels from checkout to the message to the wallet.
+  var flow = document.querySelector('[data-wl-flow]');
+  if (flow) {
+    var ds = flow.querySelectorAll('.wl-d'), di = 0;
+    var dset = function (i) { di = i; flow.setAttribute('data-s', i); each(ds, function (d, j) { d.classList.toggle('on', j === i); d.classList.toggle('done', j < i); }); };
+    dset(0);
+    loop(flow, 2400, function () { dset((di + 1) % ds.length); });
+  }
+
+  // 05 Transfer: each rule shows its own transfer screen; it walks the rules until one is chosen.
+  var tr = document.querySelector('[data-wl-tr]');
+  if (tr) {
+    var rs = tr.querySelectorAll('.wl-rule'), ss = tr.querySelectorAll('.wl-tr-s'), ti = 0;
+    var tset = function (i) {
+      ti = i;
+      each(rs, function (r, j) { r.classList.toggle('on', j === i); r.querySelector('.wl-rule-b').setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      each(ss, function (x, j) { x.classList.toggle('on', j === i); });
+    };
+    var tstop = loop(tr, 3800, function () { tset((ti + 1) % rs.length); });
+    each(rs, function (r, j) { r.querySelector('.wl-rule-b').addEventListener('click', function () { tstop(); tset(j); }); });
+  }
+
+  // 06 Security: the sample code redraws every three seconds; the screenshot stays the old code.
+  var live = document.querySelector('[data-wl-live] .wl-live');
+  if (live && !reduce) {
+    var g = live.querySelector('[data-wl-qr] .wl-qr-d'), N = 25;
+    var fin = function (r, c) { return (r < 8 && c < 8) || (r < 8 && c >= N - 8) || (r >= N - 8 && c < 8); };
+    var redraw = function () {
+      var out = '';
+      for (var r = 0; r < N; r++) for (var c = 0; c < N; c++) if (!fin(r, c) && Math.random() > 0.52) out += '<rect x="' + c + '" y="' + r + '" width="1" height="1"/>';
+      live.classList.add('swap');
+      setTimeout(function () { g.innerHTML = out; live.classList.remove('swap'); }, 150);
+    };
+    seen(live, function (v) {
+      clearInterval(live._t);
+      if (v) { live.setAttribute('data-t', ''); live._t = setInterval(redraw, 3000); } else live.removeAttribute('data-t');
+    });
+  }
+
+  // 07 Repeat visits: a validation punches the next visit and the count follows.
+  var pack = document.querySelector('[data-wl-pack]');
+  if (pack) {
+    var pd = pack.querySelectorAll('.wl-pk .wl-dots i'), left = pack.querySelector('.wl-pk .wl-left'), used = 3;
+    var pset = function (u) {
+      used = u;
+      each(pd, function (d, j) { d.classList.toggle('u', j < u); d.classList.toggle('pop', j === u - 1 && u === 4); });
+      left.textContent = 10 - u;
+    };
+    loop(pack, 2200, function () { pset(used === 3 ? 4 : 3); });
+  }
+
+  // 10 Chatterpillar: the conversation plays in once, line by line, then holds.
+  var chat = document.querySelector('[data-wl-chat] .wl-chat');
+  if (chat && !reduce) {
+    var n = 1, total = chat.children.length - 1;
+    chat.setAttribute('data-n', n);
+    var cstop = loop(chat, 1100, function () { n++; chat.setAttribute('data-n', n); if (n >= total) cstop(); });
+  }
+})();
+
+// Mobile Cashier page (src/cashier.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.mc-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+
+  // 01 Hero: the handheld sells, takes the card, completes the sale; the receipt prints.
+  var hero = document.querySelector('[data-mc-hero]');
+  if (hero) {
+    var hs = hero.querySelectorAll('.mc-st'), hi = 0;
+    var hset = function (i) { hi = i; hero.setAttribute('data-s', i); each(hs, function (x, j) { x.classList.toggle('on', j === i); }); };
+    if (reduce) hset(2);
+    loop(hero, 2800, function () { hset((hi + 1) % hs.length); });
+  }
+
+  // 04 Walkthrough: the light walks the five steps.
+  var walk = document.querySelector('[data-mc-walk]');
+  if (walk) {
+    var ws = walk.querySelectorAll('.mc-w'), wi = 0;
+    var wset = function (i) { wi = i; each(ws, function (w, j) { w.classList.toggle('on', j === i); w.classList.toggle('done', j < i); }); };
+    wset(0);
+    loop(walk, 2200, function () { wset((wi + 1) % ws.length); });
+  }
+
+  // 08 Add-ons: choosing a product adds or removes its line on the handheld.
+  var cart = document.querySelector('[data-mc-cart]');
+  if (cart) {
+    var lines = document.querySelectorAll('.mc-add-v .mc-cl'), tot = document.querySelector('[data-mc-total]');
+    var price = [24, 10, 20, 60];
+    each(cart.querySelectorAll('.mc-ad'), function (ad, i) {
+      ad.querySelector('.mc-ad-b').addEventListener('click', function () {
+        var on = !ad.classList.contains('on');
+        ad.classList.toggle('on', on);
+        this.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (lines[i]) lines[i].classList.toggle('off', !on);
+        var sum = 0;
+        each(cart.querySelectorAll('.mc-ad'), function (a, j) { if (a.classList.contains('on')) sum += price[j]; });
+        if (tot) tot.textContent = '$' + sum.toFixed(2);
+      });
+    });
+  }
+})();
+
+// Analytics page (src/analytics.mjs). Every part reads complete without this.
+(function () {
+  if (!document.querySelector('.an-hero')) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var seen = function (el, fn) {
+    if (!('IntersectionObserver' in window)) return fn(true);
+    new IntersectionObserver(function (es) { es.forEach(function (e) { fn(e.isIntersecting); }); }, { threshold: 0.25 }).observe(el);
+  };
+  var loop = function (el, ms, fn) {
+    var t, stopped = false;
+    if (!reduce) seen(el, function (v) { clearInterval(t); if (v && !stopped) t = setInterval(fn, ms); });
+    return function () { stopped = true; clearInterval(t); };
+  };
+
+  // 01 Hero: the location filter steps through all locations, one beach and one pool.
+  var hero = document.querySelector('[data-an-hero]');
+  if (hero) {
+    var hs = hero.querySelectorAll('.an-hs'), lab = hero.querySelector('[data-an-loc] b'), hi = 0;
+    loop(hero, 3600, function () {
+      hi = (hi + 1) % hs.length;
+      each(hs, function (x, j) { x.classList.toggle('on', j === hi); });
+      if (lab) lab.textContent = hs[hi].querySelector('.an-hs-loc').textContent;
+    });
+  }
+
+  // 03 Finance: choosing a location narrows the transactions beside it; choosing it again clears.
+  var fin = document.querySelector('[data-an-fin]');
+  if (fin) {
+    var rows = document.querySelectorAll('.an-fin-tx .an-tx-r'), fl = document.querySelector('[data-an-finl]'), sel = -1;
+    var flab = fl ? fl.lastChild : null;
+    var fset = function (i) {
+      sel = i;
+      each(fin.querySelectorAll('.an-fl-r'), function (b, j) { b.classList.toggle('on', j === i); });
+      var n = 0;
+      each(rows, function (r) { var off = i >= 0 && r.getAttribute('data-l') !== String(i); r.classList.toggle('off', off); if (!off) n++; });
+      if (flab) flab.textContent = i >= 0 ? fin.querySelectorAll('.an-fl-r em')[i].textContent : 'All locations';
+    };
+    each(fin.querySelectorAll('.an-fl-r'), function (b, j) {
+      b.addEventListener('click', function () { fstop(); fset(sel === j ? -1 : j); });
+    });
+    var fi = -1;
+    var fstop = loop(fin, 3200, function () { fi = fi >= 2 ? -1 : fi + 1; fset(fi); });
+  }
+
+  // 04 Hierarchy: the light walks agency, location, transaction.
+  var drill = document.querySelector('[data-an-drill]');
+  if (drill) {
+    var ds = drill.querySelectorAll('.an-dr'), di = 0;
+    var dset = function (i) { di = i; each(ds, function (d, j) { d.classList.toggle('on', j === i); d.classList.toggle('done', j < i); }); };
+    dset(reduce ? 2 : 0);
+    loop(drill, 2400, function () { dset((di + 1) % ds.length); });
+  }
+
+  // 06 Demand: the period buttons swap the comparison; it alternates until one is chosen.
+  var per = document.querySelector('[data-an-per]');
+  if (per) {
+    var pb = per.querySelectorAll('.an-per-b'), pc = per.parentNode.querySelectorAll('.an-cmp'), pi = 0;
+    var pset = function (i) { pi = i; each(pb, function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); }); each(pc, function (c, j) { c.classList.toggle('on', j === i); }); };
+    var pstop = loop(per, 3400, function () { pset((pi + 1) % pb.length); });
+    each(pb, function (b, j) { b.addEventListener('click', function () { pstop(); pset(j); }); });
+  }
+
+  // 07 Pass programs: choosing a pass type isolates it in the monthly mix.
+  var mix = document.querySelector('[data-an-mix]');
+  if (mix) {
+    var pm = mix.parentNode.querySelector('.an-pm'), mb = mix.querySelectorAll('.an-pt-b'), ms = -1;
+    var mset = function (i) {
+      ms = i;
+      each(mb, function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      if (i < 0) pm.removeAttribute('data-sel'); else pm.setAttribute('data-sel', i);
+    };
+    var mi = -1;
+    var mstop = loop(mix, 2600, function () { mi = mi >= mb.length - 1 ? -1 : mi + 1; mset(mi); });
+    each(mb, function (b, j) { b.addEventListener('click', function () { mstop(); mset(ms === j ? -1 : j); }); });
+  }
+
+  // 10 Teams: each audience shows its own dashboard crop; it walks them until one is chosen.
+  var aud = document.querySelector('[data-an-aud]');
+  if (aud) {
+    var au = aud.querySelectorAll('.an-au'), ac = aud.querySelectorAll('.an-au-c'), ai = 0;
+    var aset = function (i) {
+      ai = i;
+      each(au, function (a, j) { a.classList.toggle('on', j === i); a.querySelector('.an-au-b').setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+      each(ac, function (c, j) { c.classList.toggle('on', j === i); });
+    };
+    // Advances every 5 seconds while in view, with a bar filling on the current audience; a click holds it.
+    var at, held = false;
+    var tick = function () { aud.classList.remove('run'); void aud.offsetWidth; aud.classList.add('run'); };
+    if (!reduce) seen(aud, function (v) {
+      clearInterval(at); aud.classList.remove('run');
+      if (v && !held) { tick(); at = setInterval(function () { aset((ai + 1) % au.length); tick(); }, 5000); }
+    });
+    each(au, function (a, j) { a.querySelector('.an-au-b').addEventListener('click', function () { held = true; clearInterval(at); aud.classList.remove('run'); aud.classList.add('held'); aset(j); }); });
+  }
+})();
+
+// Mobile Cashier 05: clicking the handheld takes a sample charge and prints the ticket.
+(function () {
+  var d = document.querySelector('[data-mc-charge]');
+  if (!d) return;
+  var st = d.querySelectorAll('.mc-st'), busy = false;
+  var show = function (i) { Array.prototype.forEach.call(st, function (x, j) { x.classList.toggle('on', j === i); }); };
+  var go = function () {
+    if (busy) return;
+    busy = true;
+    var run = function () {
+      d.setAttribute('data-s', '1'); show(1);
+      setTimeout(function () { d.setAttribute('data-s', '2'); show(2); }, 1300);
+      setTimeout(function () { d.setAttribute('data-s', '3'); }, 1600);
+      setTimeout(function () { busy = false; }, 4200);
+    };
+    if (d.getAttribute('data-s') === '3') { d.setAttribute('data-s', '0'); show(0); setTimeout(run, 700); } else run();
+  };
+  d.addEventListener('click', go);
+  d.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+})();
