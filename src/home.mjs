@@ -19,6 +19,8 @@ const G = {
   server: '<rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/><path d="M8 7.5h.01M8 16.5h.01"/>',
   ticket: '<path d="M4 7h16v3a2 2 0 000 4v3H4v-3a2 2 0 000-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/>',
   gate: '<path d="M4 20V8l8-4 8 4v12M9 20v-6h6v6"/>',
+  tent: '<path d="M3 20L12 5l9 15zM12 5v15M9 20l3-5 3 5"/><path d="M12 5V2l3 1.5-3 1.5"/>',
+  park: '<path d="M12 21v-5M12 3l6 8h-3l4 5H5l4-5H6z"/>',
 };
 const status = (tone, label) => `<span class="yd-status yd-status-${tone}"><span class="yd-status-dot"></span>${label}</span>`;
 const toggle = (on) => `<span class="mk-toggle${on ? ' on' : ''}"></span>`;
@@ -82,12 +84,12 @@ ${chalk('Click a place to explore', 'dr', 'chalk-map')}
     const ss = sentences(p1);
     const places = ss.slice(0, 3);
     const rest = ss.slice(3).join(' ');
-    const icons = [G.lake, G.beach, G.trail];
-    const photos = ['lakeside-trail', 'boardwalk', 'drive-poster']; // the map above shows the parks, beach and trail
+    const icons = [G.park, G.tent, G.beach];
+    const photos = ['drive-poster', 'fair-night', 'boardwalk'];
     const rules = [
-      ['North lake', 'Vehicle permit', `<div class="om-row"><span>Vehicles per hour</span><span class="om-cap"><i style="width:82%"></i></span>${status('pending', 'Near limit')}</div><div class="om-row"><span>Timed arrival</span>${toggle(true)}</div><div class="om-row"><span>Credential</span>${plate('4821')}</div>`],
-      ['Municipal beach', 'Seasonal badge', `<div class="om-row"><span>Residency review</span>${toggle(true)}</div><div class="om-row"><span>Sold to</span><span class="mk-chip">Residents ▾</span></div><div class="om-row"><span>Credential</span>${qr('om-qr')}</div>`],
-      ['Remote entrance', 'Day-use permit', `<div class="om-row"><span>Staff on site</span>${toggle(false)}</div><div class="om-row"><span>Pay by QR sign</span>${toggle(true)}</div><div class="om-row"><span>Credential</span>${plate('X6E')}</div>`],
+      ['State park', 'Vehicle entry fee', `<div class="om-row"><span>Unstaffed entrances</span><span class="mk-chip">4 of 5</span></div><div class="om-row"><span>Pay by QR sign</span>${toggle(true)}</div><div class="om-row"><span>Credential</span>${plate('4821')}</div>`],
+      ['County fair', 'Admission and parking', `<div class="om-row"><span>Admissions today</span><span class="om-cap"><i style="width:74%"></i></span></div><div class="om-row"><span>Gates open</span><span class="mk-chip">6 of 6</span></div><div class="om-row"><span>On-site sales</span>${toggle(true)}</div><div class="om-row"><span>Credential</span>${qr('om-qr')}</div>`],
+      ['Municipal beach', 'Seasonal pass', `<div class="om-row"><span>Residency review</span>${toggle(true)}</div><div class="om-row"><span>Resident rate</span><span class="mk-chip">$40</span></div><div class="om-row"><span>Visitor rate</span><span class="mk-chip">$75</span></div><div class="om-row"><span>Credential</span>${plate('X6E')}</div>`],
     ];
     const btns = places.map((t, i) => `<li><button class="om-place" type="button" aria-pressed="${i === 0}" data-i="${i}"><span class="om-ic">${svg(icons[i])}</span><span class="om-t">${t}</span></button></li>`).join('');
     const pics = photos.map((p, i) => `<div class="om-pic${i === 0 ? ' on' : ''}" data-i="${i}">${picture(p, { sizes: '(max-width: 900px) 100vw, 55vw' })}</div>`).join('');
@@ -122,7 +124,10 @@ ${chalk('Click a place to explore', 'dr', 'chalk-map')}
 <div class="mk-chat ch-log" aria-live="polite"><p class="me">${QA[0][0]}</p><p class="bot">${QA[0][1]}</p></div>
 <div class="ch-asks" role="group" aria-label="Example visitor questions">${asks}</div></div></div>`;
     const cta = s.btns[0];
-    const meet = cta ? `<a class="ch-intro" href="${esc(cta.a.href)}"><span class="ch-intro-t">${cta.text}</span><span class="ch-bubble" aria-hidden="true"><i></i><i></i><i></i></span></a>` : '';
+    // The words crawl on hover: each letter rises in turn, like a caterpillar. The letters are
+    // drawn for sighted visitors; screen readers read the whole phrase once.
+    const crawl = (t) => [...t].map((c, i) => (c === ' ' ? ' ' : `<span style="--l:${i}">${c}</span>`)).join('');
+    const meet = cta ? `<a class="ch-intro" href="${esc(cta.a.href)}"><span class="sr-only">${cta.text}</span><span class="ch-intro-t" aria-hidden="true">${crawl(cta.text)}</span><span class="ch-bubble" aria-hidden="true"><i></i><i></i><i></i></span></a>` : '';
     return `<section class="sec ch-sec ${g}" data-chat><div class="in">
 ${meet}
 <div class="ch-grid"><div class="ch-copy"><h2>${s.h2}</h2>${paras(s.paras)}</div>

@@ -24,6 +24,11 @@ for line in doc:
 docnorm = norm(" ".join(doc))
 skip = re.compile(r"^(URL|Title tag|Meta description|Primary search theme|Supporting terms|Page intent|Schema|Related subject matter|Direction:|CTA:|PAGE \d\d)")
 fails = 0
+CONTACT_UI = {"general enquiry", "customer support", "send message", "message", "email", "organization",
+    "first name", "last name", "email used for the purchase", "phone", "venue name", "purchase date", "how can we help", "send to support",
+    "please do not include full payment card numbers or identity documents.",
+    "we couldn't submit your request. please try again or email info yodelpass.com.",
+    "we couldn't submit your request. please try again or email support yodelpass.com."}
 # Sentences the client approved setting as separate, shorter points (2026-12-03).
 SPLITS = {
     "Visitors can purchase without downloading an app, while your teams validate tickets or vehicle passes and manage the activity in one connected platform.":
@@ -69,6 +74,8 @@ for p in seo:
         if t.startswith("explore ") or t in ("select one", "leave this empty"): continue
         # Home film closing line, approved by the client in chat (2026-11-30).
         if t == "the license plate is the pass. introducing pay by plate": continue
+        # Contact page general-enquiry and support routes, asked for by the client in chat (2026-12-04).
+        if p["num"] == "25" and t in CONTACT_UI: continue
         if len(t) > 3 and t not in docnorm: extra.append(t)
     status = "OK " if not missing and not extra else "FIX"
     fails += bool(missing or extra)

@@ -114,9 +114,9 @@ Pools  Offer daily admission, seasonal passes and digital multi-visit punch card
 Museums  Manage general admission, timed entry, special exhibitions and group visits through a branded ticketing experience. Better manage visitor flow, reduce entry queues and give guests the convenience of purchasing ahead. → /areas-we-serve/museums
 Trails  Collect trailhead parking fees, day-use charges and donations through digital payments, even at unstaffed locations with mobile connectivity. Reduce cash handling and simplify permit validation across remote recreation areas. → /areas-we-serve/trails
 CTA: Explore all solutions → /areas-we-serve
-07  Every location has its own operating model  [H2]
-Direction: Wide editorial section with three distinct destination images; text beneath each, followed by a short shared-platform paragraph.
-A busy lake may need to limit the number of vehicles arriving each hour. A municipal beach may need to verify residency before selling a seasonal badge. A remote park entrance may have no staff at all. The challenge is not simply selling a ticket. It is making the right purchase and validation process available at each location, without creating an entirely separate operation for each one.
+07  Every location has its own operating model.  [H2]
+Direction: Wide editorial section with three distinct destination images; text beneath each, followed by a short shared-platform paragraph. Three examples replaced at the client's request (2026-12-04).
+A state park may need to collect vehicle entry fees across multiple unstaffed entrances. A fair or festival may need to manage thousands of admissions, parking passes and on-site purchases across multiple gates. A municipal beach may need to verify residency, manage seasonal passes and offer different rates for residents and visitors. The challenge is not simply selling a ticket. It is making the right purchase and validation process available at each location, without creating an entirely separate operation for each one.
 Yodel lets agencies configure the types of passes they sell, how visitors qualify, when credentials can be used and how they are checked. A vehicle permit can be linked to a plate, while a pedestrian admission ticket uses a digital QR code. Both can be managed within the same platform. Teams can introduce digital access where it will make the greatest difference first, rather than redesigning every entrance at once.
 08  Make more time for visitor service  [H2]
 Direction: Alternate a human-centered staff photo with a clean Chatterpillar conversation example.
@@ -1139,356 +1139,488 @@ CTA: Book a demo → /contact
 PAGE 12  /  CONTENT SPECIFICATION
 Parks
 URL  /areas-we-serve/parks
-Title tag  Park Pass & Vehicle Permit Software | Yodel  (43 characters)
-Meta description  Manage annual park permits, day-use fees, timed reservations and eligibility-based passes. Collect payments online and validate access in the field.  (148 characters)
-Primary search theme  Park pass management software
-Supporting terms  state park vehicle permits, digital park passes, day-use fee collection, park ticketing
-Page intent  Parks operations and multi-site programs; link mechanics to product pages.
+Title tag  Park Ticketing & Digital Pass Management | Yodel
+Meta description  Manage park entry, day-use fees, annual vehicle permits and timed reservations with Yodel. Simplify fee collection and mobile validation across locations.
+Primary search theme  park pass management software
+Supporting terms  park ticketing software; digital park passes; day-use fee collection; state park vehicle permits; park admission management; timed-entry reservations
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Park vehicle permits; day-use fees; remote entrances; ranger operations; annual permits; timed reservations; fee collection.
+Related subject matter  Modernizing state park vehicle permits; Collecting day-use fees at unstaffed parks; Planning timed entry for peak weekends; Replacing cash honor boxes with digital payment.
 01  Hero  [H1]
-Direction: Expansive real park landscape with visitors; smaller pass UI below the main headline.
-Digital passes and ticketing for parks.
-Yodel helps state, county and local parks manage vehicle permits, day-use fees and digital admission, whether visitors arrive at a staffed entrance or an open recreation site.
-CTA: Book a demo → /contact
-02  Every park operates differently  [H2]
-Direction: Large landscape photos of a remote trailhead, a busy lake and a staffed park entrance; allow each narrative its own breathing room.
-A state or county park system rarely has a single model for visitor access. A popular lakeside recreation area may need timed reservations during peak weekends, while a remote trailhead may collect daily parking fees without a staff member on site. Another location may operate primarily through annual vehicle permits with distinct eligibility requirements for residents, seniors and veterans. Running those programs often means maintaining several payment processes, physical permits and manual records.
-Yodel gives agencies a way to configure passes and validation around the requirements of individual locations. A daily vehicle permit can be bought on arrival where connectivity is available. A popular site can limit advance reservations. An annual permit can be associated with a license plate. Staff can validate the credential appropriate to each entrance rather than apply one access model everywhere.
-03  Manage the ways visitors use your parks  [H2]
-Direction: Four spacious tiles with one real product detail per tile.
-Vehicle permits  Sell annual or daily passes linked to a license plate. → /products/pay-by-plate
-Day-use reservations  Manage arrival windows or capacity at high-demand sites. → /products/ticketing
-Eligibility-based passes  Move senior, veteran and resident application workflows online. → /products/discount-pass-verification
-Park activities and extras  Sell tickets for eligible programs, events and purchases such as firewood.
-04  Manage peak demand without changing the purpose of the park  [H2]
-Direction: Wide visitor arrival photograph alongside a reservation availability screen.
-On a busy holiday weekend, a full parking lot can affect much more than the people waiting at an entrance. Vehicles may need to turn around, rangers may spend time directing traffic and visitors may have driven a considerable distance before learning there is no space. Where advance reservations are appropriate, Yodel can release a defined number of day-use tickets or vehicle reservations for a date or time window.
-Visitors can check availability before traveling. Managers can set the sales limit according to the site's needs and review recorded admissions afterward. Reservations are one tool for managing demand, not a substitute for local traffic management or live occupancy procedures. Parks that do not require reservations can continue to sell straightforward day-use passes.
-05  Collect fees beyond the staffed entrance  [H2]
-Direction: Wide photograph of QR signage at an open entrance; show purchase and validation as separate actions.
-A QR sign offers a payment option where there is internet access, including when a booth is closed. Visitors can also buy before traveling, and rangers can check eligible vehicle passes in the field. Confirm connectivity and offline validation requirements for remote locations during setup.
-06  Make better use of ranger time  [H2]
-Direction: Operational photo of a ranger in the field, with plate check UI shown separately.
-At a dispersed park system, assigning someone to every fee collection point may be neither practical nor desirable. The same ranger may be responsible for visitor assistance, facility checks and several parking areas. A digital purchase option gives visitors a way to pay without waiting for a cashier, while mobile validation lets rangers check eligible vehicle passes during their rounds.
-At an entrance with no mobile connectivity, the purchase process needs to begin before the visitor arrives. Clear instructions on the agency website and at approach points can help people prepare. Confirm offline validation requirements during deployment. Digital fee collection should support the way staff already cover the park, not introduce an unreliable process at remote sites.
-07  How Minnesota moved beyond cash envelopes  [H2]
-Direction: Approved Minnesota park image, before/after operational summary.
-Minnesota DNR introduced digital payment options for one-day vehicle permits, firewood and state forest camping fees after problems with self-pay boxes. The agency continues to use its separate camping reservation system, illustrating how Yodel can complement existing infrastructure.
-CTA: Explore customer stories → /resources/case-studies
-08  See the whole park system  [H2]
-Direction: Large multi-location dashboard; use confirmed example data.
-Track sales and revenue across locations and review validation activity to support operational decisions. Central administrators can see the performance of their park system without taking away local control over pass rules.
-CTA: Explore analytics → /products/analytics
-09  Annual permits and eligibility programs  [H2]
-Direction: Split section with sample annual pass and online eligibility review; link to the relevant product pages.
-Annual permits are especially valuable to repeat visitors, but a traditional sticker program requires production, distribution and replacement. Pay by Plate can associate an eligible vehicle pass with a registered plate, allowing staff to confirm validity without looking for a physical tag. Agencies define how many vehicles may be associated with the pass and whether plate changes are allowed.
-Where a senior, veteran or resident program requires proof of eligibility, online applications can move the review away from the entrance. Staff assess submitted documents against agency rules, and approved applicants proceed to the appropriate pass. The agency retains control over qualifying criteria and the timing of review. These capabilities can be introduced alongside existing day-use and reservation arrangements.
-10  Modernize one part of the operation at a time  [H2]
-Direction: Customer context and implementation narrative beside a park system map; no unverified deployment footprint.
-A park agency may already have a long-term reservation contract, established payment equipment or processes that work well at certain sites. Changing everything at once can create unnecessary procurement and training work. Yodel can be introduced alongside an existing reservation system, with the initial scope focused on day-use fees, annual permits or another clearly defined program.
-Minnesota's use of Yodel for one-day vehicle permits alongside its camping reservation system illustrates this approach. During implementation, agree on locations, pricing, pass rules, staff responsibilities and reporting requirements. A successful deployment is one that fits the agency's existing operation and provides a practical foundation for expanding digital access where it is useful.
-11  Give headquarters a view beyond individual sales  [H2]
-Direction: Dashboard showing location, pass category and validation filters, with meaningful chart captions.
-A statewide or countywide team needs to understand how different parks perform, not just how much money was collected in total. Revenue by location and pass type can support financial review, while recorded validation activity can help operations understand when and where credentials are being used. Yodel provides these reporting views within its administration environment. They are useful alongside other park data, such as manual visitor counts or capacity observations, rather than a replacement for all existing measurement methods.
-12  Parks questions  [H2]
-Direction: Accordion.
-Do we need to replace our camping reservation system? No. Yodel can support park access and fee collection alongside a separate camping reservation system.
-Can we use different permit types across parks? Yes. Configure pass types, prices and rules for the locations they cover.
-What about sites without cell coverage? Advance purchase is an option. On-site digital payments need connectivity; discuss validation and alternative payment arrangements with Yodel.
-Do we have to replace camping reservations? No. Yodel can operate alongside a separate camping reservation system.
-Can we start with one park? Discuss the locations and programs you want to introduce first. Implementation can focus on the relevant pass types and validation methods.
-13  Explore a better way to manage park access  [H2]
-Direction: Compact CTA.
-See how Yodel could work across your parks, from day-use fees to annual permits.
+Direction: Full-width landscape of a public park with a checkout and plate-validation screen. Keep the H1 and CTA outside the image.
+More time for the park. Less work managing access.
+Manage park passes, day-use fees, vehicle permits and timed entry through one connected platform. Give visitors an easy way to pay and your teams the tools to manage access across every participating location.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/parks#solutions-overview
+02  Every park operates differently.  [H2]
+Direction: Editorial split with three contrasting park settings; use a broad landscape rather than a software collage. Assign this section the anchor #solutions-overview.
+A popular swimming lake may need reservations on summer weekends. A quiet trailhead might collect only a daily parking fee, with nobody stationed at the entrance. A larger park may sell annual vehicle permits, day tickets and discounted passes to residents and seniors. The challenge is not simply collecting payment: it is managing different access rules, locations and visitor needs without maintaining a separate process for each site.
+Yodel lets agencies configure their ticketing and pass programs around the way each park operates, while keeping sales, validation and reporting within a shared platform. You can introduce digital fee collection at one entrance or extend it across a network of parks.
+03  Make it easier to collect fees, wherever visitors arrive.  [H2]
+Direction: Show a QR sign, branded browser checkout and staffed booth as three connected scenes. Link to /products/mobile-cashier.
+At an unstaffed entrance, cash envelopes and honor boxes leave staff with cash collection, reconciliation and maintenance work. At staffed gates, a queue can build simply because every transaction has to happen at the booth. Yodel offers another way: visitors buy from your branded portal before leaving home or scan a QR sign at the site when they have connectivity.
+Sell day-use admission, vehicle permits and configured extras such as firewood through the same purchase experience. At attended entrances, Mobile Cashier gives staff an option for card payments and ticket validation without requiring a separate cashier system for every transaction.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+04  The license plate becomes the vehicle pass.  [H2]
+Direction: Large ranger validation visual with paid permit status; separate annual and daily permit examples.
+Printing annual stickers is only the beginning of a physical permit program. There is distribution, replacement when a sticker is lost, and the recurring task of checking vehicles. With Pay by Plate, a visitor registers their license plate when buying a vehicle permit. Rangers can validate the plate with a compatible mobile device instead of searching for a sticker or hang tag.
+Configure daily, seasonal and annual permits according to your agency’s rules. Where permitted, passholders can update a vehicle or register more than one plate within the program’s limits. The same approach can support a range of locations, from open parking areas to attended entrances.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+05  Plan for the weekends when everyone wants to visit.  [H2]
+Direction: Large availability calendar and mobile date selection; caption the difference between reserved capacity and actual occupancy.
+A park may have enough space on most days but struggle to accommodate visitors during holidays or summer weekends. Timed entry and day-use reservations give your team a way to manage availability before visitors make the trip. Set the number of tickets or reservations available for a date or arrival window, including free reservations when the objective is access rather than revenue.
+Visitors can see available options before purchasing. Your staff validate the resulting digital tickets at entry. Reservation limits help manage arrivals; they are not a substitute for any separate occupancy procedures your park requires.
+CTA: Explore Ticketing → /products/ticketing
+06  Keep discount programs accessible without creating extra paperwork.  [H2]
+Direction: Show application, review and approved purchase screens.
+Senior, veteran and resident programs can require proof of age, service or address. Reviewing these at the gate slows down admissions and creates a poor experience for both visitors and staff. With Discount Pass Verification, applicants submit the required documents online and your team reviews them through a centralized queue. Approved applicants can purchase the applicable pass without repeating the review at every visit, subject to your rules.
+CTA: Explore Discount Pass Verification → /products/discount-pass-verification
+07  Give rangers practical tools for the field.  [H2]
+Direction: Use two real workflows: QR ticket scan and plate scan. Link to /products/parking-enforcement.
+Your staff have responsibilities beyond checking passes. Mobile validation allows them to check digital admission tickets or vehicle permits using compatible devices during their normal rounds. If a vehicle has no matching valid permit, they can review the details and act according to agency policy. Violation records can retain supporting evidence for later review.
+At remote sites, visitors can purchase before traveling. Plan on-site payment and offline validation around actual connectivity and supported device behavior, rather than assuming every location has reliable service.
+CTA: Explore Parking Enforcement → /products/parking-enforcement
+08  Help visitors find answers before they call the office.  [H2]
+Direction: Show a park sign leading to a QR-linked assistant and a maintenance task.
+Questions about opening hours, pet rules, boat launches and pass requirements are often repeated throughout the season. Chatterpillar can make information from your website, handbooks and FAQs available through a conversational assistant. Visitors can also report everyday facility issues, such as a damaged bench or a restroom needing attention, for staff to review and assign.
+CTA: Explore Chatterpillar → /products/chatterpillar
+09  See how your parks are performing, together and individually.  [H2]
+Direction: Wide dashboard with location drill-down.
+A central office needs to understand revenue across the park system, while a location manager needs to know what is happening at their own site. Yodel Analytics brings ticket and pass sales, transaction details and recorded validation activity into reporting views that support both perspectives.
+Compare locations and periods, understand which permit programs generate revenue, and use recorded arrival activity to inform seasonal planning. Sales and recorded validations are different measures, so managers can interpret each in the appropriate operational context.
+CTA: Explore Analytics → /products/analytics
+10  Digital fee collection in Minnesota state parks.  [H2]
+Direction: Use approved Minnesota DNR imagery and link to the official payment information or approved case study. No invented savings or adoption figures.
+Minnesota DNR introduced Yodel in 2023 after challenges with cash self-pay envelopes. Visitors can purchase one-day vehicle permits, firewood and state forest camping fees through Yodel. The example shows how digital fee collection can complement existing park reservation arrangements rather than requiring a complete replacement of the systems an agency already uses.
+11  Start with the locations that need it most.  [H2]
+Direction: Three-stage onboarding: review existing operations, configure and train, extend to additional sites.
+You do not have to change every entrance at once. Yodel helps configure your branded portal, ticket types, permit rules and staff workflows. An initial deployment can focus on a particular fee program or location, with other parks added as your team becomes familiar with the platform.
+12  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can we keep our existing camping reservation system? Yes. Yodel can handle day-use fees, vehicle permits and admission alongside existing reservation arrangements. Discuss any required integration during setup.
+Do we need a gate or kiosk? No dedicated gate or kiosk is required for a QR-based purchase and mobile validation deployment. Existing gates or cameras may require compatible integrations.
+Can visitors buy before arriving? Yes. They can purchase through your branded Yodel Portal using a browser.
+Can we offer free reservations? Yes. Reservations can be configured at zero price with applicable availability limits.
+What happens at parks without mobile coverage? Visitors can purchase ahead. On-site web purchases require connectivity; confirm offline validation options for the planned devices and credentials.
+Can we manage annual and daily permits together? Yes. Configure each pass type with its own rules and pricing.
+Can we review eligibility online? Yes. Discount Pass Verification supports applicant document submission and staff review.
+Can headquarters see all locations? Yodel reporting supports location-level and broader agency views, subject to configured access permissions.
+13  See how Yodel would work across your parks.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+From one unstaffed entrance to an entire park system, we can walk you through the purchase, permit and validation experience that fits your operation.
 CTA: Book a demo → /contact
 PAGE 13  /  CONTENT SPECIFICATION
 Beaches
 URL  /areas-we-serve/beaches
-Title tag  Beach Pass & Parking Permit Software | Yodel  (44 characters)
-Meta description  Sell daily and seasonal beach passes, digital badges and parking permits. Manage resident eligibility online and validate access on arrival.  (140 characters)
-Primary search theme  Beach pass software
-Supporting terms  digital beach badges, beach tags, seasonal beach permits, resident beach parking
-Page intent  Beach access, resident programs and peak-season staffing; include regional terms naturally.
+Title tag  Beach Pass & Parking Permit Software | Yodel
+Meta description  Sell daily and seasonal beach passes, verify resident eligibility online and manage beach parking permits and mobile admission with Yodel.
+Primary search theme  beach pass software
+Supporting terms  digital beach badges; beach tags; seasonal beach pass management; beach parking permit software; resident beach pass verification; municipal beach ticketing
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Digital beach badges; resident beach permits; seasonal admissions; parking permits; eligibility review; access points; visit packs.
+Related subject matter  How to digitize beach badges; Preparing resident beach pass applications before summer; Managing beach parking without stickers; Daily versus seasonal beach admission.
 01  Hero  [H1]
-Direction: Large beach or boardwalk image with a beach-pass UI crop, no gate-only hero.
-Beach passes built around your season.
-Sell daily and seasonal beach passes, manage resident eligibility and issue parking permits through Yodel. Visitors can buy before they arrive, and your team can focus on welcoming them.
-CTA: Book a demo → /contact
-02  A beach season starts months before the first swim  [H2]
-Direction: Editorial split with preseason administration and summer beach photography.
-Beach access programs have a particularly concentrated operating cycle. Residents may begin applying for seasonal credentials well before the beach opens. Staff have to review documents, issue passes, communicate rules and prepare access points for a surge of visitors when warm weather arrives. The workload does not end once the first badge is issued: replacement requests, eligibility questions and daily admission sales continue throughout the season.
-Yodel connects online applications and pass purchases with mobile validation. A town can prepare its pass types before opening day and direct residents to a branded purchase or application page. When the season begins, visitors with valid credentials can proceed to the appropriate access point, while staff focus on validation rather than repeating the entire application process.
-03  Pedestrian access and vehicle access are different  [H2]
-Direction: Two substantial visual panels: beach entrance scanning and parking lot plate validation.
-A pedestrian beach badge is normally checked when a person enters the beach. A seasonal parking permit, by contrast, applies to a vehicle and may be checked in the lot rather than at a pedestrian gate. Combining both programs under one generic ticket can create confusion about where the pass applies and what an attendant needs to validate.
-With Yodel, walk-on admission can use digital QR tickets, while eligible parking permits can use Pay by Plate. A municipality can sell the appropriate daily or seasonal credential for each program, including multi-visit packs where offered. Visitors can purchase through the town's branded Yodel Portal page and find the resulting credentials in their account. Each pass retains its own rules for use and sharing.
-Walk-on admission  Sell daily, weekly or seasonal beach passes and scan them at the access point.
-Vehicle permits  Link eligible parking permits to a license plate, with mobile checks in the lot. → /products/pay-by-plate
-Multi-visit packs  Offer multiple visits in one purchase, with configurable sharing rules. → /products/wallet
-04  Keep eligibility decisions consistent across the season  [H2]
-Direction: Application journey with document request, review and notification; include a clear caption that agency staff make the decision.
-Resident programs are rarely as simple as asking someone whether they live in town. Municipal policies may require proof of residence, a matching registration or other supporting evidence. A town may also have separate criteria for seniors, veterans and other qualifying groups. Handling these questions at a crowded beach entrance places a difficult administrative task in the middle of the admission process.
-Yodel's online verification workflow lets applicants submit the required evidence in advance. Staff review the application and communicate approval or a request for additional information. The qualifying price becomes available according to the program's rules. The Town of Babylon's residency and vehicle documentation requirements illustrate why configuration matters: each municipality needs a process that reflects its own policy rather than a generic resident discount.
-Let residents submit proof of address and other required documents online. Staff review eligibility before the applicable rate is offered, giving applicants a clearer process before the season begins.
+Direction: Large beach access photograph with mobile beach badge and vehicle permit. CTA below headline.
+A simpler beach season, from the first application to the last visit.
+Manage daily admission, seasonal beach passes, resident discounts and vehicle parking in one platform. Make it easier for visitors to get to the beach and for your team to manage the season.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/beaches#solutions-overview
+02  Beach season starts long before opening day.  [H2]
+Direction: Seasonal narrative: application desk in spring and beach access in summer, using two large images. Assign this section the anchor #solutions-overview.
+For many coastal towns, the work begins months before the first visitor arrives. Staff process resident applications, check documents, issue seasonal badges and prepare for the increase in enquiries that comes with warmer weather. Once the season opens, teams must balance daily visitors with residents, manage multiple access points and collect parking fees, often with temporary staff.
+Yodel connects the administrative work before the season with ticket sales and validation during it. Your organization defines its admission and parking programs, while visitors can complete much of the purchase and application process before reaching the beach.
+03  Offer the beach passes your community needs.  [H2]
+Direction: Five editorial cards with real credential examples, not icons alone. Link to Ticketing and Wallet.
+Daily admission  Sell walk-on tickets for visitors spending a day at the beach.
+Seasonal passes  Give regular beachgoers a digital pass for the applicable season.
+Multi-visit packs  Offer a bundle of visits for people who come back throughout the summer, with sharing rules defined by your town.
+Vehicle permits  Sell daily or seasonal parking separately or alongside admission where applicable.
+Resident and discounted passes  Make eligible prices available following your program’s verification process.
+CTA: Explore Ticketing → /products/ticketing; Explore Wallet → /products/wallet
+04  Let residents apply before the summer rush.  [H2]
+Direction: Large applicant and reviewer screenshots, with short status sequence.
+When a town offers a different price to residents, it needs a reliable way to determine who qualifies. Checking a driver’s license, registration or other proof at a booth is time-consuming and can lead to repeated visits to the permit office.
+Yodel Discount Pass Verification allows applicants to submit the documents your program requires from a phone or computer. Staff can review applications, request clearer information and notify applicants when a decision has been made. Approved applicants can then purchase the applicable pass. Your town retains control of the evidence required and the eligibility rules.
 CTA: Explore Discount Pass Verification → /products/discount-pass-verification
-05  Prepare for the busiest access points  [H2]
-Direction: Three scenarios with a booth, pedestrian entrance and open parking lot; no universal staffing-reduction claim.
-A town with many beach entrances has to decide which locations need attended sales and which primarily need validation. Advance purchases can reduce the amount of payment handling at the entrance. A QR sign can direct a walk-up visitor to purchase where connectivity permits. An attended location can use Mobile Cashier when in-person sales are needed. Staff validating digital admission can use supported phones instead of installing a dedicated terminal at every access point.
-Seasonal training should cover pass categories, sharing rules, unavailable credentials and escalation when a visitor needs assistance. For supervisors, recorded scans and sales provide a way to review activity across locations. Yodel helps connect these processes, but the municipality still defines staffing, access and enforcement policies.
+05  Beach parking without the physical sticker.  [H2]
+Direction: Show parking lot and plate-validation interface.
+A vehicle permit does not need to be printed, mailed or attached to a windshield. With Pay by Plate, the license plate is linked to the purchased permit. Parking attendants can validate the plate with a compatible mobile device, and the visitor has nothing to display.
+Set permit durations and vehicle limits around your town’s rules. Where changes are allowed, passholders can update their registered vehicles within those limits. This is particularly useful for seasonal programs where residents may change vehicles during the summer.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+06  Make it easy to buy a pass on the way to the beach.  [H2]
+Direction: Show mobile beach checkout next to beach booth photography.
+Visitors can follow a link from your municipal website or scan a QR sign at an access point. The branded Yodel Portal lets them choose the available passes, pay using supported card and mobile payment options, and receive their tickets digitally. No visitor app download is required for browser purchases.
+Those who prefer to buy in person can be served at staffed locations using Mobile Cashier, keeping walk-up transactions alongside online sales.
 CTA: Explore Mobile Cashier → /products/mobile-cashier
-06  Digital passes in Long Beach, New York  [H2]
-Direction: Customer story with approved beach photography.
-Long Beach began offering digital beach passes in 2021, replacing plastic passes with a phone-based option. Visitors can buy from a link or QR sign, and qualifying pass applications are reviewed online.
-CTA: Explore customer stories → /resources/case-studies
-07  Offer repeat visitors a practical alternative to physical badges  [H2]
-Direction: Digital seasonal pass and multi-visit pack shown side by side.
-Some visitors come to the beach once a summer; others return every weekend. A daily ticket, seasonal badge and ten-visit pack serve different needs. Yodel lets municipalities configure the relevant pass types, and digital packs can show remaining admissions after each recorded use. Where sharing is permitted, visitors can transfer eligible credentials according to the town's rules. Personal passes can remain restricted. This makes it possible to preserve the intent of each pricing program while providing a convenient way for visitors to manage their purchases.
-08  Beach pass questions  [H2]
-Direction: Accordion.
-Can we sell both physical and digital passes? Discuss your existing badge program and how physical and digital workflows can operate together.
-Can residents and non-residents pay different rates? Yes. Configure eligibility requirements and applicable prices for your program.
-Can we prevent screenshot sharing? Dynamic QR credentials are designed to prevent captured codes from being reused; legitimate transfers follow the agency's rules.
-Can pedestrian and vehicle passes work together? Yes. Digital admission and plate-based vehicle permits can be configured for the different access requirements of a beach program.
-Can we begin accepting resident applications before beach season? Yes. Set up the qualifying application and review workflow ahead of the pass sales period.
-09  Prepare for your next beach season  [H2]
-Direction: Short CTA.
-See how seasonal sales, resident verification and beach access could work together for your municipality.
+07  Keep entrances moving during the busiest hours.  [H2]
+Direction: Two large panels showing pedestrian scanning and parking validation.
+At a beach with multiple pedestrian access points, attendants need to know whether a ticket is valid without navigating several systems. Yodel’s moving QR codes are designed to reduce unauthorized screenshot reuse, while staff scan digital passes with compatible mobile devices.
+Visitors can access their passes through Yodel and use supported digital wallet options. Multi-visit passes can be scanned against the remaining visit count, where configured. Parking staff can validate vehicle permits separately, using the license plate rather than the pedestrian admission code.
+CTA: Explore Wallet → /products/wallet
+08  Make seasonal operations easier to oversee.  [H2]
+Direction: Use a dashboard filtered by pass type and access location.
+Summer staffing changes quickly, especially across dispersed beach entrances. Keeping ticketing and validation workflows consistent helps supervisors introduce new staff to the operation. Yodel also provides reporting on sales, revenue and recorded validations, giving administrators a clearer view of which programs and locations are active.
+Use that information to review the season, assess the balance of daily and seasonal sales and plan future staffing.
+CTA: Explore Analytics → /products/analytics
+09  How coastal communities have moved to digital passes.  [H2]
+Direction: Approved customer imagery; show each deployment separately with verified municipal links, not a combined invented result.
+Long Beach, New York introduced digital beach passes in 2021, replacing plastic passes with mobile credentials. The town of Babylon uses plate-linked beach permits and an eligibility process for residents. Together, these examples illustrate two distinct access requirements: managing people entering the beach and managing the vehicles they arrive in.
+10  Prepare for opening day with your rules already in place.  [H2]
+Direction: Three-step preseason timeline, without promising a fixed launch duration.
+Yodel helps configure your admission options, pricing, branded portal and verification requirements before launch. Work through how visitors buy, how applications are reviewed and how each entrance validates credentials. Your team can then manage the supported configuration throughout the season.
+11  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can we sell digital beach badges and tags? Yes. Configure the admission passes your town offers, using its own terminology and rules.
+Can residents and non-residents pay different prices? Yes. Eligible applicants can be offered resident pricing after the required verification.
+Can we require a vehicle registration? Yes. Configure the evidence your permit program requires and have staff review applications.
+Can visitors buy a pass at the beach? Yes. They can buy through a QR-linked browser checkout with connectivity or at supported staffed points of sale.
+Can we sell ten-visit packs? Yes. Yodel supports multi-visit credentials, subject to the pass configuration.
+Can staff validate parking and pedestrian passes separately? Yes. Use plate-linked permits for vehicles and supported digital tickets for pedestrian admission.
+Can a visitor share a seasonal pass? Transfer and sharing behavior depends on the rules established for the pass.
+Can we keep physical passes during a transition? Discuss the physical credential and validation requirements during setup; the appropriate coexistence model depends on your program.
+12  Get ready for a simpler beach season.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+See how Yodel can support your resident applications, daily admissions, seasonal passes and parking before the next season begins.
 CTA: Book a demo → /contact
 PAGE 14  /  CONTENT SPECIFICATION
 Parking
 URL  /areas-we-serve/parking
-Title tag  Parking Permit Management for Public Lots | Yodel  (49 characters)
-Meta description  Manage daily parking, annual permits and resident rates across public lots. Offer plate-linked digital passes and mobile validation with Yodel.  (143 characters)
-Primary search theme  Parking permit management software
-Supporting terms  public parking software, virtual parking permits, parking payment software, event parking passes
-Page intent  Parking operator deployment and program management; Pay by Plate owns mechanism, Enforcement owns violations.
+Title tag  Digital Parking Permit & Payment Software | Yodel
+Meta description  Manage daily parking, annual permits, resident eligibility and license plate validation across public parking locations with Yodel.
+Primary search theme  parking permit management software
+Supporting terms  digital parking permit system; pay by plate parking software; virtual parking permits; public lot payment; resident parking permits; mobile LPR enforcement
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Parking permit management; public lots; virtual permits; QR payments; vehicle registration; validation; enforcement.
+Related subject matter  Choosing a parking permit management system; How pay by plate works in public lots; Mobile LPR versus fixed cameras; Managing resident vehicle permits.
 01  Hero  [H1]
-Direction: Spacious aerial photo of a well-used public parking lot adjacent to a recreation destination.
-Digital parking permits for public lots.
-Offer daily parking, annual permits and eligibility-based rates across your lots, with digital purchasing and plate-based validation that fit your existing operation.
-CTA: Book a demo → /contact; Explore Pay by Plate → /products/pay-by-plate
-02  Build a parking program around the way each lot operates  [H2]
-Direction: Three location examples with distinct operational diagrams; use no generic citywide curbside claims.
-A public lot attached to a recreation facility has different requirements from a municipal beach lot or a temporary event parking area. One may collect a daily fee from occasional visitors, another may primarily serve annual permit holders, and a third may need to manage access for staff and guests during a short event. Physical infrastructure and staffing also vary between locations.
-Yodel lets operators choose the appropriate purchase and validation model. Daily parking can be sold online or from a QR sign, annual permits can be linked to a vehicle, and compatible camera infrastructure can support automatic plate checks. Event parking can also use digital QR credentials when that is the appropriate model. The system should fit the purpose of the lot, not force every parking operation into the same configuration.
-Open public lots  Collect daily parking payments online or through QR signs where connectivity allows.
-Staffed or gated entrances  Combine digital purchasing with on-site sales and supported entry integrations.
-Seasonal and event parking  Configure permit types, dates and lot-specific access for peak demand.
-03  Reduce the work involved in administering permits  [H2]
-Direction: Show a permit renewal and vehicle change sequence, with a separate eligibility example.
-Printing a permit is only one cost of a physical parking program. Staff also have to distribute it, handle replacements and determine whether a credential is being used according to its rules. For resident programs, eligibility may need to be established before the permit is sold. A change of vehicle can create another administrative task in the middle of the season.
-A plate-linked permit replaces the displayed credential with a digital association between the purchase and vehicle. Yodel allows vehicle limits and plate changes to be configured by the agency, and eligibility applications can be handled through its verification workflow. The result is a program that can accommodate ordinary vehicle changes without abandoning the restrictions that protect the value of the permit.
-CTA: Explore permit verification → /products/discount-pass-verification
-04  Validation and enforcement in the field  [H2]
-Direction: Operational photo with restrained LPR UI inset.
-Staff check plates with a supported phone, and compatible cameras can assist with entry-point validation. When a vehicle has no valid pass, staff can document a violation and follow your enforcement policy.
-CTA: Explore parking enforcement → /products/parking-enforcement
-05  Consider payment compliance and enforcement together  [H2]
-Direction: Operational sequence showing payment instructions, validation and evidence review.
-A parking program works best when visitors understand how to pay and staff have a consistent way to confirm payment. Signage should make the fee, purchase method and applicable location clear. At an open lot, mobile validation can be incorporated into periodic rounds. At a camera-equipped location, supported integrations can provide another method of checking arriving vehicles.
-When a vehicle is not matched to a valid credential, the agency's policy determines the response. Yodel can record violation information for follow-up and export records for external citation processing. Confirm the citation system and integration requirements during implementation. The parking operator remains responsible for enforcement decisions, appeals and any formal collection process.
-06  Parking at the Belmont Stakes  [H2]
-Direction: Approved event parking photo; do not imply admission was handled.
-For the 2024 Belmont Stakes at Saratoga, Yodel helped digitize parking passes and staff credentials. Lot managers could monitor parking activity as the event progressed, replacing a process that relied heavily on printed credentials.
-CTA: Read customer stories → /resources/case-studies
-07  Plan the rollout around infrastructure and connectivity  [H2]
-Direction: Comparison of open lot, booth and existing camera equipment; one short paragraph beneath each image.
-An open lot may need little more than appropriate signage, a configured purchase page and a staff validation process. A staffed booth may benefit from an attended sales option for visitors who cannot purchase in advance. A camera-equipped entrance requires a review of the equipment, network and any gate interface. At remote sites, advance purchase instructions and offline validation requirements deserve particular attention.
-Yodel works with operators to configure pass types, branding and rules before launch. Introducing digital payments at one location can provide a practical starting point before extending the approach to other lots. Finance and operations should agree on the reports they need and how sales and enforcement records fit into their existing processes.
-08  Parking questions  [H2]
-Direction: Accordion.
-Do all lots need gates? No. QR payment and phone-based validation can work in open lots with appropriate connectivity and operating procedures.
-Can we offer multiple parking rates? Yes. Configure eligible pass types and prices according to your rules.
-How is this different from a consumer parking app? Yodel provides an organization-branded purchasing and management workflow, with your permit rules and reporting.
-Can we manage several lots with different rules? The pass types and validation method can reflect the needs of each location. Define their scope during implementation.
-09  Find the right setup for your lots  [H2]
-Direction: Compact CTA.
-Discuss daily parking, permit programs and validation options with the Yodel team.
+Direction: Wide public parking photograph with mobile plate validation. CTA: Book a demo.
+Parking management built around the way people arrive.
+Sell digital parking permits, collect daily parking fees and validate vehicles by license plate. Manage open lots, recreation parking and staffed entrances without making physical permits the center of your operation.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/parking#solutions-overview
+02  Different lots need different approaches.  [H2]
+Direction: Three contextual lot photographs with simple annotations: open, staffed, seasonal. Assign this section the anchor #solutions-overview.
+A municipal beach lot may serve seasonal residents and daily visitors. A park may collect fees at an open entrance with no attendant. An event venue might need temporary parking arrangements for a single weekend. Applying the same payment and enforcement infrastructure to all three can be unnecessarily expensive.
+Yodel allows operators to configure their parking programs by location, with shared tools for digital purchasing, permit administration, validation and reporting. The goal is to give each lot the setup it needs, without creating another isolated system to manage.
+03  Manage more than daily parking.  [H2]
+Direction: Four cards showing actual permit configurations. Link to Pay by Plate and Discount Pass Verification.
+Daily parking  Let drivers purchase a vehicle pass ahead of time or from a QR sign on arrival.
+Annual and seasonal permits  Link a long-term credential to a registered plate, avoiding recurring sticker distribution.
+Resident permits  Verify eligibility before providing the applicable permit or price.
+Event parking  Configure parking as part of the event purchase experience, using the appropriate vehicle or digital credential.
+CTA: Explore Pay by Plate → /products/pay-by-plate; Explore Discount Pass Verification → /products/discount-pass-verification
+04  Give drivers a straightforward way to pay.  [H2]
+Direction: Show the sign, plate entry, checkout and confirmation.
+A driver should not have to find a machine, download an unfamiliar app or work out where to display a receipt. With Yodel, drivers can follow a link or scan a QR sign, enter their license plate and purchase the available parking pass through a browser. The payment is associated with the plate.
+At locations where staff collect payments, Mobile Cashier provides a handheld option for supported in-person sales. Drivers can also buy before arriving, which is especially helpful at destinations with limited mobile coverage.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+05  Choose the right setup for each location.  [H2]
+Direction: Side-by-side deployment scenarios. Do not illustrate unsupported gate or camera integrations.
+Open lots can use QR signage and mobile validation without dedicated payment kiosks. Attended locations can retain staff-assisted sales. Where existing gates or fixed license plate cameras are part of the operation, Yodel can be considered alongside compatible infrastructure.
+The choice depends on how vehicles arrive, whether connectivity is available and how your organization intends to check payment. A smaller lot does not necessarily need the same hardware investment as a high-volume entrance.
+06  Check payment without searching for a physical permit.  [H2]
+Direction: Large paid/unpaid validation screens and evidence record.
+With Pay by Plate, staff can scan a license plate using a compatible phone or handheld and see whether the vehicle has a matching valid pass. When a match is missing, staff can confirm the details and follow the agency’s policy for reminders, exceptions or violation records.
+Supporting evidence, including a vehicle photograph and scan details, can be retained with the violation. Records can be exported to supported citation workflows, allowing formal collections and appeals to remain with the agency’s established process.
+CTA: Explore Parking Enforcement → /products/parking-enforcement
+07  Build practical flexibility into your permit program.  [H2]
+Direction: Show vehicle management screen and a resident application.
+Households may own multiple cars. A resident may replace a vehicle mid-season, or a visitor may arrive in a rental. Your organization can set vehicle limits and permitted plate changes to match the rules of each permit type. Online eligibility review can also help administer programs that require proof of residence or other documentation.
+These configurations help reduce unnecessary calls and manual corrections while preserving agency control over who is entitled to park.
+CTA: Explore Discount Pass Verification → /products/discount-pass-verification
+08  Understand where parking revenue and enforcement activity come from.  [H2]
+Direction: Large location report with revenue and validation views.
+Your finance team needs a record of sales and transactions, while field supervisors need to understand where validation and violation activity occurs. Yodel Analytics supports reporting by location and pass type, alongside recorded checks and violation activity. Compare participating lots and review recurring unpaid vehicles where those records are available.
+Recorded validations are not a live inventory of all occupied spaces; use the appropriate measures for each planning decision.
+CTA: Explore Analytics → /products/analytics
+09  Parking credentials at a major event.  [H2]
+Direction: Approved NYRA case study visual. Do not imply that all passes used plate recognition or that Yodel handled general admission.
+For the 2024 Belmont Stakes at Saratoga Race Course, Yodel was used for digital parking credentials and staff badges. The original case study describes a previous process involving more than 20,000 printed parking lanyards and hang tags. Digital delivery and handheld validation demonstrate how event operators can move away from physical credential distribution.
+CTA: Explore customer stories → /resources/case-studies
+10  Start with a clear picture of your parking operation.  [H2]
+Direction: Simple implementation sequence; link to demo.
+We work with your team to understand the locations you manage, permit types, payment options, existing infrastructure and enforcement rules. Yodel can then configure the appropriate purchase and validation workflows. Start with a priority lot or permit program and extend the approach as needed.
+11  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Do drivers need an app? No. The browser-based Yodel Portal supports purchasing without an app download.
+Do we need parking kiosks? Not for a QR-sign and mobile validation deployment, provided visitors have connectivity or buy ahead.
+Can permits be valid for more than one vehicle? Your agency sets the supported vehicle limits and plate-change rules for each permit.
+Can we offer resident rates? Yes. Discount Pass Verification supports document review before eligible pricing is offered.
+Can we use fixed ALPR cameras? Camera-assisted validation is supported in compatible configurations. Confirm hardware and integration requirements with Yodel.
+Does an unpaid plate automatically create a citation? No. Staff review the result and act according to the agency’s enforcement policy.
+Can violations be exported? Yodel supports violation exports; confirm the format and compatibility with your citation system.
+Can we manage multiple lots? Yes. Configure participating locations and use available location-level reporting views.
+12  Let’s find the right parking setup for your locations.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+Show us how drivers pay today and how your team validates permits. We’ll walk through the digital purchase, plate check and reporting experience.
 CTA: Book a demo → /contact
 PAGE 15  /  CONTENT SPECIFICATION
 Fairs and Festivals
 URL  /areas-we-serve/fairs-and-festivals
-Title tag  Fair & Festival Ticketing Software | Yodel  (42 characters)
-Meta description  Sell admission, parking and event extras in one checkout. Manage capacity, validate digital tickets and support on-site sales with Yodel.  (137 characters)
-Primary search theme  Fair and festival ticketing software
-Supporting terms  county fair ticketing, festival admission, event parking passes, gate ticket sales
-Page intent  High-volume event operations; own event-specific search intent.
+Title tag  Fair & Festival Ticketing Software | Yodel
+Meta description  Sell fair and festival admission, parking and ride credits online or on site. Manage capacity, scan digital tickets and review event activity with Yodel.
+Primary search theme  fair and festival ticketing software
+Supporting terms  county fair ticketing software; event admission software; festival parking passes; on-site ticket sales; fairground mobile ticket scanning; event ticket add-ons
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Fair admission; festival ticket sales; parking credentials; event add-ons; gate validation; walk-up sales; peak arrivals.
+Related subject matter  Planning digital ticketing for county fairs; Managing peak-day admissions across multiple gates; Selling admission and parking together; Offline ticket validation at outdoor events.
 01  Hero  [H1]
-Direction: Immersive fairground image at peak activity; product detail can sit below the fold.
-Ticketing for fairs, festivals and public events.
-Yodel fair and festival ticketing software connects admission, parking, add-ons and on-site sales, giving visitors a straightforward way to buy and event teams a practical way to manage arrivals.
-CTA: Book a demo → /contact
-02  Plan for the few hours that matter most  [H2]
-Direction: Wide event arrival photo, followed by a timeline from advance sale to closing time.
-A fair or festival may run for several days, but the most demanding period often comes in a few hours when many visitors arrive together. Families need admission, parking and sometimes additional purchases. Staff have to distinguish people who already hold valid tickets from those who still need to pay. Seasonal or temporary employees need a process they can learn quickly, and managers need a way to understand what is happening across several entrances.
-Yodel brings advance ticket sales, digital credential delivery and mobile validation together. Organizers can configure admission by day or time slot, offer relevant add-ons and retain an attended sales option where needed. The goal is to resolve as much of the purchase process as possible before the visitor reaches the gate, without leaving walk-up visitors without a practical option.
-03  Be ready for your busiest day  [H2]
-Direction: Three feature blocks with gate, sales and ticket UI imagery.
-Manage demand  Sell by date or time slot and set limits where capacity matters.
-Validate tickets  Scan dynamic QR credentials with supported mobile devices; captured screenshots are designed not to remain valid.
-Support walk-up sales  Use Mobile Cashier for staffed sales and scanning at the entrance.
-CTA: Explore ticketing → /products/ticketing; Mobile Cashier → /products/mobile-cashier
-04  Different credentials for different parts of the event  [H2]
-Direction: Three illustrated sample credentials: admission, parking and staff access; use approved product UI.
-General admission is only one credential an event may need to manage. A parking pass may be checked before a visitor reaches the admission gate. Staff and participants may require separate credentials that apply to specific areas or dates. Add-ons such as ride credits may have their own redemption process. An organizer needs to establish these distinctions before opening sales.
-Yodel supports ticket types and add-ons within a connected purchase experience, with validation appropriate to each credential. Digital parking and staff credentialing at the 2024 Belmont Stakes provide an example of this approach at a large event. The deployment focused on parking and staff credentials, supporting the teams responsible for vehicle arrivals and operational access.
-05  Keep parking and entry organized  [H2]
-Direction: Panoramic event site image and separate parking/admission validation flow.
-Issue parking and admission as distinct credentials within the visitor's order. For eligible parking programs, use plate-linked permits; for QR-based event credentials, scan the pass at the appropriate entry point. Monitor recorded activity by gate or lot where configured.
-06  Make the gate workflow easy to learn  [H2]
-Direction: Staff training sequence with live ticket, invalid QR and handheld payment screens.
-A temporary employee should not need to interpret a complicated set of printed ticket formats while a queue is building. A digital ticket provides a credential staff can validate through the supported scanning workflow. Moving QR codes are designed to prevent captured screenshots from being reused, while approved ticket transfers can give visitors a legitimate way to share credentials.
-Connectivity can be a concern at crowded fairgrounds. Plan device setup and network coverage before opening, and confirm the supported offline scanning and synchronization behavior for your configuration. Where staff also need to sell admission or print receipts, Mobile Cashier provides a handheld option. Locations that only scan may not need the additional payment hardware.
-07  Large-event credentials in practice  [H2]
-Direction: Customer evidence with real Belmont Stakes parking imagery.
-The 2024 Belmont Stakes used Yodel for parking credentials and staff badges at Saratoga. Digital distribution and handheld validation helped replace printed parking hang tags and separate credential workflows.
+Direction: Wide event photograph with checkout and live mobile ticket. Primary CTA: Book a demo.
+Let the excitement begin before visitors reach the gate.
+Sell fair and festival admission, parking and ride credits through a connected ticketing experience. Give guests an easier way to buy and your team the tools to manage busy entrances.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/fairs-and-festivals#solutions-overview
+02  A few busy days. Months of planning.  [H2]
+Direction: Large candid entrance photograph; keep the narrative in a single generous editorial column. Assign this section the anchor #solutions-overview.
+A county fair or seasonal festival has a limited window to welcome thousands of visitors. A quiet opening morning can quickly become a crowded afternoon, with families arriving at different gates, looking for parking and purchasing tickets they did not buy in advance. Meanwhile, staff have to distinguish admissions from parking credentials and other purchases, often with a temporary workforce.
+Yodel connects advance ticket sales, walk-up purchases, digital delivery and validation. Organizers can configure ticket types and availability in advance, then use mobile tools to serve visitors and review event activity as the day unfolds.
+03  Start selling before the fair opens.  [H2]
+Direction: Desktop and mobile event checkout.
+Publish a branded ticket page linked from your event website, social channels or QR signage. Visitors can choose dates, admission types and available extras, pay using supported card or mobile payment methods and receive their digital tickets without downloading an app.
+Offer general admission or tickets for particular days and time windows. Where attendance needs to be limited, configure the availability of each ticket option so visitors can plan around what is still available.
+CTA: Explore Ticketing → /products/ticketing
+04  One checkout for a full day out.  [H2]
+Direction: Large cart visual showing admission, parking and ride credits as distinct configured items.
+Admission is rarely the only purchase a family makes at a fair. They may need parking, ride credits or a cooler pass. Separate transactions add friction and can leave visitors unsure which ticket to show at which entrance.
+Yodel supports configured add-ons in the ticket purchase experience. Related items can be bought together and delivered as the relevant credentials, with separate validation rules where needed. This gives organizers a practical way to sell more of the visit without creating unnecessary purchase steps.
+05  Keep the line moving at every entrance.  [H2]
+Direction: Two large product screenshots: active ticket and staff validation.
+Your gate team needs to know quickly whether a ticket is valid. Yodel uses moving QR codes designed to reduce reuse of captured screenshots, and staff can scan tickets using compatible mobile devices or Clover Flex handhelds.
+Where ticket transfers are permitted, visitors can share tickets through an authorized transfer link rather than relying on copied codes. Configure sharing rules in advance, so the admission team has a consistent process when tickets are presented.
+CTA: Explore Wallet → /products/wallet
+06  Be ready for visitors who haven’t bought ahead.  [H2]
+Direction: Clover Flex in a real fairground booth.
+Some guests will always arrive without tickets. Instead of asking them to leave the line and complete a separate purchase, staffed entrances can use Mobile Cashier to sell supported tickets, accept card payments, print receipts and validate passes.
+Portable handhelds can be allocated to the entrances that need them during peak hours, reducing reliance on a permanent cashier counter at every access point.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+07  Manage the activity outside the gates, too.  [H2]
+Direction: Parking attendant and sample event credential; link to /areas-we-serve/parking.
+Parking can be one of the first and last interactions visitors have with your event. Offer the appropriate parking pass with admission or through a dedicated purchase link. Depending on the operation, validation may use a digital ticket or a plate-linked vehicle pass.
+Staff and other authorized groups may also need credentials distinct from public admission. Plan these credential categories and their validation arrangements alongside the public ticketing program, so each checkpoint can identify the relevant access right.
+CTA: Explore Parking → /areas-we-serve/parking
+08  Know what has sold and what has been scanned.  [H2]
+Direction: Wide event reporting dashboard. Keep connectivity note available in FAQ as well.
+An event manager needs more than the number of tickets issued. Advance sales help plan demand, while recorded validations show when tickets are actually presented. Yodel reporting brings sales, revenue and validation activity into a shared environment.
+Use those records to review gate activity and ticket performance, subject to the configured reporting views. At crowded outdoor sites, establish connectivity and offline scanning procedures before the event; payment processing and validation have different requirements.
+CTA: Explore Analytics → /products/analytics
+09  Spend less time answering routine event questions.  [H2]
+Direction: Show a visitor asking where to park and a relevant answer.
+Visitors often need directions, opening times, parking information and guidance on what they can bring. Chatterpillar can make event information accessible through your website or QR-linked assistant using the information you supply. It can also capture facility issues and route requests requiring human assistance.
+CTA: Explore Chatterpillar → /products/chatterpillar
+10  Digital credentials at the Belmont Stakes.  [H2]
+Direction: Approved event photo and case study link. Do not claim general admission was sold by Yodel.
+The 2024 Belmont Stakes at Saratoga Race Course used Yodel for parking credentials and staff badges. Yodel’s case study describes a previous process involving more than 20,000 printed parking lanyards and hang tags. Digital delivery and handheld validation helped bring credential management into the event’s digital operations.
 CTA: Explore customer stories → /resources/case-studies
-08  Understand the event while it is still happening  [H2]
-Direction: Actual sales and validation dashboards; distinguish credential counts from occupancy.
-Advance sales help an organizer understand expected demand, but the number of tickets sold is not the same as the number of people who have arrived. Recorded validations by entrance and time provide another view of activity. Yodel's available reports can help managers review these measures across the event, alongside their own crowd-management information.
-Before sales open, configure ticket limits, add-ons, transfer rules and the intended validation process for each entrance. Establish how walk-up sales and exceptions will be handled. After the event, review sales and recorded scans to inform planning for the next one. A connected ticketing system supports these decisions without replacing the organizer's safety and operational responsibilities.
-09  Event ticketing questions  [H2]
-Direction: Accordion.
-Can tickets and parking be purchased together? Yes. Eligible add-ons can be offered in the same order.
-What if the fairground has poor connectivity? Discuss supported offline validation and synchronization before the event. On-site purchases require the relevant payment connectivity.
-Can we sell tickets at the gate? Yes. Mobile Cashier supports staffed on-site sales and validation.
-Can we retain walk-up ticket sales? Yes. Mobile Cashier provides an attended sales option where configured.
-Can staff credentials and parking be managed separately from admission? Different ticket and credential types can be configured for their own validation requirements.
-10  Plan your next event with Yodel  [H2]
-Direction: Short CTA.
-See how your admission, parking and walk-up sales could fit together.
+11  Prepare the ticketing operation before opening day.  [H2]
+Direction: Event readiness checklist with actual checkout and validation screens.
+Yodel helps configure your ticket types, prices, availability, add-ons and branded purchase page. Work through each entrance, parking checkpoint and staffed sales location, then train the people who will handle purchases and validation. Establish your network requirements and exception procedures before the busiest day arrives.
+12  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can we sell tickets by day or time slot? Yes. Configure general admission or availability for specific dates and arrival windows.
+Can admission and parking be bought together? Yes, where configured as related purchases or add-ons. Each credential can retain its own validation requirements.
+Can we sell ride credits? Yodel supports configured ride credits and other add-ons; confirm the exact redemption workflow for your event.
+Can staff sell tickets at the gate? Yes. Mobile Cashier supports on-site ticket sales and card payment for supported products.
+Can staff scan without connectivity? Offline scanning is available for supported workflows. Confirm credential compatibility, synchronization and duplicate handling before the event.
+Can visitors transfer tickets? Yes, when transfers are allowed by your event’s configured rules.
+Can we monitor activity by entrance? Available validation and location reporting depends on how entrances and devices are configured.
+Does Yodel handle parking and staff credentials? Yodel has supported these use cases in event deployments. Confirm the credential types and issuance process for your event.
+13  Make your next event easier to run.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+See how Yodel can bring advance sales, on-site purchases, parking and admission validation together for your event.
 CTA: Book a demo → /contact
 PAGE 16  /  CONTENT SPECIFICATION
 Pools
 URL  /areas-we-serve/pools
-Title tag  Public Pool Pass & Admission Software | Yodel  (45 characters)
-Meta description  Sell digital pool admission and multi-visit passes. Manage resident rates, session capacity and front-desk validation through Yodel.  (132 characters)
-Primary search theme  Public swimming pool admission software
-Supporting terms  digital pool passes, pool punch cards, municipal pool pass system, resident pool rates
-Page intent  Public aquatics admission, not swim lessons, scheduling or full membership management.
+Title tag  Pool Admission & Digital Punch Card Software | Yodel
+Meta description  Manage public pool admission, digital visit packs, resident rates and session capacity with Yodel. Simplify repeat visits and front-desk ticketing.
+Primary search theme  pool admission software
+Supporting terms  pool pass software; digital pool punch card; municipal pool pass system; swimming pool admission ticketing; resident pool passes; aquatics session ticketing
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Public pool admission; digital punch cards; resident rates; session limits; multi-visit passes; front-desk sales.
+Related subject matter  Replacing paper pool punch cards; Managing public pool admission and session bookings; Offering resident pool admission rates online.
 01  Hero  [H1]
-Direction: Bright public swimming pool image with a multi-visit pass inset.
-Pool admission and digital multi-visit passes.
-Give visitors a simpler way to buy pool admission and multi-visit passes, while your front desk manages entry, resident rates and session capacity.
-CTA: Book a demo → /contact
-02  Serve both occasional swimmers and regulars  [H2]
-Direction: Photo of public pool reception with a digital pass UI; use two short program examples.
-A municipal pool may serve a family visiting for the afternoon, residents who swim every week and visitors attending a particular session. A single admission price or physical punch card may not fit all of these needs. At the same time, reception staff need to check people in, answer questions and keep the entrance moving during busy periods.
-Yodel lets operators configure individual admissions, multi-visit packs and session-based tickets according to their facility's requirements. A digital punch card can track remaining visits, while a daily ticket is validated at entry. Where the facility offers resident pricing, eligibility can be reviewed online before the appropriate rate is made available.
-CTA: Explore Yodel Wallet → /products/wallet
-03  Make repeat admission straightforward  [H2]
-Direction: Show ten-visit purchase, a validated visit and updated balance, with sharing rules in a supporting callout.
-A multi-visit pack needs to be convenient for the swimmer and clear for the facility. The visitor should be able to find the credential and see the remaining admissions, while reception staff need a consistent way to redeem a visit. Yodel's digital punch card provides this workflow without relying on a paper card that has to be presented and marked manually.
-A family pack may allow sharing, while a personal pass may have tighter restrictions. Configure these rules around the purpose of the program. If a pool needs to restrict admission during a particular session, timed ticketing can set a sales limit. Actual occupancy management remains the facility's responsibility.
-Single visits and packs  Offer individual admissions or multi-visit packs with your chosen prices.
-Resident pricing  Verify eligibility online before the applicable price is offered. → /products/discount-pass-verification
-Session capacity  Set limits for swim sessions where advance booking is useful. → /products/ticketing
-04  Keep the front desk focused on people  [H2]
-Direction: Split photo of attendant helping visitor and handheld UI; include offline planning note.
-Some swimmers will buy online before arriving; others will need assistance or prefer to pay at reception. A supported phone can validate a digital credential, and Mobile Cashier can support attended sales where configured. This lets the facility introduce online admission without eliminating the in-person option. Train staff on the types of passes they will encounter, how sharing works and what to do when a credential cannot be found.
-For managers, sales by admission type and recorded visit activity can help inform decisions about pack pricing and session schedules. These measures should be considered alongside the facility's own occupancy and program information. Yodel is focused on admission and access, rather than a replacement for every aquatics scheduling or membership administration system.
-05  Pool admission questions  [H2]
-Direction: Accordion.
-Can families share a multi-visit pass? Sharing is controlled by the rules for each pass type.
-Can we cap admissions for a session? Yes. Set a capacity limit for a timed-entry session.
-Can residents have a different price? Yes. Configure an eligibility workflow and applicable rates.
-Can residents buy several visits at once? Yes. Multi-visit packs track remaining admissions, with sharing rules configured by the facility.
-06  Simplify pool admission  [H2]
-Direction: Compact CTA.
-Explore digital admission and multi-visit passes for your facility.
+Direction: Bright municipal pool photograph and mobile visit pack. CTA: Book a demo.
+Make getting into the pool the easy part.
+Sell daily admission, seasonal passes and digital visit packs with Yodel. Simplify front-desk check-in and give your community convenient access to public pools and aquatic facilities.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/pools#solutions-overview
+02  A busy pool desk has enough to manage.  [H2]
+Direction: Editorial photograph of a real municipal aquatic center reception. Assign this section the anchor #solutions-overview.
+On a summer afternoon, a front-desk attendant may be selling single visits, checking resident rates, counting remaining visits on a family punch card and answering questions about the next swim session. Paper passes and separate payment records can make these routine transactions take longer than they should.
+Yodel brings the purchase and validation of pool admissions into one platform. Your team can configure the passes and sessions you offer, while visitors can buy ahead or be served in person at supported staffed locations.
+03  Give swimmers a choice of ways to visit.  [H2]
+Direction: Five simple cards with credential visuals.
+Single visits  Offer daily admission for occasional swimmers.
+Visit packs  Sell multiple visits together and validate one visit at a time.
+Seasonal passes  Configure access for regular visitors over the applicable season.
+Session tickets  Offer admission by time window where the facility needs to limit bookings.
+Resident rates  Establish eligibility before making discounted admission available.
+CTA: Explore Ticketing → /products/ticketing
+04  A punch card that is always within reach.  [H2]
+Direction: Oversized mobile wallet screen with a sample remaining-visit count.
+For families who visit regularly, buying a pack of swims can be more convenient than purchasing a ticket every time. With digital punch cards, the remaining visits are recorded against the pass rather than marked on a physical card. Staff scan the credential when a visitor arrives, and the remaining count is available to the passholder.
+Your organization sets pack sizes, prices and permitted sharing behavior. A family program can therefore work differently from a pass intended for an individual swimmer.
+CTA: Explore Wallet → /products/wallet
+05  Keep resident discounts simple to administer.  [H2]
+Direction: Applicant and approval screens.
+Public pools often offer preferential rates to residents or other eligible groups. Reviewing proof during a busy check-in can slow down the line. Yodel’s verification workflow allows applicants to submit the documents required by the municipality before purchase. Staff review them centrally and approved applicants can access the applicable rate.
+CTA: Explore Discount Pass Verification → /products/discount-pass-verification
+06  Manage bookings for popular swim sessions.  [H2]
+Direction: Session selection screen with availability. Avoid live occupancy or safety monitoring claims.
+Some facilities can accommodate visitors throughout the day, while others need to limit admission to particular sessions. Yodel allows operators to set ticket availability for a date or time slot, so families can see whether a session is available before making the trip.
+Booking limits support admission planning; lifeguards and facility staff remain responsible for the separate safety and occupancy procedures required at the pool.
+07  Keep advance purchases and walk-up admissions together.  [H2]
+Direction: Show a family presenting a pass and a staff member using Clover Flex.
+Visitors who buy online receive a digital credential that staff can scan on arrival. Those who prefer to purchase at reception can be served using Mobile Cashier for supported sales and payment collection. The same ticketing environment supports both journeys, giving front-desk staff a consistent set of tools rather than two unrelated processes.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+08  Understand how your admission programs are used.  [H2]
+Direction: Wide reporting interface, using real data fields rather than fabricated results.
+Ticket and pass sales help you understand which admission options are popular. Recorded validations provide a separate view of visits, including when passes are presented and which programs are being used. Yodel Analytics gives managers access to available sales and validation reporting to inform pricing reviews and seasonal planning.
+CTA: Explore Analytics → /products/analytics
+09  Start with the admission options you already offer.  [H2]
+Direction: Simple three-step onboarding visual.
+Bring your existing fee schedule, pass types and resident rules into the setup process. Yodel helps configure the purchase experience, visit packs, supported validation and staff training. Your facility can introduce digital admissions without needing to redesign the way every visitor uses the pool.
+10  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can we sell digital ten-visit passes? Yes. Configure multi-visit credentials with the appropriate number of visits and price.
+Can families share a visit pack? Sharing depends on the rules your facility sets for that pass type.
+Can we offer resident pricing? Yes. Eligible visitors can be verified through Discount Pass Verification before purchase.
+Can we limit bookings for a session? Yes. Set availability for the session; this does not replace separate pool safety and occupancy procedures.
+Can visitors buy at reception? Yes. Supported walk-up purchases can be processed using Mobile Cashier.
+Do swimmers need to download an app? No app is needed to purchase through the browser-based portal.
+Can we offer both daily and seasonal admission? Yes. Configure the available ticket and pass types for your facility.
+Does Yodel manage swim lessons or lifeguard schedules? This page covers admission, passes and session ticketing, not a full aquatics program or workforce management system.
+11  Give your community an easier way to swim.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+Explore how your daily admissions, visit packs and resident pass programs could work together in Yodel.
 CTA: Book a demo → /contact
 PAGE 17  /  CONTENT SPECIFICATION
 Museums
 URL  /areas-we-serve/museums
-Title tag  Museum & Attraction Ticketing Software | Yodel  (46 characters)
-Meta description  Sell general admission, timed tickets and free reservations for museums and attractions. Manage capacity, add-ons and mobile entry validation.  (142 characters)
-Primary search theme  Museum ticketing software
-Supporting terms  museum timed entry, museum admission software, free timed reservations, exhibition tickets
-Page intent  Museum admission only; avoid unsupported CRM, membership, collections or donor features.
+Title tag  Museum Ticketing & Timed Entry Software | Yodel
+Meta description  Sell museum admission, manage timed entry and offer digital tickets and on-site purchases with Yodel. Configure free reservations and admission add-ons.
+Primary search theme  museum ticketing software
+Supporting terms  museum timed entry software; museum admission system; attraction ticketing; free timed reservations; mobile museum ticket scanning; museum walk-up ticket sales
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Museum admission; timed entry; free reservations; exhibitions; group tickets; ticket scanning; front-of-house.
+Related subject matter  When museums need timed entry; Managing free museum reservations; Connecting advance museum ticket sales and walk-up admissions.
 01  Hero  [H1]
-Direction: Expansive gallery interior with visitors and a restrained ticket UI inset.
-Museum ticketing and timed admission.
-Offer general admission, timed tickets and special exhibition access with Yodel. Give visitors an easy way to plan their visit and your team a clear view of entry activity.
-CTA: Book a demo → /contact
-02  Manage arrivals around the experience inside  [H2]
-Direction: Wide gallery photograph, then real time-slot availability screen.
-A museum's busiest exhibition can attract visitors in a much narrower window than the rest of its collection. A school group may arrive together, while individual visitors may prefer to purchase at the front desk. The admission process needs to accommodate these patterns without asking every visitor to navigate the same rigid schedule.
-Yodel supports general admission and timed ticketing, allowing an operator to configure availability by date or arrival window where necessary. A free admission day can use a zero-price reservation when the museum still needs to manage demand. An available ticket slot is not a real-time measure of gallery occupancy; the museum should plan any additional capacity procedures according to its own requirements.
-03  Offer the right admission for each visit  [H2]
-Direction: Three visual examples: general admission, exhibition add-on and group credential.
-A visitor may want to explore the permanent collection, attend a special exhibition or visit as part of a group. The purchase page should make the relevant choices clear. Yodel can support configured ticket types and add-ons, and group credential issuance can be discussed as part of the museum's setup. Where a museum manages its own parking, an eligible vehicle pass can also be offered through the platform.
-A branded portal gives the institution a direct route from its website to purchase. Visitors receive a digital credential and can retrieve it for validation on arrival. Confirm any membership-specific eligibility rules, exhibition capacity dependencies and bulk issuance requirements before configuring these programs; Yodel focuses on the admissions experience and can sit alongside your existing collections or donor management tools.
-General admission  Offer tickets for everyday visits through a branded purchasing page.
-Timed entry and exhibitions  Set capacity for arrival windows and eligible exhibition add-ons.
-Free reservations  Use zero-price tickets for sessions where a reservation is needed without an admission charge.
-04  Connect advance sales with the admissions desk  [H2]
-Direction: Show visitor purchase and staff scan alongside a quiet reception photo.
-Even with online ticketing, the admissions desk remains important for people who have questions or arrive without a reservation. Supported phones can validate digital tickets, and Mobile Cashier provides an option for attended sales. Staff should have clear instructions for free tickets, transfers, unavailable credentials and group arrivals. A useful digital process complements the welcome provided by front-of-house teams.
-Managers can review available sales and validation reports to see how different ticket types and arrival windows are performing. These records can inform future admission planning alongside the museum's own attendance and visitor research. The purpose of ticketing is to make arrival predictable and convenient, so the visit itself can take center stage.
-CTA: Explore ticketing → /products/ticketing; Mobile Cashier → /products/mobile-cashier
-05  Museum ticketing questions  [H2]
-Direction: Accordion.
-Do all tickets have to be timed? No. Use general admission or timed-entry tickets depending on the visit.
-Can a free exhibition use reservations? Yes. A reservation can be configured with a zero price.
-Can we sell admission at the front desk? Mobile Cashier supports on-site payment and scanning workflows.
-Can visitors reserve admission on a free day? Yes. A zero-price reservation can help manage demand when capacity is limited.
-06  Make arrival part of a great museum visit  [H2]
-Direction: Compact CTA.
-See how Yodel could support ticket sales and entry at your attraction.
+Direction: Large museum lobby or gallery photograph with a timed ticket. Primary CTA: Book a demo.
+A better welcome starts before the first gallery.
+Manage museum admission, timed entry and digital tickets through a branded purchasing experience. Give visitors more time to enjoy the exhibition and your team a simpler way to manage arrivals.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/museums#solutions-overview
+02  Make arrival part of a good museum experience.  [H2]
+Direction: Editorial split with spacious museum entrance photography. Assign this section the anchor #solutions-overview.
+Visitors come to a museum for the collection, the exhibition or a day out with family. They may arrive with tickets bought weeks earlier, decide to visit on the day or need to reserve a place at a particularly popular exhibition. A ticket desk needs to accommodate those different journeys while maintaining a manageable flow of people into the building.
+Yodel brings advance purchasing, digital admission and staffed ticket sales together. Museums can configure their admission options according to the way visitors arrive, rather than requiring every visit to follow the same process.
+03  Offer the right admission for the experience.  [H2]
+Direction: Four visual cards with actual ticketing examples.
+General admission  Sell entry without requiring a specific arrival time when capacity allows.
+Timed entry  Set availability by date or arrival window for busier periods.
+Free reservations  Manage demand for free admission days or events without charging a fee.
+Special exhibitions  Offer configured additional admission options alongside the main visit.
+CTA: Explore Ticketing → /products/ticketing
+04  Give popular exhibitions room to breathe.  [H2]
+Direction: Large calendar and timed-entry selection UI. Avoid suggesting real-time occupancy sensors.
+A museum may welcome visitors comfortably on most days but face concentrated demand during a temporary exhibition or holiday period. Timed tickets allow operators to manage availability before visitors arrive, rather than relying entirely on the queue outside.
+Set the number of reservations available in each arrival window. Visitors select an available time, and staff validate the ticket when they arrive. The booking cap manages planned arrivals; actual occupancy may also depend on departures and walk-up admissions.
+05  Keep the visitor journey connected to your museum.  [H2]
+Direction: Desktop exhibition page linking to branded mobile checkout.
+Someone reading about an exhibition on your website should be able to proceed directly to the relevant purchase experience. Yodel Portal hosts a page with your branding, where visitors can choose the available tickets and complete payment through a browser. Digital delivery avoids the need to print a confirmation before visiting.
+If your venue offers additional purchases such as parking or a separate exhibition ticket, configured add-ons can bring them into the same checkout where appropriate.
+CTA: Explore Wallet → /products/wallet
+06  Welcome visitors without making the ticket the focus.  [H2]
+Direction: Show admission desk scanning and Clover Flex.
+Staff can scan digital tickets using compatible mobile devices, while moving QR codes are designed to reduce unauthorized screenshot reuse. Where transfers are allowed, a visitor can pass a ticket to another person through the configured transfer workflow.
+For guests buying on arrival, Mobile Cashier provides an on-site ticket sales and card payment option. Online and staffed purchases can therefore work alongside one another at the admissions desk.
+CTA: Explore Mobile Cashier → /products/mobile-cashier
+07  Plan admission around different kinds of visits.  [H2]
+Direction: Use school-group arrival and parking imagery; link to /products/pay-by-plate. Do not depict full group booking software.
+A school trip, an exhibition opening and an ordinary family visit can have very different admission requirements. Configure ticket types and availability around the categories you need to serve, including free tickets where appropriate. Discuss group credential issuance and any separate exhibition capacity requirements during setup.
+For museums with their own parking facilities, Pay by Plate can also support a separate vehicle access program without requiring a physical permit to be displayed.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+08  Understand demand beyond the ticket desk.  [H2]
+Direction: Wide admissions reporting screenshot.
+Review admission sales by ticket type and period, and use recorded validations to understand when visitors actually present their tickets. These measures can help the team assess demand for different admission options and plan staffing during popular exhibitions. Yodel Analytics provides the reporting environment for available transaction and validation data.
+CTA: Explore Analytics → /products/analytics
+09  Help guests plan their visit.  [H2]
+Direction: Show assistant answering an exhibition-hours question.
+Questions about opening times, parking, admission policies and facilities often arise before a visitor reaches the museum. Chatterpillar can make the information you maintain on your website or in visitor guides easier to find through a conversational assistant, and route requests requiring staff attention.
+CTA: Explore Chatterpillar → /products/chatterpillar
+10  Configure admission around your museum.  [H2]
+Direction: Three-step onboarding visual, avoiding claims of collections or membership-system integration.
+Yodel helps set up your branded purchase page, ticket options, availability and staff validation. Start with the admission program you want to improve and establish how on-site purchases, group arrivals and any existing systems should work alongside it.
+11  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can we sell general admission without a time slot? Yes. Untimed admission is supported.
+Can we offer timed entry for busy exhibitions? Yes. Configure ticket availability by date or arrival window.
+Can we offer free reservations? Yes. Set a ticket price of zero and define the applicable availability.
+Can visitors buy tickets at the museum? Yes. Supported on-site purchases can use Mobile Cashier.
+Can visitors add parking to a purchase? Configured parking add-ons can be offered where appropriate; vehicle passes may use Pay by Plate.
+Can visitors transfer tickets? Transfers are governed by the rules configured for the ticket.
+Can we issue group tickets? Discuss group credential and bulk issuance requirements during setup to confirm the supported workflow.
+Does Yodel replace museum collections or membership software? Yodel is positioned here for admission ticketing and passes, not collections management or a full membership CRM.
+12  Give visitors a better start to their museum visit.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+See how Yodel can support your admission types, timed reservations and front-desk operations.
 CTA: Book a demo → /contact
 PAGE 18  /  CONTENT SPECIFICATION
 Trails
 URL  /areas-we-serve/trails
-Title tag  Trailhead Fee Collection & Parking Passes | Yodel  (49 characters)
-Meta description  Collect day-use fees and eligible parking payments at trailheads. Offer advance purchases, QR signs and plate-linked vehicle passes with Yodel.  (143 characters)
-Primary search theme  Trailhead fee collection
-Supporting terms  trailhead parking permits, day-use trail passes, QR fee payment, unstaffed fee collection
-Page intent  Remote recreation fee collection; distinguish from hiking route apps and consumer permits.
+Title tag  Trailhead Parking Pass & Fee Collection | Yodel
+Meta description  Collect trailhead parking and day-use fees through QR-linked digital passes. Manage vehicle permits and mobile validation at remote recreation sites with Yodel.
+Primary search theme  trailhead parking pass system
+Supporting terms  trailhead fee collection; digital trail passes; unstaffed parking payment; honor box replacement; day-use parking fees; trailhead vehicle permits
+Page intent  Commercial investigation; US and Canadian agency and venue buyers. Source: Yodel_Solutions_All_Pages.pdf (December 2026).
 Schema  WebPage, BreadcrumbList
-Related subject matter  Trailhead parking fees; QR payment; remote fee collection; annual passes; honor boxes; connectivity.
+Related subject matter  Digital fee collection at unstaffed trailheads; Planning trailhead payments where coverage is limited; Replacing honor boxes with digital vehicle passes.
 01  Hero  [H1]
-Direction: Wide trailhead and scenic landscape. Show signage unobtrusively, not a generic parking lot.
-Digital fee collection for trailheads.
-Yodel helps recreation operators offer digital day-use fees and vehicle passes at trailheads, including sites that do not have a staffed payment booth.
-CTA: Book a demo → /contact
-02  Collect fees where a cashier is not practical  [H2]
-Direction: Photo of a remote trailhead with a QR sign; separate purchase and plate check imagery.
-Many trailheads operate without a permanent attendant. Where fees are collected through envelopes or honor boxes, someone still needs to visit the site, collect the money and reconcile the payments. Visitors may arrive without cash, and staff have limited ways to establish whether a parked vehicle has paid. A digital option can address some of these difficulties without requiring a payment kiosk at every location.
-Yodel can direct visitors from a sign to an online purchase page, where they register a vehicle and pay the applicable fee. An annual permit can also be recognized where it applies to the location. Staff can validate plate-linked passes during their rounds. The setup can be used for a standalone location or as part of a wider park operation, subject to the site's requirements.
-03  Fit the fee to the site  [H2]
-Direction: Three short use-case blocks.
-Day-use fees  Offer a single-day payment for eligible recreation access.
-Vehicle passes  Recognize annual or daily plate-linked passes across participating sites.
-Donations  Where configured, offer a suggested contribution or donation alongside fee options.
-04  Plan for limited connectivity  [H2]
-Direction: Two contrasting scenarios, one with coverage and one requiring advance purchase; make the limitation visible.
-Remote sites need particular care because a digital purchase depends on the visitor being able to reach the payment page. A QR sign alone will not solve fee collection at a trailhead with no signal. Where coverage is unreliable, provide a clear advance purchase link on the agency website and communicate the requirement before visitors begin their journey. Discuss alternative payment arrangements where necessary.
-The ability for staff to validate a credential without connectivity is a separate question. Confirm which scanning workflows are supported offline and how records synchronize when a device reconnects. A deployment should account for these realities from the start, rather than assume a remote entrance operates like a staffed urban parking lot.
-05  Make the trail fee part of a coherent access program  [H2]
-Direction: Map-style graphic showing several trailheads and a park entrance; no invented geographic data.
-An agency responsible for several trailheads may offer daily parking, annual passes or a voluntary contribution at particular sites. Each program needs clear instructions about what the visitor is paying for and where the credential applies. Yodel's configurable pass types and reporting can help manage these activities within the same administration environment. Discuss the exact donation and fee configuration with the implementation team.
-For parks that already use Yodel, extending the digital experience to remote access points can make it easier for visitors to recognize the purchase process. For new customers, a small trailhead deployment can be a starting point for evaluating whether digital fee collection fits the organization's broader operations.
-CTA: Explore parks → /areas-we-serve/parks; Pay by Plate → /products/pay-by-plate
-06  Trailhead questions  [H2]
-Direction: Accordion with connectivity question first.
-Can visitors buy at a trailhead without a signal? Not through an online QR checkout. Encourage advance purchases and discuss alternative payment arrangements for sites without coverage.
-Can a ranger validate vehicle passes? Supported mobile plate checks can be used in the field. Confirm offline support for your deployment.
-Can we accept donations? Discuss available donation and fee configurations with Yodel.
-Do we need a payment kiosk at every trailhead? Not necessarily. Where connectivity permits, a QR sign can direct visitors to the purchase page. Remote sites need appropriate advance purchase instructions.
-07  Explore digital fee collection for your trailheads  [H2]
-Direction: Compact CTA.
-Talk through your locations, fee program and connectivity requirements.
+Direction: Wide trailhead landscape with realistic QR signage and mobile checkout. CTA: Book a demo.
+Access to the outdoors shouldn’t depend on a staffed entrance.
+Collect trailhead parking and day-use fees with digital passes and QR-linked payments. Give visitors a straightforward way to pay and your field teams a practical way to validate vehicle permits.
+CTA: Book a demo → /contact; See how it works → /areas-we-serve/trails#solutions-overview
+02  Remote destinations need a different approach to fee collection.  [H2]
+Direction: Use remote trailhead photography and an understated editorial text column. Assign this section the anchor #solutions-overview.
+A popular trailhead may see hundreds of visitors on a weekend but have no permanent staff or payment booth. Another may see only a handful of hikers during the week. Maintaining payment equipment or collecting cash from honor boxes across scattered locations can take time away from the work of managing the trails themselves.
+Yodel offers a digital alternative for agencies and trail operators that collect parking or day-use fees. A purchase link and suitable QR signage give visitors a way to pay, while a plate-linked permit allows staff to validate vehicle access during their rounds.
+03  Replace the envelope with a digital purchase.  [H2]
+Direction: Show sign, checkout and payment confirmation.
+Visitors can buy a pass through your branded Yodel Portal before leaving home or scan a QR sign at the trailhead when connectivity is available. They select the applicable fee, register their plate for vehicle access and complete payment using supported options.
+This reduces the need to handle cash at sites using digital-only collection. It also gives operators a transaction record rather than relying solely on envelopes and manual reconciliation. Where donations form part of the program, discuss the appropriate configured donation option with Yodel.
+CTA: Explore Pay by Plate → /products/pay-by-plate
+04  Keep fee programs consistent across trailheads.  [H2]
+Direction: Three visual examples: daily pass, annual permit and reservation. Link to Ticketing and Wallet.
+Daily vehicle passes can be offered for occasional visitors, while annual or seasonal permits can cover eligible locations according to your agency’s rules. A trail network can also configure separate admission or reservation options for sites where demand requires it.
+Visitors who already hold a valid plate-linked permit do not need to display another physical credential for covered access. Staff can check the registered plate using compatible devices.
+CTA: Explore Ticketing → /products/ticketing; Explore Wallet → /products/wallet
+05  Plan for the reality of limited mobile coverage.  [H2]
+Direction: Map-like conceptual journey: purchase at home, arrive, validate. Do not imply offline payments.
+Connectivity can vary from one trailhead to the next. A digital purchase at a QR sign requires an internet connection, so visitors should be able to find and purchase the relevant pass before traveling to a remote site. Clear instructions on your website and signage can help them prepare.
+For field teams, establish the supported offline validation and synchronization workflow during setup. Where no reliable purchase connection exists, plan any alternative payment arrangements around the needs of the location.
+06  Check vehicle permits as part of the normal patrol.  [H2]
+Direction: Operational ranger photo and validation screenshot.
+Rangers and attendants can use compatible mobile devices to scan license plates and confirm the applicable pass. If a vehicle cannot be matched to a valid permit, staff can review the details and act according to agency policy. Violation records can retain supporting evidence when enforcement is appropriate.
+This makes it possible to combine fee collection with periodic field validation, rather than requiring a cashier at every location.
+CTA: Explore Parking Enforcement → /products/parking-enforcement
+07  Make trail information available where it matters.  [H2]
+Direction: Use trail information board and sample assistant interaction; mention connectivity.
+Visitors often need to know about trail rules, parking requirements, facility availability or closures before heading out. Chatterpillar can use your approved website content and visitor guides to answer routine questions through a browser-based assistant. At connected trailheads, a QR-linked assistant can also help visitors report issues such as a damaged sign or a restroom needing attention.
+CTA: Explore Chatterpillar → /products/chatterpillar
+08  See how fee programs perform across your network.  [H2]
+Direction: Location-level revenue dashboard.
+Review recorded fee collections, pass sales and validation activity by participating location. Yodel Analytics can help managers understand how revenue varies between trailheads and across periods, supporting decisions about staffing and fee collection arrangements. Recorded vehicle validations do not measure every individual hiker, so interpret the data accordingly.
+CTA: Explore Analytics → /products/analytics
+09  Start at one trailhead or across a network.  [H2]
+Direction: Simple deployment sequence with signage and permit rules.
+Whether you manage a single recreation site or a wider park system, begin with the fee structure, permit coverage and connectivity available at each location. Yodel helps configure the purchase experience and validation workflow. Introduce signage and train field staff before extending the program to additional trailheads.
+10  Frequently asked questions  [H2]
+Direction: Accessible accordion; keep answers available in the HTML.
+Can visitors pay without downloading an app? Yes. The Yodel Portal purchase experience works in a browser.
+Can visitors pay at a trailhead without signal? No on-site browser payment can be completed without connectivity. Visitors can buy ahead, and operators should plan alternatives where necessary.
+Do we need a kiosk? A QR-sign and mobile validation deployment does not require a dedicated kiosk.
+Can annual park passes cover trailhead parking? Yes, where your program configures the applicable locations and permit coverage.
+Can we collect donations? Discuss fixed fee and donation configurations during setup to confirm the appropriate purchase workflow.
+How do rangers validate vehicle passes? Staff use compatible mobile devices to check the plate against the applicable permit records.
+Can we manage several trailheads together? Yes. Configure participating locations and review available location-level reporting.
+Does Yodel count hikers on the trail? No. Ticket and vehicle validation records are not a complete trail visitation count.
+11  Make remote fee collection easier to manage.  [H2]
+Direction: Full-width closing section with a strong destination visual or a quiet contrasting background. Keep the CTA prominent.
+See how digital passes, QR payments and mobile validation could work at your trailheads, with a setup that takes connectivity into account.
 CTA: Book a demo → /contact
 PAGE 19  /  CONTENT SPECIFICATION
 Resources
@@ -1513,7 +1645,7 @@ Webinars  Join conversations with agency teams and watch available recordings. �
 03  Featured reading  [H2]
 Direction: Editorial cards, only link content with a published destination.
 Moving public parking beyond physical permits  A practical look at plate-linked passes, purchase options and field validation.
-Alaska DOT&PF: Bringing tunnel sales online  How a toll facility introduced prepaid digital trips alongside on-site validation.
+Alaska DOT&PF: Bringing tunnel sales online  How a toll facility introduced prepaid digital trips alongside on-site validation. → /resources/case-studies/alaska-dot
 AI in parks and recreation  Explore how visitor assistants can help make agency information easier to find.
 04  Find guidance at each stage of a project  [H2]
 Direction: Three editorial link groups: evaluating, implementing, operating.
@@ -1576,10 +1708,10 @@ CTA: Book a demo → /contact
 Direction: Two prominent editorial cards; verified metrics may appear as large callouts.
 Alaska DOT&PF  Bringing prepaid tunnel trips online
 The Anton Anderson Memorial Tunnel previously relied on paper tickets at the booth and manually tracked commercial accounts. Yodel introduced an online purchase option with handheld validation. In the first year, 25% of tunnel sales were made online.
-CTA: Read the Alaska DOT&PF case study → /resources/case-studies/alaska-dotpf-whittier-tunnel (proposed)
+CTA: Read the Alaska DOT&PF case study → /resources/case-studies/alaska-dot
 New York Racing Association  Digital parking credentials at the Belmont Stakes
 For the 2024 event at Saratoga, Yodel digitized parking credentials and staff badges. Handheld validation helped lot teams manage arrivals, while supervisors could view recorded parking activity during the event.
-CTA: Read the Belmont Stakes case study → /resources/case-studies/belmont-stakes-parking (proposed)
+CTA: Read the Belmont Stakes case study → /resources/case-studies/belmont-stakes
 03  Yodel across public recreation  [H2]
 Direction: Customer list with approved photos or logos; keep these as snapshots until full studies exist.
 Massachusetts DCR  Annual and senior parking pass programs.
@@ -1632,37 +1764,72 @@ CTA: Talk to our team → /contact
 PAGE 23  /  CONTENT SPECIFICATION
 Support
 URL  /support
-Title tag  Yodel Support: Passes, Tickets & Accounts | Yodel  (49 characters)
-Meta description  Find your Yodel pass, manage a vehicle, understand transfer rules or get help with a purchase. Support for visitors and agency staff.  (133 characters)
-Primary search theme  Yodel support
-Supporting terms  Yodel Portal help, find my Yodel pass, change license plate, ticket help
-Page intent  Branded support intent; keep sales CTAs out of visitor journey.
-Schema  WebPage, BreadcrumbList
-Related subject matter  Find a Yodel pass; portal login; vehicle changes; refunds; verification code; agency support.
+Title tag  Yodel Support | Help with Tickets, Passes & Your Account  (56 characters)
+Meta description  Get help with Yodel Portal, digital tickets, parking passes, account access, payments and product support. Find answers or contact our support team.  (148 characters)
+Primary search theme  Yodel Support
+Supporting terms  Yodel Pass support, Yodel customer service, Yodel Portal help, Yodel Wallet help, Yodel ticket support
+Page intent  Navigational and informational. Replaced by the client's Support page content (2026-12-05). A functional help center for visitors and existing customers: prioritize resolving the problem, not selling another product. No customer logos, testimonials, marketing banners or Book a Demo sections.
+Schema  ContactPage, BreadcrumbList
+Related subject matter  Find a Yodel pass; portal sign-in; verification code; vehicle changes; transfers; refunds; organization support.
 01  Hero  [H1]
-Direction: Calm, utility-first header; no large lifestyle image that delays help.
-Help with your Yodel pass or account.
-Find help with a ticket, pass or Yodel account, or get in touch with the support team.
-CTA: Open Yodel Portal → https://yodelportal.com
-02  Choose the help you need  [H2]
-Direction: Two clear action cards; visitor route first.
-I bought a ticket or pass  Access purchases, manage eligible vehicle changes and review your account in the Yodel Portal.
-CTA: Find my pass → https://yodelportal.com
-I work for an agency  For help with your admin, validation, reporting or configuration, contact your implementation manager or agency support channel.
-03  Common visitor questions  [H2]
-Direction: Searchable or accordion help; make the answers accessible and direct.
-Where can I find my pass? Sign in to the Yodel Portal using the same phone number or email used for the purchase. Check your original purchase confirmation as well.
-Can I change the license plate? Open your pass in the portal. If the issuing organization allows vehicle changes, use the available edit option.
-Can I transfer a ticket? Transfer availability depends on the issuing organization's rules. If permitted, the pass will show the relevant transfer option.
-How do I request a refund? Refund policies are set by the park, beach or venue that issued the pass. Contact support if you need help identifying the next step.
-I haven't received my verification code. What can I do? Check that you entered the correct contact information. If the issue continues, contact support for help accessing your account.
-04  Before you contact us  [H2]
-Direction: Simple checklist with no decorative illustrations; keep help routes above the fold.
-If you cannot find a purchase, first check that you are using the same email address or phone number you used at checkout. If a vehicle needs to be changed or a pass transferred, the available options depend on the rules of the agency that issued it. Refund requests are also subject to the issuing organization's policy. If you still need assistance, have the venue name and purchase date available. Please do not send full payment card numbers or identity documents through ordinary support email.
-05  Contact support  [H2]
-Direction: Clear email contact and optional approved assistant embed; do not request sensitive payment details.
-Email support@yodelpass.com with the venue name, purchase date and the contact information used for the purchase. Do not send your full card number or identity documents by email.
-CTA: Email support → mailto:support@yodelpass.com
+Direction: Calm, utility-first header with a search box and two audience routes; no lifestyle image.
+How can we help you?
+Whether you're preparing for your next visit, managing a purchased pass or using Yodel to run your organization, we're here to help.
+Search for help, instructions or answers...
+Visitors & Passholders  Get help purchasing, accessing, transferring and using your tickets, parking permits and memberships. → /support#visitors
+Organizations & Staff  Get assistance with your Yodel account, product configuration, ticketing operations and technical issues. → /support#organizations
+CTA: Get visitor support → /support#visitors; Get organization support → /support#organizations
+02  Find help with Yodel Portal.  [H2]
+Direction: Each card should link directly to the corresponding instructions on the Yodel Portal page. Do not duplicate the complete instructional content. Frequently asked questions display as expandable accordions.
+Everything you need to know about purchasing, managing and using your digital tickets and passes.
+Account & Sign-in  Register for an account, sign in and resolve verification code issues. → /yodel-portal#register
+Purchasing Tickets & Passes  Find your destination, select a pass and complete your purchase. → /yodel-portal#purchase
+Accessing Your Wallet  Locate purchased tickets, memberships and active passes. → /yodel-portal#wallet
+Using Your Pass  Check in, display your QR code and validate entry at the venue. → /yodel-portal#check-in
+Vehicle & Parking Passes  Understand license plate-based passes and manage eligible vehicle changes. → /yodel-portal#manage
+Transferring Passes  Send or receive eligible tickets and passes. → /yodel-portal#transfer
+Offline Access  Prepare your passes before visiting locations with limited connectivity. → /yodel-portal#offline
+Using Yodel ID  Print or download your Yodel ID for validation at participating venues. → /yodel-portal#yodel-id
+Saving Yodel Portal  Add Yodel Portal to your iPhone or Android home screen. → /yodel-portal#save-ios
+Discount Pass Applications  Understand eligibility requirements, document submission and application status. → /products/discount-pass-verification#how-it-works
+CTA: View the complete Yodel Portal guide → /yodel-portal#instructions
+### Frequently asked questions.
+Where can I find my purchased pass? Sign in to Yodel Portal using the mobile number you registered with and open your Wallet. Your purchased tickets and passes will appear there.
+I haven't received my verification code. What should I do? Check your SMS messages and registered email address, including your spam folder. Confirm that your mobile number is correct and select Resend it to request another code.
+Why isn't the Check-In button appearing? The Check-In button becomes available on the effective date of your pass. You will not be able to access the validation screen before the pass becomes active.
+Can I use my pass without internet access? Eligible passes can be used offline, provided you have already checked in on your mobile device while connected to the internet.
+Can I get a refund for my purchase? Refund eligibility depends on the policies of the organization that issued your ticket or pass. Contact the issuing organization or Yodel Support for guidance.
+Can I change the vehicle associated with my parking pass? Vehicle changes depend on the rules established by the issuing organization. Where permitted, you can update your vehicle information through Yodel Portal.
+Why can't I transfer my pass? Not all passes are transferable. Only credentials displaying the Transfer button are eligible for transfer.
+What if I don't have a smartphone? Participating venues may support printed Yodel ID validation. Check with your venue to confirm whether this option is available.
+Who should I contact about venue opening hours, prices or admission policies? Contact the organization managing the venue for destination-specific information, admission policies, eligibility requirements and operating hours.
+03  Already using Yodel at your organization?  [H2]
+Direction: Four help areas for existing customers, then the route to the support form.
+Our team is here to help you get the most out of the platform, from managing your everyday operations to introducing new ticket types, passes and visitor services.
+Account & Administration  Get assistance with administrative access, user accounts and platform configuration.
+Product & Technical Support  Resolve issues related to ticketing, Pay by Plate, enforcement, Mobile Cashier and other Yodel products.
+Payments & Reporting  Get help with transaction records, revenue reporting and operational analytics.
+Training & Configuration  Request assistance with staff training, new locations, pass programs and supported platform capabilities.
+CTA: Contact our support team → /support#contact-support
+04  Still need a hand?  [H2]
+Direction: Support form; show the relevant fields and categories for the selected audience (venue for visitors, organization for customers). Visitor categories first list, organization categories second. Posts to Netlify Forms until HubSpot routing is set up. The email address and the destination note sit beside the form.
+Tell us what you need help with, and we'll help you find the right solution.
+I’m contacting support as
+A visitor or passholder • An existing Yodel customer or staff member
+Full name • Email address • Mobile number • Venue or location • Organization name • What do you need help with? • Order or transaction reference (optional) • Describe the issue • Attach a screenshot (optional)
+Registered mobile number
+Select a support category
+Account or sign-in • Ticket or pass purchase • Missing pass • Payment or refund • Parking permit • Discount pass application • Ticket transfer • Other
+Account administration • Ticketing • Pay by Plate • Parking Enforcement • Mobile Cashier • Wallet • Analytics • Chatterpillar • Payments and reporting • Other
+Never include your full credit card number, security code or account verification code in a support request.
+CTA: Submit support request → form submission
+Form confirmation: Thank you. Your support request has been sent, and our team will reply by email.
+Form error: We couldn't submit your request. Please try again or email support@yodelpass.com.
+Prefer to reach us by email?
+support@yodelpass.com
+### Need information about a specific destination?
+For questions about opening hours, parking regulations, admission prices, facility closures or eligibility policies, please contact the organization managing your destination directly.
+Yodel provides the technology behind your digital tickets and passes. Each participating organization establishes its own operating policies and admission requirements.
 PAGE 24  /  CONTENT SPECIFICATION
 About
 URL  /about
@@ -1674,40 +1841,35 @@ Page intent  Company credibility, purpose, implementation and verified leadershi
 Schema  AboutPage, Organization, BreadcrumbList
 Related subject matter  Yodel company; public venue technology; customers; implementation; agency support; hosted platform.
 01  Hero  [H1]
-Direction: Wide authentic public recreation photo; approved team imagery further down.
-Technology for the places we share.
-Yodel builds digital ticketing and access management tools for parks, recreation agencies and public venues across the United States and Canada.
-CTA: Talk to our team → /contact
-02  Why we do what we do  [H2]
-Direction: Editorial text beside a photograph of a well-used public space.
-Public places bring people together. Behind every visit are the teams responsible for collecting fees, issuing permits, checking access and keeping operations running. Technology should make that work easier, not become another thing to manage.
-Yodel connects the purchasing experience with the tools agencies need to validate access and understand what is happening across their locations.
-03  Trusted across different kinds of public spaces  [H2]
-Direction: Approved logos with brief descriptive captions; avoid claiming all relationships are current without checking.
-From state park systems and coastal municipalities to lake recreation areas, toll facilities and major events, Yodel has supported a wide range of public access programs.
-CTA: Meet our customers → /resources/case-studies
-04  Public access is a local responsibility  [H2]
-Direction: Editorial section with a mix of approved destination and staff photographs.
-The organizations responsible for public spaces are asked to balance visitor access with budgets, staffing, local policy and the needs of their communities. Technology should help them manage those responsibilities rather than require them to reorganize around a vendor's preferred way of doing things. That is why Yodel's platform accommodates different kinds of passes, eligibility requirements and validation methods.
-Our work spans state parks, municipal beaches, public parking, lakes and major events. The circumstances differ, but the underlying responsibility is similar: provide a clear way to purchase or obtain access, give staff a way to validate it and make the resulting activity understandable to the organization. Yodel focuses on connecting those parts of the operation.
-05  Implementation is part of the product  [H2]
-Direction: Three-step onboarding narrative, no unverified timelines or service levels.
-Before launch, the implementation team works with the agency to understand its pass categories, fee schedule, eligibility requirements and existing purchase process. Yodel configures the initial branded portal and applicable rules, and helps staff learn the administration and validation workflows. After launch, authorized agency teams can manage their configured offerings through the admin environment.
-Some agencies begin with a single program, while others need to coordinate multiple locations. Existing reservation systems, cameras, payment equipment and reporting requirements should be considered during setup. The aim is a rollout that makes sense for the organization rather than a uniform implementation plan for every customer.
-Understand your operation  Discuss pass types, fee schedules, rules and the way visitors access your locations.
-Configure your setup  An implementation manager helps establish your branded portal, pass configuration and staff workflows.
-Support your team  After launch, authorized staff manage supported settings in the admin, with ongoing assistance from Yodel.
-06  Security and responsible data handling  [H2]
-Direction: Quiet text block, no certification logos without approval.
-Yodel is delivered as a hosted platform on Amazon Web Services. Talk to our team about payment processing, data handling, staff permissions and the requirements of your organization during evaluation.
-CTA: Discuss your requirements → /contact
-07  Meet the people behind Yodel  [H2]
-Direction: Conditional leadership section; publish approved names, titles, bios and headshots only. Do not display a blank section.
-Our team brings product development, implementation and customer support together to help public agencies introduce digital access tools.
-08  Let's build a better visitor experience  [H2]
-Direction: Compact CTA.
-Talk to us about your organization and the places you manage.
-CTA: Contact Yodel → /contact
+Direction: Replaced by the client's new About copy (2026-12-04). Wide outdoor photograph opening like a gate onto the world.
+The world is waiting outside.
+We're building a better way in.
+At Yodel, we're reimagining ticketing and visitor access, making it easier for people to experience the places they love and for organizations to manage them.
+02  It started with a simple question. Why is ticketing so complicated?  [H2]
+Direction: The origin story as a short scroll narrative beside an illustration that untangles as it is read.
+Founded in 2019, Yodel set out to solve two persistent challenges: ticket fraud and congestion at public entrances.
+As we worked with parks, recreation agencies and public venues, we discovered a much bigger problem. Physical permits, outdated payment infrastructure and disconnected systems were making everyday operations unnecessarily complicated.
+We saw an opportunity to change that.
+What began as a better way to sell and validate tickets has evolved into a connected platform for managing visitor access, collecting revenue and simplifying operations.
+03  Beyond the ticket.  [H2]
+Direction: Two before-and-after demonstrations (license plate to parking pass, ticket booth to handheld) and the platform's products.
+We believe the best technology makes complexity disappear.
+From turning a license plate into a parking pass to bringing an entire ticket booth onto a handheld device, we've approached familiar problems with a fresh perspective.
+Today, Yodel brings together digital ticketing, vehicle passes, eligibility verification, parking enforcement, mobile payments, analytics and AI-powered visitor assistance.
+Powerful technology, built around real-world problems.
+CTA: Explore our platform → /products
+04  Trusted by the people who bring people together.  [H2]
+Direction: Customer logo showcase. Customer marks need each organization's approval before launch.
+From statewide park systems and municipal beaches to major sporting events and transportation infrastructure, Yodel helps organizations deliver better visitor experiences.
+We're proud to work with organizations that protect our natural spaces, connect communities and create memorable experiences for millions of people.
+CTA: Explore our customer stories → /resources/case-studies
+05  Big ambitions. A simple purpose.  [H2]
+Direction: Closing statement that echoes the hero.
+We're a team of innovators, engineers and problem solvers who believe public places deserve exceptional technology.
+Our mission is to make access simpler, give organizations greater control over their operations and create more opportunities for people to experience the world around them.
+The places worth visiting are already out there.
+We're just making it easier to get in.
+CTA: Let's talk → /contact
 PAGE 25  /  CONTENT SPECIFICATION
 Contact
 URL  /contact
@@ -1744,6 +1906,279 @@ General enquiries: info@yodelpass.com
 Direction: Distinct support panel outside the sales form.
 For help finding a ticket, managing a vehicle or resolving a purchase issue, please visit Support or sign in to the Yodel Portal.
 CTA: Get support → /support; Open Yodel Portal → https://yodelportal.com
+PAGE 26  /  CONTENT SPECIFICATION
+Yodel Portal
+URL  /yodel-portal
+Title tag  Yodel Portal | Buy, Manage and Use Tickets & Passes
+Meta description  Buy and manage Yodel passes, access your wallet and learn how to sign in, check in, transfer tickets, use offline mode and print your Yodel ID.
+Primary search theme  Yodel Portal
+Supporting terms  Yodel Portal instructions, Yodel Pass login, Yodel Wallet, Yodel check-in, Yodel offline mode, Yodel ID, transfer Yodel pass
+Page intent  Branded navigation and visitor support; secondary agency evaluation
+Schema  WebPage, BreadcrumbList
+Related subject matter  Source: Yodel_Portal_Complete_Website_Content_and_Instructions.pdf (December 2026).
+01  Hero  [H1]
+Direction: Large mobile and desktop screenshots of a branded venue portal. Keep the visitor CTA prominent; link to https://yodelportal.com or the relevant venue URL.
+Your next visit starts here.
+Purchase tickets, passes and memberships, access your digital wallet and manage your visit through Yodel Portal. Use your phone, tablet or computer without downloading an app.
+CTA: Open Yodel Portal → https://yodelportal.com; How to use the Portal → /yodel-portal#instructions
+02  Everything you need for your visit  [H2]
+Direction: Five compact feature blocks with real interface crops. Show different types of passes rather than repeating a phone mockup.
+Buy tickets and passes  Choose from the admission tickets, parking permits, memberships and other passes offered by your destination.
+Find your purchases  Access your tickets and passes in Yodel Wallet instead of searching through confirmation emails.
+Use your pass at the venue  Present an active digital ticket for QR validation, or use your license plate at participating parking locations.
+Manage and share passes  Transfer eligible passes to friends or family and manage vehicle information where the venue permits changes.
+Prepare for your arrival  Save the Portal to your home screen, prepare eligible passes for offline use or print a Yodel ID at participating venues.
+03  Your venue. Your visitor experience.  [H2]
+Direction: Show approved examples of branded portals. Link to Ticketing, Pay by Plate, Discount Pass Verification, Wallet and Analytics.
+For parks, recreation agencies and public venues, Yodel Portal provides a branded online purchasing experience linked from the organization’s own website or on-site QR signage. Agencies configure their pass types, prices, eligibility requirements and usage rules, while Yodel connects purchases to staff validation and reporting.
+CTA: Book a demo → /contact
+04  How to use Yodel Portal  [H2]
+Direction: Jump-link index above the nine instructional sections. Use numbered steps and screenshots with readable captions. On mobile, stack the screenshots in step order. All instruction text should remain accessible in HTML.
+05  Register for the first time  [H2]
+Direction: Screenshot assets: Register_FTU_mobile2_1, Register_FTU_mobile2_2. Show the registration form and verification screen side by side.
+1. Open the link provided by your venue, typically **https://yodelportal.com/venuename**. Select **Profile** in the upper-right corner. The Sign In / Register screen also appears if you attempt to purchase or apply for a pass before registering.
+2. Enter your mobile phone number, email address, first name and last name.
+3. Look for a four-digit Yodel Code sent by SMS from **+1 970 703 0735**. You will also receive the four-digit code by email from Yodel Support.
+4. Enter the code and select **Verify**. If the code is correct, you will see the available passes.
+5. If the code is incorrect, enter it again or select **Resend it** to receive another code.
+Important: The mobile number you register with will be used to deliver your pass.
+06  Sign in as a returning user  [H2]
+Direction: Screenshot asset: Register_RU_1. Show returning-user sign-in and the Wallet location.
+1. Open your venue’s Portal link and select **Profile** in the upper-right corner. The Sign In / Register screen also appears if you try to purchase or apply for a pass while signed out.
+2. Enter the mobile phone number you used to register.
+3. You will receive a four-digit Yodel Code by SMS from **+1 970 703 0735** and by email from Yodel Support.
+4. Enter the code and select **Verify**. Once verified, you can make purchases or view your purchased passes in your Wallet.
+5. If the code is incorrect, enter it again or select **Resend it** to request another code.
+07  Purchase a membership, pass or ticket  [H2]
+Direction: Screenshot assets: Select Place and Pass, Enter Required Info, Passes in Yodel Wallet. Use three sequential screenshots with captions.
+You can purchase through Yodel Portal on a mobile device, laptop or desktop computer.
+1. Sign in, close the **Important Information** message, and select the location and pass type you want to purchase.
+2. Enter the information requested. Credit card information is required for purchases. For parking passes, enter the vehicle’s license plate number.
+3. Complete your purchase. Your membership, pass or ticket will appear in your **Yodel Wallet**. You will also receive a confirmation email once the transaction is complete.
+08  Save Yodel Portal on an iOS device  [H2]
+Direction: Screenshot asset: SaveonDesktop_Iphone. Show Safari’s Share menu and Add to Home Screen option.
+1. Open the link provided by your venue in Safari on your iPhone. The link typically follows the format https://yodelportal.com/venuename.
+2. Tap the Share (send a copy) icon in the middle of the bottom toolbar.
+3. Select **Add to Home Screen**. You may need to scroll down to find this option.
+4. To access your Wallet later, tap the Yodel Portal icon on your Home Screen. The Wallet is in the upper-right corner of the Portal.
+Using a Google browser? The supplied instructions describe opening the page in Safari through the Share (send a copy) icon at the top of the screen. Browser versions may differ.
+09  Save Yodel Portal on an Android device  [H2]
+Direction: Screenshot asset: SaveonDesktop_Android. Show the installation prompt and browser-specific controls; verify against current browser versions.
+1. Open your venue’s Portal link in your mobile browser.
+2. When you first open the site, you may see a message at the bottom of the screen offering to save it to your Home Screen. Alternatively, open your browser’s menu or installation control.
+Chrome: Tap the three vertical dots in the upper-right corner and select Install app.
+Samsung Internet: Look for the down arrow in a box in the upper-right corner.
+Opera: Look for the plus sign next to the URL or the three-dot menu.
+3. When the pop-up appears, select **Install** or **Add**.
+4. Open Yodel Portal from your Home Screen. The Wallet is in the upper-right corner.
+10  Use your pass or ticket at the venue  [H2]
+Direction: Screenshot assets: Wallet, PassInfo_Page, ValidationScreen. Show the three screens in order, with the effective date clearly visible.
+1. Sign in to Yodel Portal on the mobile device associated with the phone number on your account. Open your **Wallet** and select the pass or ticket you want to use.
+2. When you arrive at the venue, select **Check-In** to open the validation screen.
+3. Show the validation screen with its moving QR code to venue staff. At some venues, parking passes can also be validated by staff scanning your vehicle’s license plate.
+When does Check-In appear? The button becomes available on the effective date of your pass. For example, if a pass starts on July 2 (07/02), you will not see the Check-In button or its QR validation screen before July 2.
+11  Prepare and use a pass in offline mode  [H2]
+Direction: Screenshot assets: OfflineMode_1-1, OfflineMode_2-1. Keep the preparation requirement visible above the steps, not hidden in an accordion.
+Important: Prepare your pass before losing connectivity. Offline mode will not work if you have not previously used the pass on your mobile device while connected to the internet. Select Check-In on your pass while you have connectivity before attempting to use it offline. The pass must be active for Check-In to be available.
+1. While connected to the internet, open your active pass and select **Check-In** on the mobile device you will take to the venue.
+2. When the Portal prompts you to enter offline mode, select **OK**.
+3. Your prepared passes will appear on the offline screen. Select **Check-In** on the pass you want to use.
+4. Show the validation screen to venue staff.
+5. When your device reconnects to the internet, the Portal will direct you back to its online pages.
+12  Transfer a pass to someone else  [H2]
+Direction: Screenshot assets: TrasferFlow_Sender1, TrasferFlow_Sender2-1, TrasferFlow_Receiver1-1, TrasferFlow_Receiver2. Show sender and recipient steps as two separate sequences.
+Only passes displaying the **Transfer** button can be transferred. The recipient does not need an existing Yodel Portal account, but will need a valid mobile phone number when accepting the pass.
+### Sending a pass
+1. Open the eligible pass and select **Transfer**.
+2. Confirm the transfer.
+3. Your phone’s share screen will appear.
+4. Send the transfer link to the recipient by text message or email.
+### Receiving a pass
+1. Open the message received from the sender.
+2. Tap the link in the message to sign in or register with Yodel Portal.
+3. Accept the pass.
+4. The pass will appear in your own Yodel Wallet.
+13  Use your Yodel ID  [H2]
+Direction: Screenshot asset: Yodel ID. Show the three exact controls and an example of the printed or downloaded credential. Use sample data.
+Some venues support Yodel ID as an alternative method of pass validation for visitors who do not have access to a mobile phone. You can print your Yodel ID before your visit and present it to staff. If you have a mobile phone but no data service, or expect poor connectivity, you can download your Yodel ID to your device before arriving.
+At venues that allow Yodel ID validation, choose one of the following options:
+1. Select **Print Yodel ID** to print a hard copy for staff to validate at the venue.
+2. Select **Download Yodel ID as PDF** to save your ID to your mobile phone for presentation to staff at the venue.
+If you do not need to use Yodel ID, select **Hide Yodel ID** and use your pass for validation instead.
+14  Ready for your next visit?  [H2]
+Direction: Keep the visitor and agency journeys separate.
+Open your venue’s Yodel Portal to purchase a pass, find your existing tickets or manage your account. If you need help, visit Yodel Support.
+CTA: Open Yodel Portal → https://yodelportal.com; Get support → /support; Book a demo → /contact
+PAGE 27  /  CONTENT SPECIFICATION
+Belmont Stakes Case Study
+URL  /resources/case-studies/belmont-stakes
+Title tag  Belmont Stakes Digital Parking Case Study | Yodel  (49 characters)
+Meta description  Discover how NYRA replaced over 20,000 physical parking credentials and streamlined parking operations at the 2024 Belmont Stakes with Yodel.  (141 characters)
+Primary search theme  Event parking management case study
+Supporting terms  Digital parking passes, large event parking, event credential management, Ticketmaster parking integration
+Page intent  Customer story; evidence for agencies evaluating a comparable deployment.
+Schema  Article, BreadcrumbList
+Related subject matter  Source: Yodel_Belmont_Stakes_Case_Study.pdf (December 2026). Reported results are from Yodel's existing customer stories and have not been independently audited.
+01  Hero  [H1]
+Direction: Large Saratoga Race Course photograph. Key results: 20,000+ credentials digitized.
+Behind the scenes of the Belmont Stakes: Modernizing parking for one of America's biggest racing events
+How Yodel helped the New York Racing Association replace more than 20,000 physical parking credentials, simplify access and manage parking operations during a four-day festival attended by over 120,000 fans.
+Customer: New York Racing Association (NYRA)
+Event: 2024 Belmont Stakes Racing Festival
+Location: Saratoga Race Course, New York
+Industry: Major sporting events and entertainment
+Solutions: Digital Passes, Credential Management, Mobile Cashier, Ticketmaster Integration and Analytics
+02  A historic event in a new setting  [H2]
+The Belmont Stakes occupies a special place in American horse racing. As the final leg of the Triple Crown, it attracts racing enthusiasts, international media, industry professionals and visitors from across the country.
+In June 2024, the event entered a new chapter.
+With Belmont Park undergoing redevelopment, the New York Racing Association brought the Belmont Stakes Racing Festival to Saratoga Race Course for the first time in its history.
+More than 120,000 fans attended across four days, including a sellout crowd of 50,000 on Belmont Stakes Day itself.
+For spectators, the festival represented an opportunity to experience world-class racing at one of the sport's most celebrated venues. For NYRA's operations teams, it meant coordinating a complex event with considerable demands on infrastructure, staffing and visitor services.
+Long before a spectator reached the grandstand, however, another important part of the event had to work: parking.
+03  The complexity of getting everyone to the right place  [H2]
+Direction: Parking entrances and physical hangtags. Shortened by 40% at the client's request (2026-12-04).
+Parking at a major sporting event involves considerably more than selling spaces to spectators.
+General attendees, VIP guests, employees, event personnel and horsemen all have different access requirements. Some buy parking in advance, others pay on arrival, and certain credentials only open designated areas.
+Historically, that meant printing and distributing more than 20,000 physical hangtags and lanyards before the event. Employees even needed a separate parking hangtag alongside their identification badge.
+Attendants also had to recognize parking purchased through Ticketmaster and direct those vehicles to the right lots.
+The underlying problem was fragmentation.
+Different types of access were being managed through different credentials, distribution processes and validation procedures.
+Supervisors had limited visibility into demand across the venue, and previous device failures sometimes left staff admitting vehicles without completing the parking transaction.
+NYRA needed a solution for the workload before the festival and the operations once visitors arrived.
+04  Creating a connected parking operation  [H2]
+Direction: Digital badges, Ticketmaster and handheld validation.
+NYRA partnered with Yodel to digitize parking credential issuance, connect different purchasing channels and provide staff with a consistent way to validate access.
+Rather than requiring every group to follow an identical purchasing process, the implementation accommodated the different ways people were entitled to park.
+This allowed NYRA to retain the distinctions between employees, horsemen, VIPs and paying spectators while simplifying the technology used to serve them.
+### Making existing credentials more useful
+One of the opportunities was to eliminate the need for employees and horsemen to carry separate parking hangtags.
+Through bulk credential imports, Yodel enabled their identification badges to serve as parking credentials as well.
+The benefit was straightforward. Staff already had a form of identification associated with their role at the event. Extending its use to parking removed an additional credential that had to be produced, distributed and carried.
+For NYRA's administrators, this also meant reducing the number of separate items involved in preparing personnel for the festival.
+### Issuing VIP passes without the distribution process
+VIP parking presented a different challenge. These passes needed to reach designated recipients, often in large volumes, without creating additional work for event staff.
+Yodel's Issue Pass functionality enabled NYRA to distribute digital credentials directly to recipients via SMS.
+Hundreds of passes could be issued in minutes, either individually or through bulk distribution.
+Instead of coordinating the physical delivery of a parking hangtag, staff could provide a digital credential directly to the person who needed it.
+At an event where preparation involves numerous teams and guest categories, reducing the number of physical items that must reach the right people is a meaningful operational improvement.
+### Connecting Ticketmaster purchases with parking validation
+Many spectators had purchased parking alongside their event tickets through Ticketmaster.
+Replacing that purchasing channel would have introduced unnecessary disruption for both NYRA and its customers.
+Yodel instead integrated with Ticketmaster, allowing parking attendants to recognize and validate eligible advance purchases within the parking operation.
+This helped connect the customer's existing purchasing journey with the requirements of the venue on event day.
+The integration also supported an essential parking management function: ensuring that a purchased credential corresponded to the correct parking area.
+05  Giving parking attendants one consistent workflow  [H2]
+For the people managing vehicle arrivals, the success of the digital system depended on how well it worked in the field.
+NYRA deployed Clover Flex handheld devices integrated with Yodel, bringing several types of parking transactions into one operational environment.
+An attendant could validate an advance purchase, scan an employee badge, process a VIP credential or complete a parking sale on arrival.
+The technology accommodated the distinctions between these transactions without requiring the attendant to manage an entirely separate device for each.
+That consistency matters during a major event. Staff need to concentrate on the vehicles arriving, the credentials being presented and the parking areas they are responsible for managing.
+A simpler validation process allows more of their attention to remain on the operation itself.
+06  Seeing how parking demand develops throughout the day  [H2]
+Direction: Parking utilization dashboards.
+An equally important part of the implementation took place away from the parking entrances.
+Yodel provided dashboards that gave NYRA visibility into parking activity as the festival progressed. Managers could review utilization across parking areas, monitor hourly activity and distinguish advance purchases from on-site sales.
+For event operations teams, this information provides context that individual attendants cannot easily obtain from their own positions.
+A supervisor can assess how activity is distributed across the operation rather than relying solely on observations from individual parking entrances.
+The resulting visibility supported NYRA's decisions about traffic management, resource allocation and parking availability.
+It also provided a more useful record of the event for subsequent operational review.
+07  The results: less preparation, better visibility and more reliable access  [H2]
+Direction: Testimonial: large editorial quotation. Obtain a named attribution for the NYRA testimonial before publication.
+By replacing approximately 20,000 physical parking credentials, NYRA eliminated a substantial printing and distribution requirement.
+Yodel's published customer story reports hundreds of staff hours saved through digitization, alongside reduced printing costs and simpler credential administration.
+Employees benefited from using their existing identification credentials for parking, while VIP guests could receive passes directly on their mobile devices.
+The integrated handheld solution also addressed previous reliability concerns. According to the original customer success report, NYRA no longer had to waive parking charges because of validation system failures during the event.
+For management, consolidated dashboards provided a clearer picture of parking demand and sales throughout the festival.
+“Yodel Pass solution dramatically improved our fans experience and improved our internal efficiencies by issuing digital passes instead of hang tags”
+08  Improving the part of the event that happens before the event  [H2]
+Direction: Final CTA: Explore Yodel Event Parking.
+For most spectators, parking is simply a step between arriving at a venue and enjoying the experience they came for.
+Behind that seemingly ordinary interaction is an operation involving credential preparation, purchasing channels, staff coordination, vehicle validation and resource management.
+The 2024 Belmont Stakes demonstrated how bringing those functions together could make a major event easier to operate.
+By connecting digital credential issuance, existing Ticketmaster purchases, mobile payments, validation and reporting, Yodel helped NYRA modernize parking without removing the flexibility required to serve its different audiences.
+For an organization delivering a world-class sporting event, the value was not simply in replacing paper with digital passes. It was in making the entire parking operation more manageable, from the weeks of preparation before the festival to the final vehicles arriving at Saratoga Race Course.
+CTA: Explore Yodel Event Parking → /areas-we-serve/parking; Read the Alaska DOT&PF case study → /resources/case-studies/alaska-dot
+PAGE 28  /  CONTENT SPECIFICATION
+Alaska DOT&PF Case Study
+URL  /resources/case-studies/alaska-dot
+Title tag  Alaska DOT Digital Toll Ticketing Case Study | Yodel  (52 characters)
+Meta description  Discover how Alaska DOT modernized Whittier Tunnel ticketing with digital passes, mobile validation and advance sales, moving 25% of sales online.  (146 characters)
+Primary search theme  Digital toll ticketing case study
+Supporting terms  Digital toll collection, prepaid vehicle trips, mobile toll payments, transportation ticketing
+Page intent  Customer story; evidence for agencies evaluating a comparable deployment.
+Schema  Article, BreadcrumbList
+Related subject matter  Source: Yodel_Alaska_DOTPF_Case_Study.pdf (December 2026). Reported results are from Yodel's existing customer stories and have not been independently audited.
+01  Hero  [H1]
+Direction: Panoramic tunnel and mountain photography. Key results: 25% of sales online.
+Modernizing one of Alaska's most important transportation corridors
+How Yodel helped the Anton Anderson Memorial Tunnel move beyond paper tickets, simplify commercial vehicle access and bring 25% of its sales online within the first year.
+Customer: Alaska Department of Transportation & Public Facilities
+Location: Whittier, Alaska
+Industry: Transportation and public infrastructure
+Solutions: Digital Ticketing, Yodel Portal, Yodel Wallet, Mobile Cashier and Analytics
+02  A transportation link unlike any other  [H2]
+Surrounded by mountains and overlooking the waters of Prince William Sound, Whittier is one of Alaska's most distinctive destinations. It serves as a gateway for cruise passengers, tourists, commercial operators and residents traveling between the coastal community and the rest of Alaska.
+Getting there by road involves passing through the Anton Anderson Memorial Tunnel, a 2.5-mile transportation corridor that holds the distinction of being the longest combined vehicle and railroad tunnel in North America.
+Originally constructed for railway operations, the tunnel was adapted to accommodate road traffic in 2000. Today, trains and vehicles share a single passage, operating according to carefully managed schedules.
+For the Alaska Department of Transportation & Public Facilities (DOT&PF), managing this infrastructure requires considerable coordination. Every vehicle must be classified correctly, its toll collected or validated, and its entry managed within the tunnel's operating schedule.
+Unlike a conventional toll road, where traffic can move continuously, the tunnel operates within scheduled access windows. Efficient toll collection is therefore an important part of preparing vehicles for their journey.
+Yet for years, the ticketing operation depended heavily on paper.
+03  When a paper ticket becomes an operational burden  [H2]
+Direction: Tollbooth and physical ticket imagery.
+For an occasional visitor, purchasing a physical ticket at the tollbooth might seem straightforward. For a commercial operator making regular trips through the tunnel, the experience was considerably more involved.
+Businesses purchased trips in bulk and distributed paper tickets to their drivers. As those tickets were used, the tunnel's staff maintained records of consumption. Replenishing a company's supply required another visit to the tollbooth.
+Different vehicle classifications added another layer of administration. A ticket issued for one category of vehicle was not necessarily appropriate for another. Staff needed to ensure that drivers presented the correct credentials while also maintaining accurate records of outstanding trips.
+The physical ticket was effectively carrying information that would have been far more useful in a digital account: who had purchased access, what had been purchased, how much had been used and what remained available.
+For commercial customers, this made managing transportation across multiple drivers and vehicles more complicated. For tollbooth attendants, each paper ticket introduced another administrative task into an already demanding operation.
+The challenge was compounded by the tunnel's remote location and limited network connectivity.
+Modernizing the system required an approach that could accommodate these conditions, rather than simply introducing an online payment page and expecting the existing processes to adapt around it.
+04  Building a digital experience around the operation  [H2]
+Direction: Portal, Wallet and Clover Flex screens.
+The Alaska DOT partnered with Yodel to introduce a connected ticketing system that would serve occasional travelers, commercial customers, toll attendants and facility managers.
+The objective was to move transactions away from the tollbooth wherever possible, while preserving the ability to purchase and validate access on arrival.
+This distinction was important. A digital-first transportation service still needs to accommodate people who arrive without an advance purchase. It also needs to work for businesses that approach ticketing very differently from individual travelers.
+Yodel provided a shared platform through which these different purchasing and validation requirements could be managed.
+### Moving purchases beyond the tollbooth
+Through a dedicated Yodel Portal, individuals and businesses gained the ability to purchase tunnel access before arriving.
+For commercial operators, advance purchasing addressed one of the most inconvenient aspects of the previous system. Businesses could replenish their available trips remotely rather than sending someone to the facility to obtain more paper tickets.
+Purchasing became an activity that could take place as part of planning a journey or managing a company's transportation requirements, rather than something that necessarily had to happen at the tunnel entrance.
+For the facility, every purchase completed in advance represented one less payment transaction for attendants to process when vehicles arrived.
+### Replacing physical tickets with digital credentials
+The introduction of Yodel Wallet and Yodel ID established a different way to manage purchased tunnel trips.
+Rather than relying on individual paper tickets, customers could access their digital credentials through their Yodel account. Toll attendants could validate access using a scannable code, with the appropriate trip applied according to the vehicle classification.
+The solution also accommodated offline wallet access, an important consideration given the tunnel's operating environment.
+For commercial businesses, the value extended well beyond replacing paper. Digital trip management gave them greater visibility into their drivers' activity and the remaining trips available to their organization.
+A company managing several vehicles could now make purchasing decisions based on its recorded usage, instead of relying on the movement and reconciliation of physical tickets.
+### Equipping toll attendants with the right tools
+Yodel introduced Clover Flex handheld devices to support the operation at the tollbooth.
+These devices brought payment collection, credential scanning and the management of prepaid trips into a connected workflow.
+An attendant could serve someone purchasing access on arrival or validate a customer who had already paid, without maintaining completely separate systems for each interaction.
+This was particularly valuable at a facility where the complexity of the transaction could vary considerably depending on whether the driver was an occasional visitor, a frequent traveler or a commercial customer using prepaid trips.
+05  Bringing greater visibility to the operation  [H2]
+Direction: Trip balances and transaction dashboards.
+Moving ticketing into a digital environment also changed the information available to facility management.
+Under a paper-based system, understanding sales and outstanding trips depended heavily on the quality and timeliness of manual records.
+With Yodel's reporting capabilities, the facility gained access to transaction activity, entrance records and unused trip balances.
+Outstanding balances are particularly relevant to an operation that sells access in advance. A purchase represents revenue received, but it also represents journeys that the customer has yet to make.
+Having visibility into both sides of that relationship helps managers understand how prepaid access is being used and supports more informed financial and operational oversight.
+For commercial customers, similar visibility made it easier to monitor consumption and determine when additional trips were required.
+06  The results: a more convenient and manageable operation  [H2]
+Direction: Testimonial: large editorial quotation.
+Within the first year of implementation, 25% of tunnel sales were completed online.
+The significance of this figure extends beyond digital adoption. A quarter of sales could now take place away from the tollbooth, allowing more of the interaction at the entrance to focus on validating access.
+The facility reported reduced transaction times and less administrative work associated with paper tickets and manual reconciliation.
+Commercial customers gained a more convenient way to purchase and manage trips, while facility managers received better information about revenue, entrance activity and outstanding balances.
+The implementation also preserved attended service for customers who preferred to purchase on arrival.
+As a result, the facility could modernize its operation without requiring every traveler to adopt the same purchasing behavior.
+“The Yodel Solution best fit our needs and transformed our operation”
+Gordon Burton, Facility Manager
+07  Modernization that respects the operating environment  [H2]
+Direction: Final CTA: Explore Yodel Ticketing.
+The experience at the Anton Anderson Memorial Tunnel demonstrates an important principle in public infrastructure technology: the solution needs to work around the realities of the operation.
+For the Alaska DOT, those realities included scheduled vehicle access, different toll classifications, commercial customers, remote connectivity and staffed tollbooths.
+By connecting advance purchasing, digital credentials, handheld validation and reporting, Yodel helped address these requirements within a single platform.
+The result was a more convenient experience for travelers, better tools for attendants and greater visibility for the people responsible for managing one of Alaska's most distinctive transportation corridors.
+CTA: Explore Yodel Ticketing → /products/ticketing; Read the Belmont Stakes case study → /resources/case-studies/belmont-stakes
 Pre-publication approval register
 Version 3 approval note: The expanded operational scenarios explain plausible buyer situations, not independently documented customer deployments. Product capabilities are based on the original draft and established Yodel product context. Approve all named deployments, figures, integration details, eligibility workflows, messaging, reporting and Chatterpillar functionality before launch. Search themes are editorial recommendations; no keyword-volume or Search Console data was provided.
 Internal only. The supplied draft is the evidence base for this rewrite, not an independently verified fact sheet. The following items must be resolved before publishing the corresponding claim or section. The copy already avoids absolute guarantees, pending releases and unconfirmed quantitative outcomes where possible.

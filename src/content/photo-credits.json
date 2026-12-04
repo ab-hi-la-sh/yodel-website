@@ -82,5 +82,47 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Anton_Anderson_Memorial_Tunnel_ENBLA01.jpg"
+ },
+ "museum-hall": {
+  "id": "f42027113",
+  "by": "Daderot",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_view_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00649.JPG"
+ },
+ "public-lido": {
+  "id": "f15840608",
+  "by": "David Sim",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brockwell_Park_Lido.jpg"
+ },
+ "race-finish": {
+  "id": "f194007188",
+  "by": "Estrogentildonna",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:GoldenTempo2026BelmontStakesFinishLine.jpg"
+ },
+ "race-paddock": {
+  "id": "f97750229",
+  "by": "traveljunction",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Horse_on_Paddock_of_Saratoga_Race_Course,_Saratoga_Springs,_NY,_KW_(15729073951).jpg"
+ },
+ "whittier-sound": {
+  "id": "f4348048",
+  "by": "Frank K.",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Looking_toward_Prince_William_Sound_and_Whittier_from_the_Portage_Pass_trail.jpg"
+ },
+ "tunnel-view": {
+  "id": "tunnel-view",
+  "by": "Diliff",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg"
  }
 }

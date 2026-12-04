@@ -27,6 +27,12 @@ export const PHOTOS = {
   'dp-beach-chairs': { w: 1920, h: 960, small: true, src: 'stand-in' },
   'mc-fee-booth': { w: 1920, h: 1280, small: true, src: 'stand-in' },
   'mc-tunnel': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'museum-hall': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'public-lido': { w: 1600, h: 1200, small: true, src: 'stand-in' },
+  'race-finish': { w: 1920, h: 1280, small: true, src: 'stand-in' },
+  'race-paddock': { w: 1600, h: 1067, small: true, src: 'stand-in' },
+  'whittier-sound': { w: 2400, h: 833, small: true, src: 'stand-in' },
+  'tunnel-view': { w: 1920, h: 1253, small: true, src: 'stand-in' },
 };
 
 export const ALT = {
@@ -42,6 +48,12 @@ export const ALT = {
   'entrance-station': 'Staffed entrance station at a recreation site',
   'fair-night': 'Fairground with rides and stalls lit up at night',
   'museum-gallery': 'Museum gallery with exhibits in glass cases',
+  'museum-hall': 'Bright museum hall with natural history displays',
+  'public-lido': 'Busy outdoor public pool on a summer day',
+  'race-finish': 'A thoroughbred and jockey at full gallop past the finish line at Saratoga Race Course',
+  'race-paddock': 'A racehorse led through the tree-lined paddock at Saratoga Race Course',
+  'tunnel-view': 'Yosemite Valley seen from Tunnel View, with El Capitan, Half Dome and Bridalveil Fall',
+  'whittier-sound': 'Snow-capped mountains above Prince William Sound near Whittier, Alaska',
   'outdoor-pool': 'Outdoor public swimming pool on a summer day',
   'public-pool': 'Swimmers in a public pool with water slides',
   'trailhead': 'Trail marker at a grassy trailhead',

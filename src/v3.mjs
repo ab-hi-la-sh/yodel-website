@@ -42,6 +42,7 @@ const ORG_NAMES = /^(Massachusetts DCR|Minnesota DNR|City of Long Beach, NY|Town
 
 function toModel(sec) {
   const s = { n: sec.n, dir: sec.dir, cls: [], paras: [], leads: [], cards: [], steps: [], marks: [], btns: [], scenarios: [] };
+  s.lines = sec.lines;
   if (sec.level === 1) s.h1 = enc(sec.title); else s.h2 = enc(sec.title);
   const plain = [];
   for (const line of sec.lines) {

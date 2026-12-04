@@ -35,7 +35,14 @@ import { makeEnforcement } from './src/enforcement.mjs';
 import { makeDiscountPass } from './src/discountpass.mjs';
 import { makeWallet } from './src/wallet.mjs';
 import { makeCashier } from './src/cashier.mjs';
+import { makeSolution } from './src/solutions.mjs';
 import { makeAnalytics } from './src/analytics.mjs';
+import { makeContact } from './src/contact.mjs';
+import { makeIndex } from './src/indexes.mjs';
+import { makeCases } from './src/casestudies.mjs';
+import { makeAbout } from './src/about.mjs';
+import { makeSupport } from './src/support.mjs';
+import { makePortal } from './src/portal.mjs';
 import { chalk } from './src/chalk.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -48,12 +55,13 @@ const FILES = {
   Enforcement: '06', Wallet: '07', Analytics: '08', MobileCashier: '09', Chatterpillar: '10',
   Areas: '11', Parks: '12', Beaches: '13', Parking: '14', Fairs: '15', Pools: '16',
   Museums: '17', Trails: '18', Resources: '19', Blog: '20', CaseStudies: '21',
-  Webinars: '22', Support: '23', About: '24', Contact: '25',
+  Webinars: '22', Support: '23', About: '24', Contact: '25', Portal: '26', BelmontStory: '27', AlaskaStory: '28',
 };
 const seo = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/content/seo.json'), 'utf8'));
 const byNum = Object.fromEntries(seo.map((p) => [p.num, p]));
 const urlOf = (file) => byNum[FILES[file]].url;
 const nameOf = (file) => byNum[FILES[file]].name;
+const hubspot = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/content/hubspot.json'), 'utf8'));
 const credits = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/content/photo-credits.json'), 'utf8'));
 
 // Design canvas image ids -> local photographs.
@@ -99,7 +107,7 @@ function picture(name, { eager = false, sizes = '(max-width: 900px) 100vw, 50vw'
 }
 
 const accordion = (items) => `<div class="yd-accordion">${items.map((it) =>
-  `<details${it.open ? ' open' : ''}><summary>${esc(it.title)}<span class="yd-accordion-sign" aria-hidden="true">+</span></summary><div class="yd-accordion-body">${esc(it.body)}</div></details>`).join('')}</div>`;
+  `<details${it.id ? ` id="${it.id}"` : ''}${it.open ? ' open' : ''}><summary>${esc(it.title)}<span class="yd-accordion-sign" aria-hidden="true">+</span></summary><div class="yd-accordion-body">${esc(it.body)}</div></details>`).join('')}</div>`;
 
 const FIELD_NAMES = {
   'Name': ['name', 'name'], 'Work email': ['email', 'email'], 'Agency or organization': ['organization', 'organization'],
@@ -510,6 +518,21 @@ const HOME_ORDER = ['01', '04', '02', '05']; // film, Pay by Plate, logos, produ
 
 function renderV3(model, file) {
   const pick = makePicker(file);
+  if (file === 'Contact') return makeContact({ button, esc, hubspot })(model.sections);
+  if (file === 'Portal') return makePortal({ button })(model.sections);
+  if (file === 'Support') return makeSupport({ button, esc, accordion, hubspot })(model.sections);
+  if (file === 'About') {
+    const logos = LOGO_ORDER.map((m) => ({ name: m, file: LOGOS[m][0], w: LOGOS[m][1], h: LOGOS[m][2] }));
+    return makeAbout({ button, picture, logos })(model.sections);
+  }
+  if (file === 'CaseStudies' || file === 'BelmontStory' || file === 'AlaskaStory') {
+    const logos = LOGO_ORDER.map((m) => ({ name: m, file: LOGOS[m][0], w: LOGOS[m][1], h: LOGOS[m][2] }));
+    return makeCases(file, { button, picture, esc, logos })(model.sections);
+  }
+  if (['Products', 'Areas', 'Resources'].includes(file)) {
+    const logos = LOGO_ORDER.map((m) => ({ name: m, file: LOGOS[m][0], w: LOGOS[m][1], h: LOGOS[m][2] }));
+    return makeIndex(file, { button, picture, faqSection, cta, v3Buttons, logos })(model.sections);
+  }
   flip = false;
   let list = model.sections.map((s) => ({ ...s }));
   if (file === 'Main') {
@@ -517,6 +540,7 @@ function renderV3(model, file) {
     list = [...first, ...list.filter((s) => !HOME_ORDER.includes(s.n))];
   }
   assignGrounds(list);
+  const sol = makeSolution(file, { paras, buttons, picture, faqSection });
   let lastText = false;
   const out = list.map((s, i) => {
     const wasText = lastText;
@@ -526,6 +550,7 @@ function renderV3(model, file) {
     s.btns = v3Buttons(s.btns, i === 0 ? 'hero' : last && !s.faq ? 'cta' : 'section');
     // Linked cards carry the document's shared secondary action, "Explore [product / solution]".
     s.cards.forEach((c) => { if (c.a.href) c.a['link-label'] = `Explore ${c.a.title}`; });
+    if (sol) { const r = sol(s, last); if (r) return r; }
     if (file === 'PayByPlate') { const r = makePayByPlate({ paras, buttons, picture, faqSection, cta })(s, last); if (r) return r; }
     if (file === 'DiscountPass') { const r = makeDiscountPass({ paras, buttons, picture, faqSection })(s); if (r) return r; }
     if (file === 'Wallet') { const r = makeWallet({ paras, buttons, picture, faqSection })(s); if (r) return r; }
@@ -615,7 +640,7 @@ function renderMain(src, file) {
 const NAV = [
   { label: 'Products', file: 'Products', menu: ['PayByPlate', 'Ticketing', 'DiscountPass', 'Enforcement', 'Wallet', 'Analytics', 'MobileCashier', 'Chatterpillar'] },
   { label: 'Solutions', file: 'Areas', menu: ['Parks', 'Beaches', 'Parking', 'Fairs', 'Pools', 'Museums', 'Trails'] },
-  { label: 'Resources', file: 'Resources', menu: ['Blog', 'CaseStudies', 'Webinars', 'Support'] },
+  { label: 'Resources', file: 'Resources', menu: ['Portal', 'Blog', 'CaseStudies', 'Webinars', 'Support'] },
   { label: 'About', file: 'About' },
   { label: 'Contact', file: 'Contact' },
 ];
@@ -643,6 +668,7 @@ const NAV_DESC = {
   CaseStudies: 'How agencies use Yodel',
   Webinars: 'Sessions with the Yodel team',
   Support: 'Help for agencies and visitors',
+  Portal: 'Buy, find and use your tickets and passes',
 };
 const NAV_FOOT = { Products: 'Explore all products', Areas: 'Explore all solutions', Resources: 'Explore all resources' };
 function navTile(f, cur) {
@@ -655,9 +681,17 @@ function header(current) {
   const items = NAV.map((n) => {
     if (!n.menu) return `<li class="nav-item"><a href="${urlOf(n.file)}"${cur(n.file)}>${n.label}</a></li>`;
     const id = 'menu-' + slug(n.label);
-    const feat = n.file === 'Products' ? 'PayByPlate' : null;
+    const feat = { Products: 'PayByPlate', Resources: 'Portal' }[n.file] || null;
     const tiles = n.menu.map((f) => f === 'Chatterpillar' ? navTile(f, cur).replace('<li>', '<li class="mega-wide">').replace('</span></span></a>', '</span></span><span class="mega-chat" aria-hidden="true"><span class="mc-q">Is the lot open today?</span><span class="mc-a"><b></b><b></b><b></b></span></span></a>') : f === feat ? navTile(f, cur).replace('<li>', '<li class="mega-sm">') : navTile(f, cur)).join('');
-    const feature = feat ? `<a class="mega-feature" href="${urlOf(feat)}"${cur(feat)}><span class="mega-feature-plate" aria-hidden="true"><i>•••</i>X6E</span><span class="mega-name">${nameOf(feat)}</span><span class="mega-desc">${NAV_DESC[feat]}</span></a>` : '';
+    // The featured card in a menu: a whole card that reads as a link, with its own action pill.
+    const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+    const featArt = {
+      PayByPlate: '<span class="mega-feature-plate" aria-hidden="true"><i>•••</i>X6E<span class="mega-scan"></span></span>',
+      Portal: '<span class="mega-portal" aria-hidden="true"><span class="mp-ph"><span class="mp-top"><b></b><i></i></span><span class="mp-pass"><small>Day-use pass</small><span class="mp-qr"></span></span><span class="mp-btn">Check-In</span></span></span>',
+    };
+    const featTag = { PayByPlate: 'Flagship', Portal: 'For visitors' };
+    const featCta = { PayByPlate: 'Explore Pay by Plate', Portal: 'See how it works' };
+    const feature = feat ? `<a class="mega-feature mega-feature-${slug(nameOf(feat))}" href="${urlOf(feat)}"${cur(feat)}><span class="mega-tag">${featTag[feat]}</span>${featArt[feat]}<span class="mega-name">${nameOf(feat)}</span><span class="mega-desc">${NAV_DESC[feat]}</span><span class="mega-feature-cta">${featCta[feat]}${arrow}</span></a>` : '';
     return `<li class="nav-item has-menu"><a href="${urlOf(n.file)}"${cur(n.file)}>${n.label}</a>` +
       `<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="${id}"><span class="sr-only">${n.label} menu</span>${chevron}</button>` +
       `<div class="menu mega mega-${slug(n.label)}" id="${id}"><div class="mega-body">${feature}<ul class="mega-tiles">${tiles}</ul></div>` +
@@ -694,7 +728,7 @@ function footer() {
 </div><div class="ft-base"><p class="line">Yodel Pass | Digital ticketing, passes and access management.</p>${creditLine()}</div></div></footer>`;
 }
 
-const PARENT = { '/products': 'Products', '/areas-we-serve': 'Areas', '/resources': 'Resources' };
+const PARENT = { '/products': 'Products', '/areas-we-serve': 'Areas', '/resources': 'Resources', '/resources/case-studies': 'CaseStudies' };
 function jsonLd(file) {
   const p = byNum[FILES[file]];
   const url = ORIGIN + (p.url === '/' ? '/' : p.url);
@@ -705,12 +739,13 @@ function jsonLd(file) {
     else if (type === 'WebSite') graph.push({ '@type': 'WebSite', '@id': ORIGIN + '/#website', name: 'Yodel Pass', url: ORIGIN + '/', publisher: { '@id': org['@id'] } });
     else if (type === 'BreadcrumbList') {
       const crumbs = [{ name: 'Home', url: ORIGIN + '/' }];
-      const parentPath = Object.keys(PARENT).find((k) => p.url.startsWith(k + '/'));
-      if (parentPath) crumbs.push({ name: nameOf(PARENT[parentPath]), url: ORIGIN + parentPath });
+      for (const k of Object.keys(PARENT).filter((k) => p.url.startsWith(k + '/'))) crumbs.push({ name: nameOf(PARENT[k]), url: ORIGIN + k });
       crumbs.push({ name: p.name, url });
       graph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
     } else if (type === 'SoftwareApplication') {
       graph.push({ '@type': 'SoftwareApplication', '@id': url + '#software', name: p.name, url, description: p.description, applicationCategory: 'BusinessApplication', operatingSystem: 'Web browser', publisher: { '@id': org['@id'] } });
+    } else if (type === 'Article') {
+      graph.push({ '@type': 'Article', '@id': url + '#article', headline: p.title.replace(/ \| Yodel$/, ''), description: p.description, url, inLanguage: 'en-US', author: { '@id': org['@id'] }, publisher: { '@id': org['@id'] }, isPartOf: { '@id': ORIGIN + '/#website' } });
     } else graph.push({ '@type': type, '@id': url + '#page', url, name: p.title, description: p.description, isPartOf: { '@id': ORIGIN + '/#website' } });
   }
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
@@ -746,7 +781,7 @@ function page(file, main) {
 <link rel="stylesheet" href="/assets/css/yodel.css?v=${VER}">
 <script type="application/ld+json">${jsonLd(file)}</script>
 <script src="/assets/js/site.js?v=${VER}" defer></script>
-</head>
+${hubspot.portalId && hubspot.loadTrackingCode ? `<script id="hs-script-loader" src="https://js.hs-scripts.com/${hubspot.portalId}.js" async defer></script>\n` : ''}</head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="chalk-rough" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.3" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".8 .4" numOctaves="2" seed="11" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -.25" result="grain"/><feComposite in="d" in2="grain" operator="in" result="chalk"/><feGaussianBlur in="chalk" stdDeviation=".7" result="dust"/><feComponentTransfer in="dust" result="dust2"><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode in="dust2"/><feMergeNode in="chalk"/></feMerge></filter></svg>
 <div class="y">

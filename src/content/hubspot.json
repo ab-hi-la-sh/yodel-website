@@ -1,0 +1,11 @@
+{
+  "_note": "HubSpot account and form IDs for the contact page. Fill these in and rebuild: the forms then submit to HubSpot instead of Netlify. Each form in HubSpot must contain the fields listed under fields, using these internal names.",
+  "portalId": "",
+  "forms": { "demo": "", "general": "", "support": "" },
+  "loadTrackingCode": true,
+  "fields": {
+    "demo": ["firstname", "lastname", "email", "company", "location_type (custom dropdown)", "message"],
+    "general": ["firstname", "lastname", "email", "company", "message"],
+    "support": ["firstname", "lastname", "email", "phone", "venue_name (custom single-line text)", "purchase_date (custom date picker)", "message"]
+  }
+}

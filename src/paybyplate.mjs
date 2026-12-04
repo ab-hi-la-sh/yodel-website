@@ -249,7 +249,7 @@ ${stops}
       [`<div class="pb-way-v pb-way-season">${months}<span>Renewal</span></div>`, a[0]],
       [`<div class="pb-way-v pb-spread">${Array.from({ length: 9 }, (_, i) => `<span class="${[0, 4].includes(i) ? 'first' : ''}" style="--i:${i}"></span>`).join('')}</div>`, a[1]],
     ].map(([v, t]) => `<li class="pb-way"><!--mock--><div aria-hidden="true">${v}</div><!--/mock--><p>${t}</p></li>`).join('');
-    const tags = [['ma-dcr', 'Massachusetts DCR'], ['babylon', 'Town of Babylon, NY']].map(([f, n]) => `<li class="pb-ag"><span class="pb-ag-hole"></span><img src="/assets/logos/${f}.webp" alt="" loading="lazy" decoding="async"><span>${n}</span></li>`).join('');
+    const tags = [['ma-dcr', 'Massachusetts DCR', 169, 200], ['babylon', 'Town of Babylon, NY', 198, 200]].map(([f, n, w, h]) => `<li class="pb-ag"><span class="pb-ag-hole"></span><img src="/assets/logos/${f}.webp" width="${w}" height="${h}" alt="" loading="lazy" decoding="async"><span>${n}</span></li>`).join('');
     const items = ['Pass types', 'Eligible vehicles', 'Fee schedules', 'Visitor instructions', 'Validation process'];
     const v1 = `<div class="pbl pbl-setup"><div class="pbl-top"><strong>Program setup</strong><span class="pbl-pct"><i></i></span></div><ul>${items.map((t, i) => `<li style="--i:${i}"><span class="pb-box">${svg(I.check)}</span>${t}</li>`).join('')}</ul></div>`;
     const checks = [[I.camera, 'Equipment'], [I.signal, 'Connectivity'], [I.user, 'Staff roles']];

@@ -125,8 +125,8 @@
   "num": "12",
   "name": "Parks",
   "url": "/areas-we-serve/parks",
-  "title": "Park Pass & Vehicle Permit Software | Yodel",
-  "description": "Manage annual park permits, day-use fees, timed reservations and eligibility-based passes. Collect payments online and validate access in the field.",
+  "title": "Park Ticketing & Digital Pass Management | Yodel",
+  "description": "Manage park entry, day-use fees, annual vehicle permits and timed reservations with Yodel. Simplify fee collection and mobile validation across locations.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -137,7 +137,7 @@
   "name": "Beaches",
   "url": "/areas-we-serve/beaches",
   "title": "Beach Pass & Parking Permit Software | Yodel",
-  "description": "Sell daily and seasonal beach passes, digital badges and parking permits. Manage resident eligibility online and validate access on arrival.",
+  "description": "Sell daily and seasonal beach passes, verify resident eligibility online and manage beach parking permits and mobile admission with Yodel.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -147,8 +147,8 @@
   "num": "14",
   "name": "Parking",
   "url": "/areas-we-serve/parking",
-  "title": "Parking Permit Management for Public Lots | Yodel",
-  "description": "Manage daily parking, annual permits and resident rates across public lots. Offer plate-linked digital passes and mobile validation with Yodel.",
+  "title": "Digital Parking Permit & Payment Software | Yodel",
+  "description": "Manage daily parking, annual permits, resident eligibility and license plate validation across public parking locations with Yodel.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -159,7 +159,7 @@
   "name": "Fairs and Festivals",
   "url": "/areas-we-serve/fairs-and-festivals",
   "title": "Fair & Festival Ticketing Software | Yodel",
-  "description": "Sell admission, parking and event extras in one checkout. Manage capacity, validate digital tickets and support on-site sales with Yodel.",
+  "description": "Sell fair and festival admission, parking and ride credits online or on site. Manage capacity, scan digital tickets and review event activity with Yodel.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -169,8 +169,8 @@
   "num": "16",
   "name": "Pools",
   "url": "/areas-we-serve/pools",
-  "title": "Public Pool Pass & Admission Software | Yodel",
-  "description": "Sell digital pool admission and multi-visit passes. Manage resident rates, session capacity and front-desk validation through Yodel.",
+  "title": "Pool Admission & Digital Punch Card Software | Yodel",
+  "description": "Manage public pool admission, digital visit packs, resident rates and session capacity with Yodel. Simplify repeat visits and front-desk ticketing.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -180,8 +180,8 @@
   "num": "17",
   "name": "Museums",
   "url": "/areas-we-serve/museums",
-  "title": "Museum & Attraction Ticketing Software | Yodel",
-  "description": "Sell general admission, timed tickets and free reservations for museums and attractions. Manage capacity, add-ons and mobile entry validation.",
+  "title": "Museum Ticketing & Timed Entry Software | Yodel",
+  "description": "Sell museum admission, manage timed entry and offer digital tickets and on-site purchases with Yodel. Configure free reservations and admission add-ons.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -191,8 +191,8 @@
   "num": "18",
   "name": "Trails",
   "url": "/areas-we-serve/trails",
-  "title": "Trailhead Fee Collection & Parking Passes | Yodel",
-  "description": "Collect day-use fees and eligible parking payments at trailheads. Offer advance purchases, QR signs and plate-linked vehicle passes with Yodel.",
+  "title": "Trailhead Parking Pass & Fee Collection | Yodel",
+  "description": "Collect trailhead parking and day-use fees through QR-linked digital passes. Manage vehicle permits and mobile validation at remote recreation sites with Yodel.",
   "schema": [
    "WebPage",
    "BreadcrumbList"
@@ -246,10 +246,10 @@
   "num": "23",
   "name": "Support",
   "url": "/support",
-  "title": "Yodel Support: Passes, Tickets & Accounts | Yodel",
-  "description": "Find your Yodel pass, manage a vehicle, understand transfer rules or get help with a purchase. Support for visitors and agency staff.",
+  "title": "Yodel Support | Help with Tickets, Passes & Your Account",
+  "description": "Get help with Yodel Portal, digital tickets, parking passes, account access, payments and product support. Find answers or contact our support team.",
   "schema": [
-   "WebPage",
+   "ContactPage",
    "BreadcrumbList"
   ]
  },
@@ -273,6 +273,39 @@
   "description": "Book a Yodel demo to explore ticketing, digital passes, parking and visitor services. Contact the team about your organization's requirements.",
   "schema": [
    "ContactPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "26",
+  "name": "Yodel Portal",
+  "url": "/yodel-portal",
+  "title": "Yodel Portal | Buy, Manage and Use Tickets & Passes",
+  "description": "Buy and manage Yodel passes, access your wallet and learn how to sign in, check in, transfer tickets, use offline mode and print your Yodel ID.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "27",
+  "name": "Belmont Stakes Case Study",
+  "url": "/resources/case-studies/belmont-stakes",
+  "title": "Belmont Stakes Digital Parking Case Study | Yodel",
+  "description": "Discover how NYRA replaced over 20,000 physical parking credentials and streamlined parking operations at the 2024 Belmont Stakes with Yodel.",
+  "schema": [
+   "Article",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "28",
+  "name": "Alaska DOT&PF Case Study",
+  "url": "/resources/case-studies/alaska-dot",
+  "title": "Alaska DOT Digital Toll Ticketing Case Study | Yodel",
+  "description": "Discover how Alaska DOT modernized Whittier Tunnel ticketing with digital passes, mobile validation and advance sales, moving 25% of sales online.",
+  "schema": [
+   "Article",
    "BreadcrumbList"
   ]
  }
