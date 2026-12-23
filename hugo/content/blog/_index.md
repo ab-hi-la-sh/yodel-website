@@ -1,0 +1,17 @@
+---
+title: "Blog"
+layout: "blogindex"
+url: "/blog.html"
+path: "/blog"
+navCurrent: ["/blog"]
+hero: {"h1":"The Yodel blog","lead":"Practical perspectives on visitor access, park operations and the technology behind better-run public spaces."}
+listTitle: "Featured articles"
+filterTitle: "Browse by topic"
+topics: ["Ticketing and passes","Parking and enforcement","Parks and beaches","Eligibility programs","Visitor services","Procurement"]
+more: {"title":"More than product updates","text":"The work of running a public venue changes throughout the year. Before a season opens, teams are preparing pricing, permit rules and staffing. During peak periods, they are managing demand and helping visitors. Afterward, they are reviewing revenue, access and operational issues. The Yodel blog explores these questions through practical guides, customer experiences and explanations of the technology behind digital access. Choose a topic to find the material relevant to your operation."}
+close: {"title":"Keep exploring","text":["Explore examples from agencies that have put digital access into practice, or join an upcoming Yodel webinar."],"links":[{"text":"Customer stories","href":"/resources/case-studies"},{"text":"Webinars","href":"/resources/webinars"}]}
+page2: {"hero":{"h1":"The Yodel blog","lead":"Practical perspectives on visitor access, park operations and the technology behind better-run public spaces."},"listTitle":"More articles","close":{"title":"Keep exploring","text":["Explore examples from agencies that have put digital access into practice, or join an upcoming Yodel webinar."],"links":[{"text":"Customer stories","href":"/resources/case-studies"},{"text":"Webinars","href":"/resources/webinars"}]},"description":"More practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services.","jsonld":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https://yodelpass.com/blog/page/2#page\",\"url\":\"https://yodelpass.com/blog/page/2\",\"name\":\"The Yodel Blog, Page 2 | Yodel\",\"description\":\"More practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services.\",\"isPartOf\":{\"@id\":\"https://yodelpass.com/#website\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://yodelpass.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://yodelpass.com/blog\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Blog, page 2\",\"item\":\"https://yodelpass.com/blog/page/2\"}]}]}"}
+seoTitle: "Parks & Recreation Technology Blog | Yodel"
+description: "Practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services."
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Blog\",\"@id\":\"https://yodelpass.com/blog#page\",\"url\":\"https://yodelpass.com/blog\",\"name\":\"Parks & Recreation Technology Blog | Yodel\",\"description\":\"Practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services.\",\"isPartOf\":{\"@id\":\"https://yodelpass.com/#website\"}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://yodelpass.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\",\"item\":\"https://yodelpass.com/blog\"}]}]}"
+---

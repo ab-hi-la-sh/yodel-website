@@ -1,0 +1,3 @@
+{{- $parts := split .name " " -}}{{- $ini := "" -}}{{- range first 2 $parts }}{{ $ini = printf "%s%s" $ini (upper (substr . 0 1)) }}{{ end -}}
+<span class="bl-av {{ .cls }}" aria-hidden="true">{{ $ini }}</span>
+{{- /**/ -}}

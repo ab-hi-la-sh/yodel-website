@@ -1,0 +1,35 @@
+{{/* The blog index, page 1 (/blog) and pages 2+ (/blog/page/N, made by content/blog/_content.gotmpl).
+     Page 1 carries every card, later pages' cards hidden, so the topic filter can show every match;
+     /blog/page/N carries its own cards for visitors without JavaScript and for search engines.
+     The wording comes from content/blog/_index.md; labels from data/blog.json. */}}
+{{ define "main" }}
+{{- $U := hugo.Data.blog.ui -}}
+{{- $S := site.GetPage "/blog" -}}
+{{- $n := .Params.pageNo | default 1 -}}
+{{- $per := site.Params.blogPerPage | default 6 -}}
+{{- $all := (where (where site.RegularPages "Section" "blog") "Params.listing" "ne" true).ByDate.Reverse -}}
+{{- $featured := index (where $all "Params.featured" true) 0 | default (index $all 0) -}}
+{{- $rest := slice -}}{{- range $all }}{{ if ne .RelPermalink $featured.RelPermalink }}{{ $rest = $rest | append . }}{{ end }}{{ end -}}
+{{- $pages := int (math.Ceil (div (float (len $rest)) $per)) -}}
+{{- $hero := cond (eq $n 1) $S.Params.hero $S.Params.page2.hero -}}
+<section class="bl-hero g-paper" data-enter><div class="in">
+<div class="bl-hero-head"><h1>{{ $hero.h1 }}</h1><p class="lead">{{ $hero.lead }}</p></div>
+{{ if eq $n 1 }}{{ with $featured }}{{ $a := index hugo.Data.blog.authors .Params.author }}<article class="bl-feat">
+<a class="bl-feat-img" href="{{ partial "path.html" . }}" tabindex="-1" aria-hidden="true">{{ partial "picture.html" (dict "name" .Params.photo "eager" true "sizes" "(max-width: 900px) 100vw, 60vw" "alt" "") }}</a>
+<div class="bl-feat-txt"><span class="bl-feat-k">{{ $U.featured }}</span><span class="bl-topic">{{ .Params.topic }}</span><h2><a href="{{ partial "path.html" . }}">{{ .Title }}</a></h2><p>{{ .Description }}</p>
+<div class="bl-byline">{{ partial "blog/avatar.html" (dict "name" $a.name) }}<span class="bl-by-name">{{ $a.name }}</span>{{ partial "blog/meta.html" . }}</div>
+<a class="yd-btn yd-btn-primary" href="{{ partial "path.html" . }}">{{ $U.readArticle }}</a></div></article>{{ end }}{{ end }}</div></section>
+<section class="sec g-white bl-list" id="articles" data-blog-list><div class="in">
+<div class="bl-list-head"><h2>{{ cond (eq $n 1) $S.Params.listTitle $S.Params.page2.listTitle }}</h2><div class="bl-filter"><h2 class="bl-filter-h">{{ $S.Params.filterTitle }}</h2><ul class="bl-chips" role="list"><li><a class="bl-chip" href="/blog#articles" data-topic="" aria-pressed="true">{{ $U.allTopics }}</a></li>{{ range $S.Params.topics }}<li><a class="bl-chip" href="/blog?topic={{ partial "blog/slug.html" . }}#articles" data-topic="{{ partial "blog/slug.html" . }}" aria-pressed="false">{{ . }}</a></li>{{ end }}</ul></div></div>
+<ul class="bl-grid" role="list">
+{{- if eq $n 1 }}{{ partial "blog/card.html" (dict "p" $featured "page" 0 "hidden" true) }}{{ end -}}
+{{- range $i, $p := $rest }}{{ $pg := add (div $i $per) 1 }}{{ if eq $n 1 }}{{ partial "blog/card.html" (dict "p" $p "page" $pg "hidden" (gt $pg 1)) }}{{ else if eq $pg $n }}{{ partial "blog/card.html" (dict "p" $p "page" $n) }}{{ end }}{{ end -}}
+</ul>
+<p class="bl-empty" hidden data-blog-empty>{{ $U.noResults }}</p>
+{{ if gt $pages 1 }}<nav class="bl-pager" aria-label="{{ $U.pagination }}">
+{{ if gt $n 1 }}<a class="bl-pg-step" href="{{ cond (eq $n 2) "/blog" (printf "/blog/page/%d" (sub $n 1)) }}#articles" rel="prev">{{ $U.previous }}</a>{{ else }}<span class="bl-pg-step" aria-disabled="true">{{ $U.previous }}</span>{{ end }}
+<ol>{{ range seq $pages }}<li><a href="{{ cond (eq . 1) "/blog" (printf "/blog/page/%d" .) }}#articles"{{ if eq . $n }} aria-current="page"{{ end }}>{{ . }}</a></li>{{ end }}</ol>
+{{ if lt $n $pages }}<a class="bl-pg-step" href="/blog/page/{{ add $n 1 }}#articles" rel="next">{{ $U.next }}</a>{{ else }}<span class="bl-pg-step" aria-disabled="true">{{ $U.next }}</span>{{ end }}</nav>{{ end }}</div></section>
+{{ if eq $n 1 }}{{ with $S.Params.more }}<section class="sec g-sun bl-more"><div class="in"><h2>{{ .title }}</h2><p>{{ .text }}</p></div></section>{{ end }}{{ end }}
+{{ $c := cond (eq $n 1) $S.Params.close $S.Params.page2.close }}<section class="sec g-forest forest bl-close"><div class="in"><h2>{{ $c.title }}</h2>{{ range $c.text }}<p>{{ . }}</p>{{ end }}<div class="row ">{{ range $i, $b := $c.links }}<a class="yd-btn {{ cond (eq $i 0) "yd-btn-sun" "yd-btn-outline" }} yd-btn-lg" href="{{ $b.href }}">{{ $b.text }}</a>{{ end }}</div></div></section>
+{{ end }}

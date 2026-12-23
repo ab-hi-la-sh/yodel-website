@@ -1,0 +1,21 @@
+{{- /* Designed pages carry their structured data in front matter (jsonld). Blog articles and
+     the blog index pages build theirs here. */ -}}
+{{- $origin := site.Params.origin -}}
+{{- $path := partial "path.html" . -}}
+{{- $org := dict "@type" "Organization" "@id" (printf "%s/#organization" $origin) -}}
+{{- if and (eq .Section "blog") .IsPage (not .Params.listing) -}}
+  {{- $url := printf "%s%s" $origin $path -}}
+  {{- $graph := slice
+      (dict "@type" "BlogPosting" "@id" (printf "%s#article" $url) "headline" .Title "description" .Description "url" $url "inLanguage" "en-US" "datePublished" (.Date.Format "2006-01-02") "image" (printf "%s/assets/img/%s.webp" $origin .Params.photo) "author" (dict "@id" (index $org "@id")) "publisher" (dict "@id" (index $org "@id")) "isPartOf" (dict "@id" (printf "%s/blog#page" $origin)))
+      (dict "@type" "BreadcrumbList" "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (printf "%s/" $origin))
+        (dict "@type" "ListItem" "position" 2 "name" "Blog" "item" (printf "%s/blog" $origin))
+        (dict "@type" "ListItem" "position" 3 "name" .Title "item" $url))) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
+{{- else if .Params.listing -}}
+{{- /* Blog page N: page 2's structured data with its number changed. */ -}}
+{{- $j := (site.GetPage "/blog").Params.page2.jsonld | replaceRE "page/2" (printf "page/%d" .Params.pageNo) | replaceRE "Page 2" (printf "Page %d" .Params.pageNo) -}}
+<script type="application/ld+json">{{ $j | safeJS }}</script>
+{{- else if .Params.jsonld -}}
+<script type="application/ld+json">{{ .Params.jsonld | safeJS }}</script>
+{{- end -}}

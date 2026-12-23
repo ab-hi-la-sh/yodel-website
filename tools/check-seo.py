@@ -14,6 +14,8 @@ Site-wide:
 Usage: python3 tools/check-seo.py
 """
 import html, json, re, pathlib, sys
+# Older pages kept live but pointing their canonical at the page that replaced them (build.mjs).
+SUPERSEDED = {"/areas-we-serve/fairs-and-festivals": "/ticketing/solutions/fairs-and-festivals", "/areas-we-serve/museums": "/ticketing/solutions/museums-and-attractions"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 seo = json.loads((ROOT / "src/content/seo.json").read_text(encoding="utf-8"))
@@ -54,7 +56,8 @@ for url, (p, src) in pages.items():
     d = re.search(r'<meta name="description" content="([^"]*)"', head)
     if not d or html.unescape(d.group(1)) != p["description"]: bad("meta description differs from the brief")
     c = re.search(r'<link rel="canonical" href="([^"]*)"', head)
-    if not c or not c.group(1).endswith(p["url"] if p["url"] != "/" else "/"): bad(f"canonical {c and c.group(1)}")
+    want = SUPERSEDED.get(p["url"], p["url"])
+    if not c or not c.group(1).endswith(want if want != "/" else "/"): bad(f"canonical {c and c.group(1)}")
     og = re.search(r'<meta property="og:url" content="([^"]*)"', head)
     if c and og and og.group(1) != c.group(1): bad("og:url differs from canonical")
     # Schema
@@ -124,13 +127,14 @@ for url, (p, src) in pages.items():
 sm = (DIST / "sitemap.xml").read_text(encoding="utf-8") if (DIST / "sitemap.xml").exists() else ""
 locs = {re.sub(r"^https?://[^/]+", "", x) or "/" for x in re.findall(r"<loc>([^<]*)</loc>", sm)}
 for p in seo:
-    if p["url"] not in locs: problems.append(f"sitemap.xml is missing {p['url']}")
+    if p["url"] not in locs and p["url"] not in SUPERSEDED: problems.append(f"sitemap.xml is missing {p['url']}")
 for l in locs - {p["url"] for p in seo}: problems.append(f"sitemap.xml lists {l}, which is not a page")
 robots = (DIST / "robots.txt").read_text(encoding="utf-8") if (DIST / "robots.txt").exists() else ""
 noindex = sum('content="noindex' in s for _, s in pages.values())
 notes.append(f"staging: {noindex}/{len(pages)} pages carry noindex; robots.txt: {robots.strip().splitlines()[:2]}")
 titles = {}
-for _, (p, _) in pages.items(): titles.setdefault(p["title"], []).append(p["url"])
+for _, (p, _) in pages.items():
+    if p["url"] not in SUPERSEDED: titles.setdefault(p["title"], []).append(p["url"])
 for t_, us in titles.items():
     if len(us) > 1: problems.append(f"duplicate title {t_!r} on {us}")
 

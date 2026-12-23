@@ -66,11 +66,11 @@ export function makeHome(h) {
       return `<li class="pm-pin pm-${side} pm-${v}" style="--x:${px}%;--y:${py}%"><button class="pm-btn" type="button" aria-expanded="false" aria-controls="pm-card-${i}"><span class="pm-dot" aria-hidden="true"></span><span class="pm-name">${c.a.title}</span></button>` +
         `<div class="pm-card" id="pm-card-${i}"><button class="pm-x" type="button" aria-label="Close ${c.a.title}">${x}</button><h3>${c.a.title}</h3><p>${c.body}</p><a class="pm-link" href="${esc(c.a.href)}">${c.a['link-label']}</a></div></li>`;
     }).join('');
-    return `<section class="sec pm-sec ${g}" data-places><div class="in">
-<div class="pm-head"><h2>${s.h2}</h2>${buttons(s.btns)}</div>
-${chalk('Click a place to explore', 'dr', 'chalk-map')}
+    return `<section class="sec pm-sec ${g}" id="solutions" data-places><div class="in">
+<div class="pm-head"><h2>${s.h2}</h2>${paras(s.paras)}${buttons(s.btns)}</div>
+${chalk('Click a place to explore', 'dl', 'chalk-map')}
 <div class="pm-frame"><div class="pm-scroll"><div class="pm-map">
-<img src="/assets/img/places-map.webp" srcset="/assets/img/places-map-900.webp 900w, /assets/img/places-map.webp 1672w" sizes="(max-width: 700px) 900px, 100vw" width="1672" height="941" alt="Illustrated map of a recreation area with a trail, lake park, beach, parking lot, museum, fair and public pool" loading="lazy" decoding="async">
+<img src="/assets/img/places-map.webp" srcset="/assets/img/places-map-900.webp 900w, /assets/img/places-map.webp 1672w" sizes="(max-width: 700px) 900px, 100vw" width="1672" height="941" alt="Illustrated map of a recreation area with a trail, lake park, beach, parking lot and public pool" loading="lazy" decoding="async">
 <ul class="pm-pins">${pins}</ul></div></div></div>
 </div></section>`;
   }
@@ -131,7 +131,7 @@ ${chalk('Click a place to explore', 'dr', 'chalk-map')}
     return `<section class="sec ch-sec ${g}" data-chat><div class="in">
 ${meet}
 <div class="ch-grid"><div class="ch-copy"><h2>${s.h2}</h2>${paras(s.paras)}</div>
-<div class="ch-stage"><div class="ch-photo">${picture('visitor-desk', { sizes: '(max-width: 900px) 100vw, 50vw' })}<span class="ch-closed" aria-hidden="true">${status('pending', 'Office closed')}</span></div><!--mock-->${demo}<!--/mock-->${chalk('Try a question', 'r', 'chalk-ch')}</div></div>
+<div class="ch-stage"><div class="ch-photo">${picture('visitor-desk', { sizes: '(max-width: 900px) 100vw, 50vw' })}<span class="ch-closed" aria-hidden="true">${status('pending', 'Office closed')}</span></div><!--mock-->${demo}<!--/mock-->${chalk('Try a question', 'r', 'chalk-ch', { aim: '.ch-ask' })}</div></div>
 </div></section>`;
   }
 
@@ -149,7 +149,7 @@ ${meet}
     const pass = `<div class="lw-art lw-pass" aria-hidden="true">${phone(screens.ticket('Day-use vehicle pass', 'Linked to plate ••• 4821', 'Digital pass'))}</div>`;
     const col = (cls, art, ss, chipList) => `<article class="lw-col ${cls}"><!--mock-->${art}<!--/mock--><p class="lw-lead">${ss[0]}</p><p class="lw-body">${ss.slice(1).join(' ')}</p><!--mock-->${chipList}<!--/mock--></article>`;
     return `<section class="sec lw-sec ${g}" data-lw data-mode="paper"><div class="in">
-<div class="lw-top"><h2>${s.h2}</h2><div class="lw-ctl">${chalk('Flip it', 'r', 'chalk-lw')}<!--mock-->${sw}<!--/mock--></div></div>
+<div class="lw-top"><h2>${s.h2}</h2><div class="lw-ctl">${chalk('Flip it', 'r', 'chalk-lw', { aim: '.lw-switch' })}<!--mock-->${sw}<!--/mock--></div></div>
 <div class="lw-cols">${col('lw-col-paper', permit, p1, chips(chores, 'lw-old'))}${col('lw-col-digital', pass, p2, chips(steps, 'lw-new'))}</div>
 </div></section>`;
   }
@@ -177,13 +177,17 @@ ${meet}
       <div class="mk-set"><span>${svg(G.check, 'mk-ic')} Guided setup</span><span class="rl-steps"><i class="d"></i><i class="d"></i><i class="d"></i><i></i></span></div>
       <div class="mk-set"><span>Camping reservations</span><span class="mk-chip">Existing system</span></div>
       <div class="mk-set"><span>Day-use passes</span><span class="mk-chip">Yodel</span></div></div>`;
-    const shots = [panel(screens.settings()), screens.dashboard({ title: 'Revenue by location', filter: 'All pass types', rows: ['North lake', 'Main beach', 'Trailhead lot', 'Visitor center'] }), setup];
+    // All three screens share one app frame (the dashboard's sidebar and main area), so they sit
+    // at the same size and edges; the sidebar marks which part of the app each team works in.
+    const app = (x, k) => `<div class="mk-dash rl-app" data-nav="${k}"><aside>${'<i></i>'.repeat(5)}</aside><div class="mk-dash-main">${x}</div></div>`;
+    const shots = [app(screens.settings(), 1), screens.dashboard({ title: 'Revenue by location', filter: 'All pass types', rows: ['North lake', 'Main beach', 'Trailhead lot', 'Visitor center'] }), app(setup, 4)];
     const icons = [G.gear, G.coin, G.server];
     const list = s.cards.map((c, i) => `<li class="rl-role${i === 0 ? ' on' : ''}" data-i="${i}"><span class="rl-ic">${svg(icons[i])}</span><div><h3><button class="rl-btn" type="button" aria-pressed="${i === 0}" data-i="${i}">${c.a.title}</button></h3><p>${c.body}</p></div></li>`).join('');
+    const [intro, close] = s.paras;
     const scr = shots.map((x, i) => `<div class="rl-shot${i === 0 ? ' on' : ''}" data-i="${i}">${x}</div>`).join('');
     return `<section class="sec rl-sec ${g}" data-roles><div class="in">
-<div class="rl-head"><h2>${s.h2}</h2>${buttons(s.btns)}</div>
-<div class="rl-grid"><ul class="rl-list">${list}</ul><!--mock--><div class="rl-screen mk mk-browser" aria-hidden="true"><div class="mk-browser-bar"><i></i><i></i><i></i><span class="mk-browser-url"></span></div><div class="mk-browser-body rl-body">${scr}</div></div><!--/mock--></div>
+<div class="rl-head"><div><h2>${s.h2}</h2>${intro ? `<p class="rl-intro">${intro}</p>` : ''}</div>${buttons(s.btns)}</div>
+<div class="rl-grid"><div class="rl-side"><ul class="rl-list">${list}</ul>${close ? `<p class="rl-close">${close}</p>` : ''}</div><!--mock--><div class="rl-screen mk mk-browser" aria-hidden="true"><div class="mk-browser-bar"><i></i><i></i><i></i><span class="mk-browser-url"></span></div><div class="mk-browser-body rl-body">${scr}</div></div><!--/mock--></div>
 </div></section>`;
   }
 
@@ -208,5 +212,5 @@ ${meet}
 </div></section>`;
   }
 
-  return { '03': platform, '06': places, '07': operating, '08': chatter, '09': lessWork, '10': stories, '11': roles, '12': changes };
+  return { platform, places, operating, chatter, lessWork, stories, roles, changes };
 }

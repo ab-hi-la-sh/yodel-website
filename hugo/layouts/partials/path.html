@@ -1,0 +1,6 @@
+{{/* The page's public path without .html: "/products/pay-by-plate", "/blog/page/2", "/". */}}
+{{- $p := .Params.path -}}
+{{- if not $p -}}
+  {{- $p = .RelPermalink | replaceRE "\\.html$" "" | replaceRE "/index$" "" | replaceRE "(.)/$" "$1" -}}
+{{- end -}}
+{{- return $p -}}

@@ -1,0 +1,6 @@
+{{- /* An article card. Context: dict "p" page "page" n "hidden" bool */ -}}
+{{- $p := .p -}}
+<li class="bl-card" data-topic="{{ partial "blog/slug.html" $p.Params.topic }}" data-page="{{ if isset . "page" }}{{ .page }}{{ else }}1{{ end }}"{{ if .hidden }} hidden{{ end }}>
+<div class="bl-card-img">{{ partial "picture.html" (dict "name" $p.Params.photo "sizes" "(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 400px" "alt" "") }}</div>
+<div class="bl-card-txt"><span class="bl-topic">{{ $p.Params.topic }}</span><h3><a href="{{ partial "path.html" $p }}">{{ $p.Title }}</a></h3><p>{{ $p.Description }}</p>{{ partial "blog/meta.html" $p }}</div></li>
+{{- /**/ -}}

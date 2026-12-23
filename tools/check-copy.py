@@ -22,8 +22,16 @@ for line in doc:
     if line.startswith("Pre-publication approval register"): cur = None
     if cur and line.strip(): secs[cur].append(line.strip())
 docnorm = norm(" ".join(doc))
-skip = re.compile(r"^(URL|Title tag|Meta description|Primary search theme|Supporting terms|Page intent|Schema|Related subject matter|Direction:|CTA:|PAGE \d\d)")
+skip = re.compile(r"^(URL|Title tag|Meta description|Primary search theme|Supporting terms|Page intent|Local navigation|Schema|Related subject matter|Direction:|CTA:|PAGE \d\d)")
 fails = 0
+# Blog interface, placeholder author and topic banners (src/content/blog.json, client 2026-12-11).
+_blog = json.loads((ROOT / "src/content/blog.json").read_text(encoding="utf-8"))
+def _strings(o):
+    if isinstance(o, str): yield o
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            if k not in ("href", "photo", "_note"): yield from _strings(v)
+BLOG_UI = {norm(x) for part in ("authors", "banners", "ui") for x in _strings(_blog[part])}
 CONTACT_UI = {"general enquiry", "customer support", "send message", "message", "email", "organization",
     "first name", "last name", "email used for the purchase", "phone", "venue name", "purchase date", "how can we help", "send to support",
     "please do not include full payment card numbers or identity documents.",
@@ -33,6 +41,12 @@ CONTACT_UI = {"general enquiry", "customer support", "send message", "message", 
 SPLITS = {
     "Visitors can purchase without downloading an app, while your teams validate tickets or vehicle passes and manage the activity in one connected platform.":
         ["No app to download", "Validate tickets and plates on a phone", "Run it all from one platform"],
+    # /pass hero, set as three pointers at the client's request (2026-12-10).
+    "Collect fees online, manage eligibility and give your staff an easier way to validate access across your locations.":
+        ["Collect fees online", "Manage eligibility", "Give your staff an easier way to validate access across your locations"],
+    # Homepage hero lead, set as three offerings with icons and the rest of the sentence at the client's request (2026-12-11).
+    "Digital ticketing, passes and access management for the places people love and the experiences that bring them together.":
+        ["Digital ticketing", "Passes", "Access management", "For the places people love and the experiences that bring them together."],
 }
 for p in seo:
     f = ROOT / "dist" / ("index.html" if p["url"] == "/" else p["url"][1:] + ".html")
@@ -69,6 +83,7 @@ for p in seo:
         raw = norm(re.sub(r"<[^>]+>", " ", b))
         t = raw.replace("optional", "").strip(" ()")
         if raw in docnorm: continue
+        if raw in BLOG_UI: continue
         # Allowed by the document's shared interface copy: "Explore [product / solution]"
         # card links; the form's select prompt and the hidden spam-trap label.
         if t.startswith("explore ") or t in ("select one", "leave this empty"): continue

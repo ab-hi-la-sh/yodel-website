@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "yodel", "runtimeExecutable": "node", "runtimeArgs": ["serve.mjs", "4321"], "port": 4321 }
+    { "name": "yodel", "runtimeExecutable": "node", "runtimeArgs": ["serve.mjs", "4321"], "port": 4321 },
+    { "name": "yodel-hugo", "runtimeExecutable": "node", "runtimeArgs": ["serve.mjs", "4322", "hugo/public"], "port": 4322 }
   ]
 }

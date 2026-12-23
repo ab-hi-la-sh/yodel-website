@@ -1,0 +1,18 @@
+{{- /* The site header lives in partials/nav.html as finished HTML. Pages list the links to mark as
+     the current page in front matter: navCurrent: ["/products/chatterpillar", "/support@2"].
+     "href@2" or "href@1,3" marks only those links to that address, counting from the top. */ -}}
+{{- $h := partial "nav.html" . | string -}}
+{{- range .Params.navCurrent -}}
+  {{- $bits := split . "@" -}}
+  {{- $href := index $bits 0 -}}
+  {{- $on := slice -}}{{- if gt (len $bits) 1 }}{{ $on = split (index $bits 1) "," }}{{ end -}}
+  {{- $needle := printf "href=\"%s\">" $href -}}
+  {{- $marked := printf "href=\"%s\" aria-current=\"page\">" $href -}}
+  {{- $parts := split $h $needle -}}
+  {{- $out := index $parts 0 -}}
+  {{- range $i, $p := after 1 $parts -}}
+    {{- $out = printf "%s%s%s" $out (cond (or (eq (len $on) 0) (in $on (string (add $i 1)))) $marked $needle) $p -}}
+  {{- end -}}
+  {{- $h = $out -}}
+{{- end -}}
+{{ $h | safeHTML }}

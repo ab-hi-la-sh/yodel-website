@@ -1,0 +1,42 @@
+disableHugoGeneratorInject = true
+# Yodel website, Hugo edition. Generated from the original build by tools/export-hugo.mjs,
+# then edited by hand from here on: see README.md.
+baseURL = "https://yodelpass.com/"
+locale = "en-US"
+title = "Yodel"
+# Pages publish as /products/pay-by-plate.html and are served at /products/pay-by-plate
+# (Netlify pretty URLs), exactly like the original site.
+uglyURLs = true
+disableKinds = ["taxonomy", "term", "RSS"]
+# robots.txt comes from static/ (staging: disallow all).
+enableRobotsTXT = false
+
+[params]
+  origin = "https://yodelpass.com"
+  # false on staging: every page carries noindex and robots.txt disallows all.
+  production = false
+  # Set by tools/export-hugo.mjs from the main build (a hash of the CSS and JS); bump by hand
+  # if you change static/assets directly.
+  assetVersion = "5d8628e79a"
+  hubspotPortalId = ""
+  # Blog articles per page (after the featured article on page 1).
+  blogPerPage = 6
+
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true            # blog articles may contain small HTML blocks
+  [markup.goldmark.parser]
+    autoHeadingIDType = "github"
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 2
+    ordered = true
+
+[security]
+  # The designed pages are content files holding finished HTML.
+  allowContent = ["^text/html$", "^text/markdown$"]
+
+[sitemap]
+  changeFreq = ""
+  priority = -1

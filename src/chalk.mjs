@@ -15,9 +15,11 @@ const ARROWS = {
   ul: { box: '0 0 110 80', d: 'M102 70 C 80 70, 40 60, 16 18', head: 'M30 22 L 15 16 L 12 32' },
   d: { box: '0 0 60 90', d: 'M34 6 C 18 30, 44 52, 30 80', head: 'M20 70 L 30 82 L 40 70' },
 };
-export function chalk(text, dir = 'dr', cls = '', { bare = false } = {}) {
+// aim: a selector for the control the note points at, looked up in the note's section. site.js
+// moves the note so the arrow tip lands just short of the nearest match, at every width.
+export function chalk(text, dir = 'dr', cls = '', { bare = false, aim = '' } = {}) {
   const a = ARROWS[dir];
   const m = bare ? ['', ''] : ['<!--mock-->', '<!--/mock-->'];
-  return `${m[0]}<span class="chalk chalk-${dir} ${cls}" data-moment aria-hidden="true"><span class="chalk-t">${text}</span>` +
+  return `${m[0]}<span class="chalk chalk-${dir} ${cls}"${aim ? ` data-aim="${aim}"` : ''} data-moment aria-hidden="true"><span class="chalk-t">${text}</span>` +
     `<svg class="chalk-arrow" viewBox="${a.box}" focusable="false"><path d="${a.d}" pathLength="1"/><path class="chalk-head" d="${a.head}" pathLength="1"/></svg></span>${m[1]}`;
 }

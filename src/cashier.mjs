@@ -130,7 +130,7 @@ export function makeCashier(h) {
     return `<section class="sec mc-hw g-white"><div class="in">
 <div class="mc-head"><h2>${s.h2}</h2><div><p class="mc-lead">${p0}</p><p>${p1}</p></div></div>
 <div class="mc-hw-stage" data-moment><ul class="mc-cos mc-cos-l">${order.filter((i) => !side[i]).map(call).join('')}</ul>
-<div class="mc-hw-dev" role="button" tabindex="0" aria-label="Make a sample charge on the handheld" data-mc-charge data-s="0"><!--mock--><div aria-hidden="true">${dev(scr, 'mc-dev-xl', ticket)}</div><!--/mock-->${chalk('Click to make your first charge', 'ur', 'chalk-hw')}</div>
+<div class="mc-hw-dev" role="button" tabindex="0" aria-label="Make a sample charge on the handheld" data-mc-charge data-s="0"><!--mock--><div aria-hidden="true">${dev(scr, 'mc-dev-xl', ticket)}</div><!--/mock-->${chalk('Click to make your first charge', 'ur', 'chalk-hw', { aim: '.mc-pay' })}</div>
 <ul class="mc-cos mc-cos-r">${order.filter((i) => side[i]).map(call).join('')}</ul></div>
 <p class="mc-hw-foot">${p2}</p>
 </div></section>`;

@@ -1,5 +1,5 @@
-// Chatterpillar (/products/chatterpillar): one renderer per section of the Chatterpillar
-// content handoff (Chatterpillar_Website_Content_and_SEO.pdf, December 2026), loaded into
+// Chatterpillar (/products/chatterpillar and its three detail pages): one renderer per section
+// of the Chatterpillar content handoff (Chatterpillar_Website_Content_and_SEO.pdf, December 2026), loaded into
 // src/content/content-v3.txt as page 10.
 //
 // Words come from the content document exactly as written; where a paragraph is long it is set
@@ -57,8 +57,13 @@ const typing = '<div class="cp-row cp-typing">' + av + '<div class="cp-b cp-a"><
 const widget = (title, log, { chips = '', cls = '', sub = 'Online' } = {}) => `<div class="cp-chat ${cls}"><div class="cp-chat-top">${av}<div><strong>${title}</strong><span><i></i>${sub}</span></div></div><div class="cp-log">${log}</div>${chips}<div class="cp-input"><span>Ask a question…</span><b>${svg(I.arrow)}</b></div></div>`;
 const taskChip = (n, t, where, to) => `<div class="cp-task"><span class="cp-task-ic">${svg(I.task)}</span><div><b>Task created · #${n}</b><span>${t}</span><em>${where} · ${to}</em></div></div>`;
 
+// The four Chatterpillar pages are separate pages (client, 2026-12-11: no tab bar). The three
+// detail pages carry a breadcrumb back to the overview; the closing calls to action chain them.
+const crumb = (file) => (file === 'Chatterpillar' ? '' : `<nav class="cp-crumb" aria-label="Breadcrumb"><a href="/products/chatterpillar">Chatterpillar</a><span aria-hidden="true">/</span><span aria-current="page">${{ CpKnowledge: 'AI &amp; Knowledge', CpOps: 'Operations &amp; Integrations', CpDeploy: 'Deployment &amp; Use Cases' }[file]}</span></nav>`);
+const slugId = (t) => t.toLowerCase().replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 export function makeChatterpillar(h) {
-  const { paras, buttons, picture, faqSection } = h;
+  const { paras, buttons, picture, faqSection, file = 'Chatterpillar' } = h;
   const demoBtn = (more = []) => buttons([demo, ...more]);
 
   // 01 Hero: Forest split. The headline's two sentences set on two lines, the second in yellow.
@@ -78,7 +83,29 @@ export function makeChatterpillar(h) {
     return `<section class="cp-hero g-forest forest" data-enter><div class="in cp-hero-grid">
 <div class="cp-hero-copy"><h1><span class="cp-h1-a">${h1a}</span> <span class="cp-h1-b">${h1b.join(' ')}</span></h1><p class="lead">${s.paras[0]}</p>${buttons(s.btns)}</div>
 <div class="cp-hero-stage"><div class="cp-hero-ph">${picture('lakeside-trail', { eager: true, sizes: '(max-width: 900px) 100vw, 50vw' })}</div>
-<!--mock--><div class="cp-hero-demo" aria-hidden="true" data-cpdemo>${chat}${tpl}${chalk('Tap a question', 'ul', 'chalk-cp')}</div><!--/mock--></div>
+<!--mock--><div class="cp-hero-demo" aria-hidden="true" data-cpdemo>${chat}${tpl}${chalk('Tap a question', 'ul', 'chalk-cp', { aim: '.cp-chip' })}</div><!--/mock--></div>
+</div></section>`;
+  }
+
+  // 01 on the three detail pages: the same split hero, compact, with an illustration taken from
+  // the page's own sections (the briefs: no new cinematic animation).
+  function subHero(s) {
+    const [h1a, ...h1b] = sentences(s.h1);
+    let art = '';
+    if (file === 'CpKnowledge') {
+      const chips = [['Visitor handbook', I.book], ['Permit policy.pdf', I.pdf], ['Visitor FAQs', I.sheet], ['parks.example.gov', I.globe]];
+      art = `<div class="cp-sh-srcs">${chips.map(([t, ic], i) => `<span style="--i:${i}">${svg(ic)}${t}</span>`).join('')}</div>${widget('Visitor assistant', `${V('Can I bring my labrador to the beach?')}${A(`Leashed pets are welcome on the north shore, but not on the swimming beach.${src('Visitor FAQs · Pinned answer', I.sheet)}`)}`, { cls: 'cp-sh-chat' })}`;
+    } else if (file === 'CpOps') {
+      art = `${widget('Lakeside Park', `${V('Report a facility issue', 'cp-pick')}${V('The bench near the playground is broken.')}${A(`Thanks! I’ve logged this for the parks team.${taskChip(1048, 'Broken bench', 'Playground', 'Facilities')}`)}`, { cls: 'cp-sh-chat' })}<div class="cp-sh-flow">${[['New', 'n'], ['Assigned · Maria L.', 'p'], ['Resolved', 'r']].map(([t, c], i) => `<span class="cp-st-pill ${c}" style="--i:${i}">${t}</span>`).join('')}</div>`;
+    } else {
+      art = `<div class="cp-sh-qr"><div class="cp-sign"><span>Questions about this park?</span>${qr('cp-qr')}<b>Scan to ask</b></div>${phone(`<div class="cp-ph-top">${av}<strong>Park entrance</strong></div><div class="cp-ph-log">${V('Where can I buy a day-use pass?')}${A('You can buy one online now, or at the kiosk past the gate.')}</div>`, 'cp-sh-phone')}</div>`;
+    }
+    const photo = { CpKnowledge: 'visitor-desk', CpOps: 'lakeside-wide', CpDeploy: 'entrance-station' }[file];
+    const ground = file === 'CpDeploy' ? 'g-forest forest' : 'cp-hero-light g-paper';
+    return `<section class="cp-hero cp-hero-sub ${ground}" data-enter><div class="in cp-hero-grid">
+<div class="cp-hero-copy">${crumb(file)}<h1><span class="cp-h1-a">${h1a}</span>${h1b.length ? ` <span class="cp-h1-b">${h1b.join(' ')}</span>` : ''}</h1><p class="lead">${s.paras[0]}</p>${buttons(s.btns)}</div>
+<div class="cp-hero-stage"><div class="cp-hero-ph">${picture(photo, { eager: true, sizes: '(max-width: 900px) 100vw, 50vw', alt: '' })}</div>
+<!--mock--><div class="cp-hero-demo cp-sh-art" aria-hidden="true">${art}</div><!--/mock--></div>
 </div></section>`;
   }
 
@@ -111,10 +138,13 @@ export function makeChatterpillar(h) {
       [V('I was charged twice for my season pass.'), A('That needs our support team. I’ve opened a case for you.'), '<span class="cp-out cp-out-rt">' + svg(I.headset) + 'Case 00482 · Customer support</span>'],
       [V('A picnic table at Area C is broken.'), A(taskChip(1043, 'Damaged picnic table', 'Area C', 'Facilities')), '<span class="cp-out cp-out-tk">' + svg(I.task) + 'Assigned to Facilities</span>'],
     ];
-    const items = s.cards.map((c, i) => `<li class="cp-ov" data-cpplay style="--i:${i}"><!--mock--><div class="cp-ov-v" aria-hidden="true"><div class="cp-ov-log">${(demos[i] || []).join('')}</div></div><!--/mock--><h3>${c.a.title}</h3><p>${c.body}</p></li>`).join('');
+    // Each card opens the detail page that covers it (Overview brief, 2026-12-11).
+    const dest = (href) => (/ai-knowledge/.test(href) ? 'AI &amp; Knowledge' : 'Operations &amp; Integrations');
+    const items = s.cards.map((c, i) => `<li class="cp-ov${c.a.href ? ' cp-ov-link' : ''}" data-cpplay style="--i:${i}"><!--mock--><div class="cp-ov-v" aria-hidden="true"><div class="cp-ov-log">${(demos[i] || []).join('')}</div></div><!--/mock--><h3>${c.a.href ? `<a href="${c.a.href}">${c.a.title}</a>` : c.a.title}</h3><p>${c.body}</p>${c.a.href ? `<span class="cp-ov-go" aria-hidden="true">Explore ${dest(c.a.href)}${svg(I.arrow)}</span>` : ''}</li>`).join('');
     return `<section class="sec cp-ovs g-white" id="how-it-works"><div class="in">
-<div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${s.paras[0]}</p>${demoBtn()}</div></div>
+<div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${s.paras[0]}</p>${s.btns.length ? '' : demoBtn()}</div></div>
 <ul class="cp-ov-list" data-moment>${items}</ul>
+${s.btns.length ? `<div class="cp-after">${buttons(s.btns.map((b, i) => ({ ...b, a: { ...b.a, variant: i === 0 ? 'primary' : 'outline' } })))}</div>` : ''}
 </div></section>`;
   }
 
@@ -145,7 +175,7 @@ export function makeChatterpillar(h) {
 <div class="cp-hub"><span class="cp-hub-k">Your organization’s knowledge</span><span class="cp-hub-m"><b>Keyword</b><i>+</i><b>Semantic</b></span></div>
 <div class="cp-bot"><span class="cp-bot-ring"></span>${cpMark()}</div></div>
 <div class="cp-arch-out" aria-hidden="true">${widget('Visitor assistant', ansTpl, { cls: 'cp-arch-chat' })}</div><!--/mock-->
-${chalk('Pick a source', 'd', 'chalk-arch')}
+${chalk('Pick a source', 'd', 'chalk-arch', { aim: '.cp-srcbtn' })}
 </div>`;
     const kb = [['Visitor handbook 2026.pdf', 'Handbook', '214 passages', 'Indexed', I.book], ['Resident permit policy.pdf', 'Document', '38 passages', 'Indexed', I.pdf], ['Visitor FAQs.xlsx', 'Q&amp;A pairs', '126 pairs', 'Prioritized', I.sheet], ['parks.example.gov', 'Website', '412 pages', 'Synced today', I.globe]];
     const kbScreen = browser(`<div class="cp-kb"><div class="cp-kb-top"><strong>Knowledge base</strong><span class="cp-kb-sel">North Beach ▾</span><span class="cp-kb-add">+ Add source</span></div>
@@ -166,9 +196,11 @@ ${chalk('Pick a source', 'd', 'chalk-arch')}
 <div class="cp-lens-c cp-lens-kw"><div class="cp-lens-k"><b>Keyword only</b><span>Looks for the same words</span></div>${Q.map((x, i) => `<div class="cp-lens-r" data-q="${i}">${x.kw.length ? `<ul class="cp-lr">${x.kw.map((t, j) => `<li style="--j:${j}">${svg(I.book)}<span>${t}</span></li>`).join('')}</ul>` : '<div class="cp-lr-zero"><b>0</b><span>results</span></div>'}<p class="cp-lens-note">${x.note}</p></div>`).join('')}</div>
 <div class="cp-lens-c cp-lens-sem"><div class="cp-lens-k"><b>Keyword + semantic</b><span>Understands what was meant</span></div>${Q.map((x, i) => `<div class="cp-lens-r" data-q="${i}"><div class="cp-lens-hit"><em${x.pin ? ' class="pin"' : ''}>${svg(x.pin ? I.star : I.check)}${x.pin ? 'Pinned FAQ · ranked first' : 'Best match'}</em><p>${x.hit}</p>${src(x.from, x.ic)}</div><div class="cp-lens-why">${x.why.map(([a, b], j) => `<span style="--j:${j}"><mark>${a}</mark><i>≈</i><mark class="k">${b}</mark></span>`).join('')}</div></div>`).join('')}</div>
 </div></div>`;
-    return `<section class="sec cp-know g-forest forest"><div class="in">
+    return `<section class="sec cp-know g-forest forest" id="knowledge"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${p0}</p><p>${p1}</p></div></div>
 ${arch}
+</div></section>
+<section class="sec cp-ret-sec g-white" id="retrieval"><div class="in">
 <div class="cp-ret2"><div class="cp-ret-head"><h3 class="cp-h3">${sub}</h3><p>${p2}</p></div>
 <!--mock-->${lens}<!--/mock-->
 <div class="cp-pri-row"><!--mock--><div aria-hidden="true" class="cp-kb-wrap">${kbScreen}</div><!--/mock--><p class="cp-pri"><span class="cp-pri-ic">${svg(I.star)}</span><span>${p3}</span></p></div></div>
@@ -195,10 +227,10 @@ ${arch}
 ${V('Any good places to eat near the beach?')}
 <div class="cp-row">${av}<div class="cp-b cp-a" data-cp-ans>I can help with North Beach park information. For local dining, the town visitor center can help.</div></div></div>
 <div class="cp-prev-chips"><span>Report a facility issue</span><span>Opening hours</span><span>Check wallet balance</span></div></div>`;
-    return `<section class="sec cp-ctl g-paper"><div class="in">
+    return `<section class="sec cp-ctl g-sky" id="controls"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${s.paras[0]}</p><p>${s.paras[1]}</p></div></div>
 <div class="cp-ctl-grid" data-cpcfg><ol class="cp-caps">${caps}</ol>
-<div class="cp-ctl-stage"><!--mock--><div class="cp-ctl-sticky" aria-hidden="true">${console}${preview}${chalk('Try the controls', 'dl', 'chalk-ctl')}</div><!--/mock--></div></div>
+<div class="cp-ctl-stage"><!--mock--><div class="cp-ctl-sticky" aria-hidden="true">${console}${preview}${chalk('Try the controls', 'l', 'chalk-ctl', { aim: '.cp-range' })}</div><!--/mock--></div></div>
 <div class="cp-after">${demoBtn()}</div>
 </div></section>`;
   }
@@ -212,7 +244,7 @@ ${V('Any good places to eat near the beach?')}
     const pts = rest.map((t, i) => `<li><span class="cp-pt-ic">${svg(ics[i] || I.check)}</span><p>${t}</p></li>`).join('');
     const chat = widget('Visitor assistant', `${A('Hi! How can I help you today?')}${V('Can you tell me my Yodel Wallet balance?')}${A(`Here’s your current wallet balance.<span class="cp-bal"><span>Yodel Wallet</span><b>$25.00</b><em>available balance</em></span>`, 'cp-bal-row')}`, { cls: 'cp-w-chat' });
     const card = `<div class="cp-wal"><div class="cp-wal-top"><strong>Yodel Wallet</strong><span class="cp-wal-lock">${svg(I.check)}Verified visitor</span></div><div class="cp-wal-bal"><span>Available balance</span><b>$<span data-count="25" data-dec="2">25.00</span></b></div><div class="cp-wal-list"><div><span>${svg(I.pass)}Annual parking pass</span><em>Active</em></div><div><span>${svg(I.pass)}Pool punch card · 6 left</span><em>Active</em></div></div><div class="cp-wal-foot">Account •••• 2207</div></div>`;
-    return `<section class="sec cp-wal-sec g-white"><div class="in cp-wal-grid">
+    return `<section class="sec cp-wal-sec g-mint" id="wallet"><div class="in cp-wal-grid">
 <div class="cp-wal-t"><h2>${s.h2}</h2><p class="cp-lead">${p0}</p><ul class="cp-pts">${pts}</ul>${buttons([...s.btns, demo].map((b, i) => ({ ...b, a: { ...b.a, variant: i === 0 ? 'outline' : 'primary' } })).reverse())}</div>
 <!--mock--><div class="cp-wal-art" aria-hidden="true" data-moment>${chat}<svg class="cp-wal-line" viewBox="0 0 100 40" preserveAspectRatio="none"><path d="M0 30 C 40 30, 50 8, 100 8" pathLength="1"/></svg><span class="cp-wal-k">${svg(I.link)}Account lookup</span>${card}</div><!--/mock-->
 </div></section>`;
@@ -250,7 +282,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
 <div class="cp-sl cp-sl-b"><div class="cp-sl-top"><span class="cp-sl-ic">${svg(I.task)}</span><div><b>Task backlog</b><span>Everyday issues</span></div><strong data-n>37</strong></div><ul>${laneItem('Broken bench', '#1048')}${laneItem('Restroom needs cleaning', '#1047')}</ul></div>
 <div hidden data-feed>${feed.map(([l, t]) => `<span data-l="${l}">${t}</span>`).join('')}</div>
 </div>`;
-    return `<section class="sec cp-tasks g-forest forest"><div class="in">
+    return `<section class="sec cp-tasks g-forest forest" id="tasks"><div class="in">
 <div class="cp-tasks-head"><h2>${s.h2}</h2><ul class="cp-iss" data-moment>${trio}</ul></div>
 <div class="cp-tasks-cols"><p class="cp-lead">${p1}</p><div><p>${p2}</p><p>${p3}</p></div></div>
 <div class="cp-flow" data-cpflow><div class="cp-flow-t"><h3 class="cp-h3">${sub1}</h3><ol class="cp-sts">${steps}</ol></div>
@@ -275,7 +307,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
     const flow = `<div class="cp-esc"><div class="cp-esc-chat">${V('I need a refund for a duplicate permit charge.')}${A('That needs a member of our team. I’ve passed your request on with this conversation.')}</div>
 <svg class="cp-esc-line" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 10 H100"/></svg><span class="cp-esc-pk">${svg(I.chat)}</span>
 <div class="cp-esc-tk">${sys.map((n, i) => `<div class="cp-tk" data-k="${i}"><div class="cp-tk-top"><b>${img(n, 'cp-tk-logo')}${n}</b><span>${ids[i]}</span></div><dl><div><dt>Status</dt><dd><span class="cp-st-pill n">New</span></dd></div><div><dt>Channel</dt><dd>Chatterpillar</dd></div><div><dt>Subject</dt><dd>Duplicate permit charge</dd></div><div><dt>Attached</dt><dd>Conversation transcript</dd></div></dl></div>`).join('')}</div></div>`;
-    return `<section class="sec cp-crm g-white" data-cpcrm data-on="0"><div class="in">
+    return `<section class="sec cp-crm g-white" id="crm" data-cpcrm data-on="0"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${p0}</p></div></div>
 <ul class="cp-crm-row">${names}</ul>
 <div class="cp-crm-grid"><ul class="cp-pts">${[p1, p2].map((t, i) => `<li><span class="cp-pt-ic">${svg([I.headset, I.link][i])}</span><p>${t}</p></li>`).join('')}</ul><!--mock--><div aria-hidden="true">${flow}</div><!--/mock--></div>
@@ -301,7 +333,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
     const dash = browser(`<div class="cp-dash"><div class="cp-dash-top"><strong>Reporting</strong><span class="cp-kb-sel">Lakeside Parks Assistant ▾</span><span class="cp-kb-sel">Last 30 days ▾</span></div>${kpis}<div class="cp-dash-grid">${vol}${res}${asg}${conv}${tl}</div></div>`, 'cp-dash-shot');
     const ics = [I.history, I.download, I.chart, I.people];
     const caps = s.cards.map((c, i) => `<li data-k="${i}" tabindex="0"><span class="cp-pt-ic">${svg(ics[i])}</span><h3>${c.a.title}</h3><p>${c.body}</p></li>`).join('');
-    return `<section class="sec cp-rep g-paper" data-cprp><div class="in">
+    return `<section class="sec cp-rep g-sky" id="reporting" data-cprp><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${p0}</p><p>${p1}</p></div></div>
 <!--mock--><div class="cp-dash-wrap" aria-hidden="true" data-moment>${dash}</div><!--/mock-->
 <ul class="cp-rcaps">${caps}</ul>
@@ -317,7 +349,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
     const qrPanel = `<article class="cp-dp cp-dp-qr"><div class="cp-dp-ph">${picture('trailhead', { sizes: '(max-width: 900px) 100vw, 58vw', alt: '' })}<!--mock--><div class="cp-dp-ui" aria-hidden="true"><div class="cp-sign"><span>Questions about this trail?</span>${qr('cp-qr')}<b>Scan to ask</b></div>${phone(`<div class="cp-ph-top">${av}<strong>Ridge Trail</strong></div><div class="cp-ph-log">${V('Is there a fee at this trailhead?')}${A('Day use is $5 per vehicle. You can pay at the kiosk or online.')}</div>`, 'cp-dp-phone')}</div><!--/mock--></div><div class="cp-dp-t"><span class="cp-dp-ic">${svg(I.qr)}</span><h3>${site.a.title}</h3><p>${site.body}</p></div></article>`;
     const webPanel = `<article class="cp-dp cp-dp-web"><div class="cp-dp-ph">${picture('lakeside-wide', { sizes: '(max-width: 900px) 100vw, 40vw', alt: '' })}<!--mock--><div class="cp-dp-ui" aria-hidden="true">${browser(`<div class="cp-site"><span class="cp-site-h"></span><span class="cp-site-l"></span><span class="cp-site-l s"></span><span class="cp-site-img"></span></div><div class="cp-launch">${A('Planning a visit? Ask me anything.')}<span class="cp-launch-b">${cpMark()}</span></div>`, 'cp-dp-br')}</div><!--/mock--></div><div class="cp-dp-t"><span class="cp-dp-ic">${svg(I.code)}</span><h3>${web.a.title}</h3><p>${web.body}</p></div></article>`;
     const deptPanel = `<article class="cp-dp cp-dp-dept"><div class="cp-dp-ph">${picture('visitor-desk', { sizes: '(max-width: 900px) 100vw, 40vw', alt: '' })}<!--mock--><div class="cp-dp-ui" aria-hidden="true"><div class="cp-depts">${['Beaches', 'State parks', 'Recreation centers'].map((t, i) => `<span style="--i:${i}">${cpMark()}${t}</span>`).join('')}</div></div><!--/mock--></div><div class="cp-dp-t"><span class="cp-dp-ic">${svg(I.map)}</span><h3>${dept.a.title}</h3><p>${dept.body}</p></div></article>`;
-    return `<section class="sec cp-dep g-white"><div class="in">
+    return `<section class="sec cp-dep g-white" id="deployment"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${p0}</p><p>${p1}</p></div></div>
 <div class="cp-dp-grid">${qrPanel}<div class="cp-dp-side">${webPanel}${deptPanel}</div></div>
 <p class="cp-noapp">${svg(I.phoneOff)}<span>${p2}</span></p>
@@ -333,7 +365,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
     const art = `<div class="cp-up"><div class="cp-up-web">${browser(`<div class="cp-up-page"><span class="cp-up-crumb">parks.example.gov/hours</span><b>Lakeside Park hours</b><div class="cp-up-line">Summer: 6 AM – <span class="sw"><span class="old">9 PM</span><span class="new">8 PM</span></span><i class="cur"></i></div><div class="cp-up-line s">Winter: 7 AM – 5 PM</div></div>`, 'cp-up-br')}</div>
 <span class="cp-up-sync"><i></i>${svg(I.repeat)}Web crawler · optional add-on<i></i></span>
 <div class="cp-up-kb"><div class="cp-up-kb-top">${svg(I.globe)}<b>parks.example.gov/hours</b><span class="cp-up-st"><em class="a">Synced Jun 2</em><em class="b">Updated just now</em></span></div><div class="cp-up-diff"><span class="del">Summer: 6 AM – 9 PM</span><span class="add">Summer: 6 AM – 8 PM</span></div></div></div>`;
-    return `<section class="sec cp-upk g-mint"><div class="in cp-upk-grid">
+    return `<section class="sec cp-upk g-mint" id="upkeep"><div class="in cp-upk-grid">
 <div class="cp-upk-t"><h2>${s.h2}</h2><ul class="cp-pts cp-pts-s">${ch}</ul><p class="cp-lead">${p1}</p><p>${p2}</p><p>${p3}</p><p>${p4}</p></div>
 <!--mock--><div aria-hidden="true">${art}</div><!--/mock-->
 </div></section>`;
@@ -343,8 +375,8 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
   function cases(s) {
     const photos = ['lakeside-trail', 'beach', 'visitor-desk', 'festival-people', 'public-pool', 'trailhead'];
     const qs = ['Are dogs allowed on the lake trail?', 'Do I need a resident pass to park?', 'How do I reserve the community hall?', 'Where do I park for the fair?', 'When is lap swim on Saturday?', 'Is there a fee at this trailhead?'];
-    const items = s.cards.map((c, i) => `<li class="cp-case" style="--i:${i}"><div class="cp-case-ph">${picture(photos[i], { sizes: '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw', alt: '' })}<!--mock--><span class="cp-case-q" aria-hidden="true">${qs[i]}</span><!--/mock--></div><h3>${c.a.href ? `<a href="${c.a.href}">${c.a.title}</a>` : c.a.title}</h3><p>${c.body}</p></li>`).join('');
-    return `<section class="sec cp-cases g-white"><div class="in">
+    const items = s.cards.map((c, i) => `<li class="cp-case" id="${slugId(c.a.title)}" style="--i:${i}"><div class="cp-case-ph">${picture(photos[i], { sizes: '(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw', alt: '' })}<!--mock--><span class="cp-case-q" aria-hidden="true">${qs[i]}</span><!--/mock--></div><h3>${c.a.href ? `<a href="${c.a.href}">${c.a.title}</a>` : c.a.title}</h3><p>${c.body}</p></li>`).join('');
+    return `<section class="sec cp-cases g-mint" id="use-cases"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${s.paras[0]}</p></div></div>
 <ul class="cp-case-grid" data-moment>${items}</ul>
 <div class="cp-after">${demoBtn()}</div>
@@ -355,7 +387,7 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
   // three reads "With Yodel"; the fourth reads "Your team": the handover the copy promises.
   function implementation(s) {
     const steps = s.steps.map((st, i) => `<li class="cp-im" style="--i:${i}"><span class="cp-im-dot" aria-hidden="true"></span><span class="cp-im-n">${st.num}</span><h3>${st.h}</h3><p>${st.p}</p></li>`).join('');
-    return `<section class="sec cp-imp g-paper"><div class="in">
+    return `<section class="sec cp-imp g-sky" id="implementation"><div class="in">
 <div class="cp-head"><h2>${s.h2}</h2><div><p class="cp-lead">${s.paras[0]}</p><p>${s.paras[1]}</p></div></div>
 <div class="cp-im-wrap" data-moment><!--mock--><div class="cp-im-band" aria-hidden="true"><span class="y">With Yodel</span><span class="t">Your team</span></div><!--/mock--><span class="cp-im-line" aria-hidden="true"><i></i></span><ol class="cp-ims">${steps}</ol></div>
 </div></section>`;
@@ -374,10 +406,17 @@ ${A('Thanks! I’ve logged this for the parks team.')}</div>`, 'cp-flow-phone');
   // conversation drifting on the right.
   function closing(s) {
     const art = `<div class="cp-end-art"><div class="cp-end-b b1">${V('Is the boat launch open?')}</div><div class="cp-end-b b2">${A('Yes, from 6 AM to 9 PM.')}</div><div class="cp-end-b b3">${V('Thanks!')}</div><div class="cp-end-b b4">${typing}</div></div>`;
-    return `<section class="sec cp-end g-forest forest"><div class="in cp-end-grid"><div class="cp-end-t"><h2>${s.h2}</h2><p class="cp-lead">${s.paras[0]}</p><p>${s.paras[1]}</p>${buttons(s.btns)}</div><!--mock--><div aria-hidden="true">${art}</div><!--/mock--></div></section>`;
+    return `<section class="sec cp-end g-forest forest"><div class="in cp-end-grid"><div class="cp-end-t"><h2>${s.h2}</h2><p class="cp-lead">${s.paras[0]}</p>${paras(s.paras.slice(1))}${buttons(s.btns)}</div><!--mock--><div aria-hidden="true">${art}</div><!--/mock--></div></section>`;
   }
 
-  const byN = { '01': hero, '02': problem, '03': overview, '04': knowledge, '05': control, '06': wallet, '07': tasks, '08': crm, '09': reporting, '10': deploy, '11': upkeep, '12': cases, '13': implementation, '14': outcomes, '16': closing };
+  // Which renderer draws each section of each of the four pages (section numbers from the briefs).
+  const MAPS = {
+    Chatterpillar: { '01': hero, '02': problem, '03': overview, '04': outcomes, '06': closing },
+    CpKnowledge: { '01': subHero, '02': knowledge, '03': control, '04': upkeep, '06': closing },
+    CpOps: { '01': subHero, '02': tasks, '03': crm, '04': wallet, '05': reporting, '07': closing },
+    CpDeploy: { '01': subHero, '02': deploy, '03': cases, '04': implementation, '06': closing },
+  };
+  const byN = MAPS[file];
   return (s) => {
     if (byN[s.n]) return byN[s.n](s);
     if (s.faq) return faqSection(s);

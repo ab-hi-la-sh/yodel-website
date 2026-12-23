@@ -170,7 +170,7 @@ ${stops}
 </div><!--/mock-->`;
     return `<section class="sec pb-rules g-paper"><div class="in pb-rules-grid">
 <div class="pb-rules-t"><h2>${s.h2}</h2>${paras(s.paras)}${buttons(s.btns)}</div>
-<div class="pb-rules-v">${chalk('Try the settings', 'dl', 'chalk-set')}${panel}</div>
+<div class="pb-rules-v">${chalk('Try the settings', 'dr', 'chalk-set', { aim: '.pb-toggle, button[data-d]' })}${panel}</div>
 </div></section>`;
   }
 

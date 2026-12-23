@@ -1,0 +1,16 @@
+# Netlify settings for the Hugo edition. Point a Netlify site's base directory at hugo/ to use them.
+[build]
+  command = "hugo"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.166.0"
+
+[build.processing.html]
+  # Serves /about from about.html, like the original site.
+  pretty_urls = true
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

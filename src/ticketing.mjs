@@ -90,7 +90,7 @@ export function makeTicketing(h) {
 <!--mock--><div class="tk-brand-ui" aria-hidden="true">
 <div class="tk-ins">${ins.map(([ic, t], i) => `<span style="--i:${i}">${svg(ic)}${t}</span>`).join('')}<i class="tk-ins-line"></i></div>
 <div class="tk-brand-stage" style="--b:${brands[0][4]}">${desk}${mob}</div>
-<div class="tk-swatch">${brands.map(([k, l, n, kind, c], i) => `<button type="button" tabindex="-1" data-i="${i}" data-logo="${l}" data-name="${n}" data-kind="${kind}" data-c="${c}" style="--c:${c}"${i ? '' : ' class="on"'}><i></i>${n}</button>`).join('')}${chalk('Try another venue', 'l', 'chalk-tk-brand')}</div>
+<div class="tk-swatch">${brands.map(([k, l, n, kind, c], i) => `<button type="button" tabindex="-1" data-i="${i}" data-logo="${l}" data-name="${n}" data-kind="${kind}" data-c="${c}" style="--c:${c}"${i ? '' : ' class="on"'}><i></i>${n}</button>`).join('')}${chalk('Try another venue', 'l', 'chalk-tk-brand', { aim: '.tk-swatch button' })}</div>
 </div><!--/mock-->
 <div class="tk-brand-foot"><p>${p1}</p>${outline(s.btns)}</div>
 </div></section>`;
@@ -152,7 +152,7 @@ ${items.map(([k, ic, n, d, p], i) => `<label class="tk-cart-row" data-k="${k}"><
 <div class="tk-cred tk-cred-ride" data-k="ride"><div class="tk-cred-top"><span>${svg(I.ride)}Ride credits</span><em>Balance</em></div><b class="tk-cred-n">40<small>credits</small></b><span class="tk-cred-by">${svg(I.user)}Checked by ride operators</span></div></div>`;
     return `<section class="sec tk-add g-sky"><div class="in">
 <div class="tk-head"><h2>${s.h2}</h2><div><p class="tk-lead">${p0}</p></div></div>
-<!--mock--><div class="tk-add-ui" aria-hidden="true" data-tk-cart>${cart}<svg class="tk-add-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50 C 40 50, 50 16, 100 16"/><path d="M0 50 H100"/><path d="M0 50 C 40 50, 50 84, 100 84"/></svg>${creds}${chalk('Remove an<br>add-on', 'dl', 'chalk-tk-add')}</div><!--/mock-->
+<!--mock--><div class="tk-add-ui" aria-hidden="true" data-tk-cart>${cart}<svg class="tk-add-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 50 C 40 50, 50 16, 100 16"/><path d="M0 50 H100"/><path d="M0 50 C 40 50, 50 84, 100 84"/></svg>${creds}${chalk('Remove an<br>add-on', 'dl', 'chalk-tk-add', { aim: '.tk-cart-row' })}</div><!--/mock-->
 <div class="tk-add-foot"><p>${p1}</p>${outline(s.btns)}</div>
 </div></section>`;
   }
@@ -250,7 +250,7 @@ ${items.map(([k, ic, n, d, p], i) => `<label class="tk-cart-row" data-k="${k}"><
     const dash = browser(`<div class="tk-an"><div class="tk-an-top"><b>Reporting</b><span class="tk-an-tabs"><button type="button" tabindex="-1" data-v="sales" class="on">Sales</button><button type="button" tabindex="-1" data-v="val">Validation</button></span><span class="tk-sel">All locations ▾</span><span class="tk-sel">Jul 1 – Jul 31 ▾</span></div>${sales}${val}</div>`, 'tk-an-shot');
     return `<section class="sec tk-ana g-white"><div class="in">
 <div class="tk-head"><h2>${s.h2}</h2><div><p class="tk-lead">${p0}</p></div></div>
-<!--mock--><div class="tk-an-wrap" aria-hidden="true" data-tk-an data-v="sales" data-moment>${dash}${chalk('Switch views', 'dl', 'chalk-tk-an')}</div><!--/mock-->
+<!--mock--><div class="tk-an-wrap" aria-hidden="true" data-tk-an data-v="sales" data-moment>${dash}${chalk('Switch views', 'dl', 'chalk-tk-an', { aim: '.tk-an-tabs button' })}</div><!--/mock-->
 <div class="tk-ana-foot"><p>${p1}</p>${outline(s.btns)}</div>
 </div></section>`;
   }

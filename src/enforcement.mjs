@@ -190,7 +190,7 @@ export function makeEnforcement(h) {
     const cards = s.cards.map((c, i) => `<li class="pe-ra" style="--i:${i}"><h3>${c.a.title}</h3><p>${c.body}</p></li>`).join('');
     return `<section class="sec pe-rep g-white"><div class="in">
 <div class="pe-head pe-head-solo"><h2>${s.h2}</h2></div>
-<!--mock--><div class="pe-rep-v" aria-hidden="true" data-pe-rep data-moment>${browser(dash, 'pe-rep-br')}${chalk('Filter by location', 'dr', 'chalk-pe-rep')}</div><!--/mock-->
+<!--mock--><div class="pe-rep-v" aria-hidden="true" data-pe-rep data-moment>${browser(dash, 'pe-rep-br')}${chalk('Filter by location', 'dr', 'chalk-pe-rep', { aim: '.pe-rp-f span' })}</div><!--/mock-->
 <div class="pe-rep-t"><p class="pe-lead">${p0}</p><p>${p1}</p></div>
 <ul class="pe-ras">${cards}</ul>
 <div class="pe-rep-foot">${outline(s.btns)}</div>

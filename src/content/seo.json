@@ -1,14 +1,25 @@
 [
  {
-  "num": "01",
+  "num": "00",
   "name": "Home",
   "url": "/",
-  "title": "Parks & Recreation Ticketing Software | Yodel Pass",
-  "description": "Sell tickets, issue digital passes and manage vehicle access with Yodel. Online purchasing, Pay by Plate, mobile validation and agency-wide reporting.",
+  "title": "Yodel | Digital Ticketing, Passes & Access Management",
+  "description": "Sell event tickets, issue digital passes and manage visitor access with Yodel. Explore Yodel Pass for public places and Yodel Ticketing for events.",
   "schema": [
    "Organization",
    "WebSite",
    "WebPage"
+  ]
+ },
+ {
+  "num": "01",
+  "name": "Yodel Pass",
+  "url": "/pass",
+  "title": "Digital Passes & Parking Management | Yodel Pass",
+  "description": "Simplify visitor access with Yodel Pass. Sell digital permits, verify eligibility, manage parking and collect fees across parks and public spaces.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
   ]
  },
  {
@@ -103,8 +114,8 @@
   "num": "10",
   "name": "Chatterpillar",
   "url": "/products/chatterpillar",
-  "title": "AI Chatbot for Parks, Recreation & Municipalities · Yodel",
-  "description": "Help visitors find answers, report facility issues and connect with staff. Chatterpillar is an AI support solution for parks, recreation and municipalities.",
+  "title": "Chatterpillar | AI Visitor Assistance for Public Services",
+  "description": "Help visitors find answers, connect with support and report facility issues using Chatterpillar, Yodel’s AI assistant for public services.",
   "schema": [
    "SoftwareApplication",
    "BreadcrumbList"
@@ -306,6 +317,270 @@
   "description": "Discover how Alaska DOT modernized Whittier Tunnel ticketing with digital passes, mobile validation and advance sales, moving 25% of sales online.",
   "schema": [
    "Article",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "29",
+  "name": "Yodel Ticketing",
+  "url": "/ticketing",
+  "title": "Event Ticketing Software & Online Ticket Sales | Yodel",
+  "description": "Create branded event pages, sell tickets online, accept on-site payments and manage entry with Yodel Ticketing. Built for events and venues.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "30",
+  "name": "Ticketing Features",
+  "url": "/ticketing/features",
+  "title": "Event Ticketing Software & Features | Yodel",
+  "description": "Sell tickets online and on site with branded event pages, timed admission, digital tickets, mobile scanning, add-ons and event reporting.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "31",
+  "name": "Custom Event Pages",
+  "url": "/ticketing/event-pages",
+  "title": "Branded Event Pages & Online Ticket Sales | Yodel",
+  "description": "Give your event a branded online ticket page with Yodel. Share it anywhere, sell tickets and add-ons, and connect checkout to event-day admission.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "32",
+  "name": "Ticketing Solutions",
+  "url": "/ticketing/solutions",
+  "title": "Ticketing Solutions for Events & Attractions | Yodel",
+  "description": "Explore Yodel ticketing for fairs, festivals, museums, concerts, parties, sporting events and community gatherings, from online sales to admission.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "33",
+  "name": "Fairs & Festivals",
+  "url": "/ticketing/solutions/fairs-and-festivals",
+  "title": "Fair & Festival Ticketing Software | Yodel",
+  "description": "Sell fair and festival tickets, parking and ride credits with branded event pages, mobile ticket scanning, on-site sales and event reporting.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "34",
+  "name": "Museums & Attractions",
+  "url": "/ticketing/solutions/museums-and-attractions",
+  "title": "Museum Ticketing & Timed Entry Software | Yodel",
+  "description": "Manage museum and attraction admission, timed entry, exhibition tickets, branded online sales and on-site purchases with Yodel Ticketing.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "35",
+  "name": "Concerts & Live Music",
+  "url": "/ticketing/solutions/concerts-and-live-music",
+  "title": "Concert & Live Music Ticketing Software | Yodel",
+  "description": "Sell concert and live music tickets with branded event pages, digital ticket delivery, mobile scanning, on-site sales and event reporting.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "36",
+  "name": "Parties & Celebrations",
+  "url": "/ticketing/solutions/parties-and-celebrations",
+  "title": "Party & Celebration Ticketing Software | Yodel",
+  "description": "Create a branded purchase page for your ticketed party or celebration, sell tickets online and manage guest admission with Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "37",
+  "name": "Sporting Events",
+  "url": "/ticketing/solutions/sporting-events",
+  "title": "Sporting Event Ticketing & Credential Management | Yodel",
+  "description": "Manage sporting event tickets, parking and credentials with branded online sales, mobile validation, on-site payments and reporting from Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "38",
+  "name": "Community Events",
+  "url": "/ticketing/solutions/community-events",
+  "title": "Community Event Ticketing Software | Yodel",
+  "description": "Sell tickets or offer free reservations for community events with branded purchase pages, mobile admission, on-site sales and reporting from Yodel.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "39",
+  "name": "AI & Knowledge",
+  "url": "/products/chatterpillar/ai-knowledge",
+  "title": "AI Knowledge Base & Assistant Controls | Chatterpillar",
+  "description": "Turn policies, FAQs, documents and website content into accessible visitor answers with configurable knowledge retrieval and AI response controls.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "40",
+  "name": "Operations & Integrations",
+  "url": "/products/chatterpillar/operations",
+  "title": "Visitor Support & Operational Task Management | Chatterpillar",
+  "description": "Capture facility issues, assign tasks, connect with existing CRM systems and understand visitor needs with Chatterpillar’s operational support tools.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "41",
+  "name": "Deployment & Use Cases",
+  "url": "/products/chatterpillar/deployment",
+  "title": "AI Visitor Assistant Deployment & Use Cases | Chatterpillar",
+  "description": "Deploy Chatterpillar on your website and at physical locations using QR codes. Explore use cases for parks, beaches, municipalities and public venues.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "42",
+  "name": "Ports",
+  "url": "/areas-we-serve/ports",
+  "title": "Port & Marina Management Software | Yodel",
+  "description": "Manage moorage waitlists, transient slips, boat ramp passes, parking, enforcement and fee collection with Yodel’s port management software.",
+  "schema": [
+   "WebPage",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "43",
+  "name": "How to modernize a public parking permit program",
+  "url": "/blog/modernize-parking-permit-program",
+  "title": "How to modernize a public parking permit program | Yodel",
+  "description": "Compare physical credentials, plate-based permits and payment options before choosing a new setup.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "44",
+  "name": "How to verify residency for beach and park passes",
+  "url": "/blog/verify-residency-beach-park-passes",
+  "title": "How to verify residency for beach and park passes | Yodel",
+  "description": "Plan document requirements, review workflows and applicant communications.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "45",
+  "name": "Digital beach badges: a guide for coastal municipalities",
+  "url": "/blog/digital-beach-badges-guide",
+  "title": "Digital beach badges: a guide for coastal municipalities | Yodel",
+  "description": "Explore what changes before the season, at the access point and in the permit office.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "46",
+  "name": "Replacing honor boxes with digital fee collection",
+  "url": "/blog/replacing-honor-boxes-digital-fee-collection",
+  "title": "Replacing honor boxes with digital fee collection | Yodel",
+  "description": "Consider connectivity, payment alternatives, signage and staff validation before changing your process.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "47",
+  "name": "Managing capacity with day-use reservations",
+  "url": "/blog/managing-capacity-day-use-reservations",
+  "title": "Managing capacity with day-use reservations | Yodel",
+  "description": "Understand when advance booking helps and how to configure arrival windows.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "48",
+  "name": "Mobile LPR and fixed ALPR: what operators need to know",
+  "url": "/blog/mobile-lpr-fixed-alpr-guide",
+  "title": "Mobile LPR and fixed ALPR: what operators need to know | Yodel",
+  "description": "Compare field workflows, camera integrations and questions about plate data.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "49",
+  "name": "A procurement checklist for park pass software",
+  "url": "/blog/park-pass-software-procurement-checklist",
+  "title": "A procurement checklist for park pass software | Yodel",
+  "description": "Identify the requirements your operations, finance, IT and procurement teams should evaluate.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "50",
+  "name": "AI visitor assistants for parks and recreation",
+  "url": "/blog/ai-visitor-assistants-parks-recreation",
+  "title": "AI visitor assistants for parks and recreation | Yodel",
+  "description": "Explore routine enquiries, agency knowledge sources and routing to human support.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "51",
+  "name": "Digital pool punch cards and multi-visit passes",
+  "url": "/blog/digital-pool-punch-cards-multi-visit-passes",
+  "title": "Digital pool punch cards and multi-visit passes | Yodel",
+  "description": "Consider pricing, sharing rules and front-desk validation.",
+  "schema": [
+   "BlogPosting",
+   "BreadcrumbList"
+  ]
+ },
+ {
+  "num": "52",
+  "name": "Blog, page 2",
+  "url": "/blog/page/2",
+  "title": "The Yodel Blog, Page 2 | Yodel",
+  "description": "More practical articles on ticketing, digital permits, parking enforcement, eligibility programs, procurement and visitor services.",
+  "schema": [
+   "CollectionPage",
    "BreadcrumbList"
   ]
  }

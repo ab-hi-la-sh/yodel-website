@@ -1,0 +1,9 @@
+{{- /* Clean addresses (no .html). Pages whose canonical points to another page are left out, so the
+     two do not compete in search. */ -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"UTF-8\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- range site.Pages }}{{ if and (ne .Kind "taxonomy") (ne .Kind "term") .Permalink }}
+{{- $url := printf "%s%s" site.Params.origin (partial "path.html" .) -}}
+{{- if or (not .Params.canonical) (eq .Params.canonical $url) }}
+  <url><loc>{{ $url }}</loc></url>{{ end }}{{ end }}{{ end }}
+</urlset>

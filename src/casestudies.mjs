@@ -196,7 +196,7 @@ export function makeCases(file, { button, picture, esc, logos = [] }) {
 
     out.push(`<div class="cs-progress" aria-hidden="true"><i></i></div>
 <section class="cs-hero forest" data-enter><div class="cs-hero-ph">${pic(cfg.photo, { eager: true, sizes: '100vw' })}</div><div class="cs-hero-shade"></div>
-<div class="in cs-hero-in"><div class="cs-hero-copy"><a class="cs-crumb" href="${urlCS}">Case Studies</a>${chalk('All our stories', 'ul', 'chalk-cs-crumb')}<h1>${hero.h1}</h1><p class="lead">${dek}</p></div>
+<div class="in cs-hero-in"><div class="cs-hero-copy"><a class="cs-crumb" href="${urlCS}">Case Studies</a>${chalk('All our stories', 'ul', 'chalk-cs-crumb', { aim: '.cs-crumb' })}<h1>${hero.h1}</h1><p class="lead">${dek}</p></div>
 ${mock(`<div class="cs-hero-stat" aria-hidden="true"><span class="cs-hero-logo"><img src="/assets/logos/${cfg.logo[0]}.webp" width="${cfg.logo[1]}" height="${cfg.logo[2]}" alt=""></span>${count(cfg.hero.n, cfg.hero.suffix)}<span>${cfg.hero.label}</span></div>`)}</div></section>
 <section class="cs-meta"><div class="in"><dl class="cs-meta-dl">${metaHtml}</dl></div></section>`);
 
@@ -243,7 +243,7 @@ ${mock(`<div class="cs-hero-stat" aria-hidden="true"><span class="cs-hero-logo">
         // One device, four transactions: choose one to see it on the handheld.
         out.push(`<section class="sec cs-ch cs-field g-white"><div class="in">${head(n, s.h2, ps[0])}
 <div class="cs-field-grid"><div class="cs-text">${prose(ps.slice(1, 3))}
-${chalk('Try each one', 'd', 'chalk-cs-modes')}<div class="cs-modes" data-cs-modes>${cfg.field.map((m, k) => `<button type="button" class="cs-mode" data-i="${k}" aria-pressed="${k === 0}"><span class="cs-mode-ic">${svg(m.ic)}</span>${m.label}</button>`).join('')}</div>
+${chalk('Try each one', 'd', 'chalk-cs-modes', { aim: '.cs-mode' })}<div class="cs-modes" data-cs-modes>${cfg.field.map((m, k) => `<button type="button" class="cs-mode" data-i="${k}" aria-pressed="${k === 0}"><span class="cs-mode-ic">${svg(m.ic)}</span>${m.label}</button>`).join('')}</div>
 ${prose(ps.slice(3))}</div>
 <div class="cs-field-dev">${mock(`<div class="cs-hh-stack" aria-hidden="true">${handheld(cfg.field.map((m, k) => `<div class="cs-hh-v${k ? '' : ' on'}" data-i="${k}">${m.scr}</div>`).join(''), 'cs-hh-big')}</div>`)}</div></div>
 </div></section>`);
@@ -284,7 +284,7 @@ ${mock(`<div class="cs-vis cs-dash" aria-hidden="true">${chalk('Click to replay 
       out.push(`<section class="sec cs-close g-white"><div class="in"><div class="cs-close-grid">
 <div class="cs-close-h">${head(num(), s.h2)}<div class="row">${button({ variant: 'primary', size: 'lg', href: s.btns[0].href }, s.btns[0].text)}${button({ variant: 'outline', size: 'lg', href: urlCS }, 'Case Studies')}</div></div>
 <div class="cs-text cs-close-t">${ps.map((p, k) => `<p${k === ps.length - 1 ? ' class="cs-pull"' : ''}>${p}</p>`).join('')}</div></div>
-${chalk('Up next', 'dr', 'chalk-cs-next')}<a class="cs-next" href="${oBtn.href}"><span class="cs-next-ph">${pic(o.photo, { sizes: '(max-width: 900px) 100vw, 40vw' })}</span><span class="cs-next-t"><span class="cs-next-k">${oBtn.text}</span><span class="cs-next-go" aria-hidden="true">${svg('arrow')}</span></span></a>
+${chalk('Up next', 'dr', 'chalk-cs-next', { aim: '.cs-next' })}<a class="cs-next" href="${oBtn.href}"><span class="cs-next-ph">${pic(o.photo, { sizes: '(max-width: 900px) 100vw, 40vw' })}</span><span class="cs-next-t"><span class="cs-next-k">${oBtn.text}</span><span class="cs-next-go" aria-hidden="true">${svg('arrow')}</span></span></a>
 </div></section>`);
     }
     return out.join('\n');
@@ -293,7 +293,7 @@ ${chalk('Up next', 'dr', 'chalk-cs-next')}<a class="cs-next" href="${oBtn.href}"
   // ------------------------------------------------------------------ master page
   const master = (sections) => {
     const S = Object.fromEntries(sections.map((s) => [s.n, s]));
-    const hero = S['01'], stories = S['02'], snaps = S['03'], look = S['04'], talk = S['05'];
+    const hero = S['01'], stories = S['02'], snaps = S['03'], talk = S['05'];
     const keyed = [
       { file: 'AlaskaStory', fig: [25, '%', 'of tunnel sales were made online'], tone: 'sky' },
       { file: 'BelmontStory', fig: [20000, '+', 'parking credentials and staff badges'], tone: 'sun' },
@@ -316,21 +316,14 @@ ${mock(`<div class="cs-card-fig" aria-hidden="true">${count(v, suf)}<span>${l}</
       return `<li class="cs-snap" style="--i:${k}"><span class="cs-snap-logo${lg && lg.file === 'merced' ? ' dark' : ''}">${lg ? `<img src="/assets/logos/${lg.file}.webp" width="${lg.w}" height="${lg.h}" alt="" loading="lazy" decoding="async">` : svg(icons[k])}</span><h3>${c.a.title}</h3><p>${c.body}</p></li>`;
     }).join('');
 
-    // "What to look for": the four things a useful story explains, picked out of the paragraph.
-    const lookText = look.paras[0];
-    const sents = lookText.split(/(?<=\.)\s+(?=[A-Z])/);
-    const marks = [['the previous process', 'doc'], ['the locations involved', 'pin'], ['the capabilities introduced', 'layers'], ['the operational change', 'chart']];
-    let second = sents[1];
-    marks.forEach(([m], k) => { second = second.replace(m, `<mark class="cs-mk" data-k="${k}">${m}</mark>`); });
+    // "What to look for in a customer deployment" was removed at the client's request (2026-12-11).
 
     return `<section class="cs-mhero g-paper" data-enter><div class="in cs-mhero-grid">
 <div class="cs-mhero-copy"><h1>${hero.h1}</h1><p class="lead">${hero.paras[0]}</p><div class="row">${button({ variant: 'primary', size: 'lg', href: hero.btns[0].href }, hero.btns[0].text)}</div></div>
-<div class="cs-covers">${keyed.map((k, i) => { const cfg = STORY[k.file]; const b = stories.btns[i]; return `<a class="cs-cover cs-cover-${i}" href="${b.href}" tabindex="-1" aria-hidden="true">${pic(cfg.photo, { eager: i === 0, sizes: '(max-width: 900px) 80vw, 30vw', alt: '' })}${mock(`<span class="cs-cover-fig">${count(k.fig[0], k.fig[1])}</span>`)}</a>`; }).join('')}<span class="cs-cover-sun" aria-hidden="true"></span>${chalk('Start with a story', 'ur', 'chalk-at chalk-cs-covers')}</div>
+<div class="cs-covers">${keyed.map((k, i) => { const cfg = STORY[k.file]; const b = stories.btns[i]; return `<a class="cs-cover cs-cover-${i}" href="${b.href}" tabindex="-1" aria-hidden="true">${pic(cfg.photo, { eager: i === 0, sizes: '(max-width: 900px) 80vw, 30vw', alt: '' })}${mock(`<span class="cs-cover-fig">${count(k.fig[0], k.fig[1])}</span>`)}</a>`; }).join('')}<span class="cs-cover-sun" aria-hidden="true"></span>${chalk('Start with a story', 'ur', 'chalk-at chalk-cs-covers', { aim: '.cs-cover' })}</div>
 </div></section>
-<section class="sec cs-stories g-white" data-moment><div class="in"><div class="cs-sh cs-sh-ch"><h2>${stories.h2}</h2>${chalk('Read a story', 'dr', 'chalk-cs-cards')}</div><div class="cs-cards">${cards}</div></div></section>
+<section class="sec cs-stories g-white" data-moment><div class="in"><div class="cs-sh cs-sh-ch"><h2>${stories.h2}</h2>${chalk('Read a story', 'dr', 'chalk-cs-cards', { aim: '.cs-card' })}</div><div class="cs-cards">${cards}</div></div></section>
 <section class="sec cs-snaps g-paper" data-moment><div class="in"><div class="cs-sh"><h2>${snaps.h2}</h2></div><ul class="cs-snap-grid">${snapsHtml}</ul></div></section>
-<section class="sec cs-look g-white" data-moment><div class="in cs-look-grid"><div class="cs-look-t"><h2>${look.h2}</h2><p class="cs-look-lead">${sents[0]} ${second}</p><p>${sents.slice(2).join(' ')}</p></div>
-${mock(`<div class="cs-anat" aria-hidden="true"><span class="cs-anat-h">${svg('doc')}Case study</span>${marks.map(([m, ic], k) => `<span class="cs-anat-r" data-k="${k}" style="--i:${k}"><span class="cs-anat-ic">${svg(ic)}</span><span class="cs-anat-l">${m.replace(/^the /, '')}</span><i></i></span>`).join('')}</div>`)}</div></section>
 <section class="sec cs-talk g-forest forest"><div class="in cs-talk-grid"><div><h2>${talk.h2}</h2><p>${talk.paras[0]}</p></div><div class="row">${button({ variant: 'sun', size: 'lg', href: talk.btns[0].href }, talk.btns[0].text)}</div></div></section>`;
   };
 

@@ -1,0 +1,10 @@
+{{- /* A photograph from static/assets/img with its 800px version where one exists.
+     Usage: partial "picture.html" (dict "name" "trailhead" "sizes" "50vw" "eager" false "alt" "")
+     Leave "alt" out to use the photograph's description from data/photos.json. */ -}}
+{{- $p := index hugo.Data.photos.photos .name -}}
+{{- if not $p }}{{ errorf "Unknown photo %q" .name }}{{ end -}}
+{{- $base := printf "/assets/img/%s" .name -}}
+{{- $alt := cond (isset . "alt") .alt (index hugo.Data.photos.alt .name | default "") -}}
+{{- $sizes := .sizes | default "(max-width: 900px) 100vw, 50vw" -}}
+<img src="{{ $base }}.webp"{{ if $p.small }} srcset="{{ $base }}-800.webp 800w, {{ $base }}.webp {{ $p.w }}w" sizes="{{ $sizes }}"{{ end }} width="{{ $p.w }}" height="{{ $p.h }}" alt="{{ $alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- /**/ -}}

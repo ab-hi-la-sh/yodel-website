@@ -26,6 +26,7 @@ const P = {
   tree: '<path d="M12 21v-5M12 3l6 8h-3l4 5H5l4-5H6z"/>',
   landmark: '<path d="M3 21h18M5 18h14M6 10v8m4-8v8m4-8v8m4-8v8M3 10h18L12 4z"/>',
   tent: '<path d="M3 20L12 4l9 16zM12 4v16M9 20l3-6 3 6"/>',
+  anchor: '<circle cx="12" cy="5" r="2"/><path d="M12 7v14M8 11h8"/><path d="M4 14a8 8 0 0016 0"/><path d="M4 14l-1.5 1.5M4 14l1.5 1.5M20 14l-1.5 1.5M20 14l1.5 1.5"/>',
   mountain: '<path d="M3 19l6-10 4 6 2-3 6 7z"/><path d="M8 11l1.5 1.5L11 11"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/>',
   book: '<path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 5v16M8 7h7"/>',
@@ -36,6 +37,10 @@ const P = {
   pool: '<path d="M8 3.5V15M15 3.5V15M8 7h7M8 11h7"/><path d="M3 19c2 0 2-1.5 4.5-1.5S10 19 12 19s2-1.5 4.5-1.5S19 19 21 19"/>',
   umbrella: '<path d="M4 12a8 8 0 0116 0z"/><path d="M12 12l3 8M3 20.5h18"/>',
   wheel: '<circle cx="12" cy="10" r="6.5"/><path d="M12 3.5v13M5.5 10h13M7.4 5.4l9.2 9.2m0-9.2l-9.2 9.2M8 21l4-4.5 4 4.5"/>',
+  browser: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18M6 6.3h.01M8.5 6.3h.01M7 12h6M7 15.5h10"/>',
+  music: '<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',
+  party: '<path d="M4 20l5-14 9 9z"/><path d="M14 4l1 2M19 6l-2 1M20 11h-2M13 9c1-2 3-3 5-3"/>',
+  trophy: '<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 13v4M8.5 20h7M10 17h4"/>',
   building: '<path d="M4 9v10h16V9M3 7l9-4 9 4v2H3V7Zm6 5v4m6-4v4"/>',
 };
 
@@ -44,8 +49,9 @@ const BY_HREF = {
   '/products/pay-by-plate': 'car', '/products/ticketing': 'ticket', '/products/discount-pass-verification': 'badge',
   '/products/parking-enforcement': 'shield', '/products/wallet': 'wallet', '/products/analytics': 'chart',
   '/products/mobile-cashier': 'handheld', '/products/chatterpillar': 'chat', '/products': 'sliders',
+  '/products/chatterpillar/ai-knowledge': 'book', '/products/chatterpillar/operations': 'list', '/products/chatterpillar/deployment': 'pin',
   '/areas-we-serve/parks': 'tree', '/areas-we-serve/beaches': 'umbrella', '/areas-we-serve/parking': 'parking',
-  '/areas-we-serve/fairs-and-festivals': 'wheel', '/areas-we-serve/pools': 'pool', '/areas-we-serve/museums': 'landmark', '/areas-we-serve/trails': 'mountain',
+  '/areas-we-serve/fairs-and-festivals': 'wheel', '/areas-we-serve/pools': 'pool', '/areas-we-serve/museums': 'landmark', '/areas-we-serve/trails': 'mountain', '/areas-we-serve/ports': 'anchor',
   '/blog': 'book', '/resources/case-studies': 'pin', '/resources/webinars': 'video', '/support': 'help', '/contact': 'chat',
 };
 const BY_WORD = [
@@ -60,7 +66,8 @@ const BY_WORD = [
   [/single visits|packs|punch/i, 'wallet'], [/entrance|gated|staffed/i, 'building'],
 ];
 
+export const iconKey = (key) => `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${P[key]}</svg>`;
 export function iconFor(title, href) {
-  const key = (href && BY_HREF[href]) || (BY_WORD.find(([re]) => re.test(title.replace(/&amp;/g, '&'))) || [])[1] || 'ticket';
+  const key = (href && BY_HREF[href.split('#')[0]]) || (BY_WORD.find(([re]) => re.test(title.replace(/&amp;/g, '&'))) || [])[1] || 'ticket';
   return `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${P[key]}</svg>`;
 }

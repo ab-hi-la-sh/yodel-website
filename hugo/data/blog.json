@@ -1,0 +1,103 @@
+{
+  "_note": "Blog settings (client, 2026-12-11). Article copy lives in content-v3.txt (PAGE 43-51). Authors are placeholders until the client supplies names, roles, photos and bios: replace the 'tbd' entry or add new ones and point each post's author at them. Dates are drafts spread over recent months; change them freely. Every visible string here counts as approved copy for tools/check-copy.py.",
+  "perPage": 6,
+  "authors": {
+    "tbd": {
+      "name": "Author name",
+      "role": "Role at Yodel",
+      "bio": "A short author bio will appear here. It will introduce the writer, their work with public agencies and venues, and the subjects they cover on the Yodel blog."
+    }
+  },
+  "banners": {
+    "PayByPlate": {
+      "kicker": "Yodel Pay by Plate",
+      "title": "The license plate is the pass.",
+      "text": "Sell daily parking and annual vehicle permits online and let staff validate them by plate.",
+      "href": "/products/pay-by-plate",
+      "link": "Explore Pay by Plate",
+      "photo": "pbp-arrival"
+    },
+    "DiscountPass": {
+      "kicker": "Yodel Discount Pass Verification",
+      "title": "Move eligibility reviews online.",
+      "text": "Collect documents, review applications and offer approved visitors the right pass.",
+      "href": "/products/discount-pass-verification",
+      "link": "Explore Discount Pass Verification",
+      "photo": "dp-beach-chairs"
+    },
+    "Beaches": {
+      "kicker": "Yodel for beaches",
+      "title": "Daily and seasonal beach passes, without the badges.",
+      "text": "Sell passes online and give attendants a simple way to validate them at the access point.",
+      "href": "/areas-we-serve/beaches",
+      "link": "Explore Yodel for beaches",
+      "photo": "beach"
+    },
+    "Trails": {
+      "kicker": "Yodel for trails",
+      "title": "Fees at unstaffed trailheads, collected digitally.",
+      "text": "QR-linked purchases and plate-linked permits that staff can check on their rounds.",
+      "href": "/areas-we-serve/trails",
+      "link": "Explore Yodel for trails",
+      "photo": "lakeside-trail"
+    },
+    "Ticketing": {
+      "kicker": "Yodel Ticketing",
+      "title": "Online admission, timed entry and add-ons.",
+      "text": "Set arrival windows and capacity, then validate tickets at the entrance.",
+      "href": "/products/ticketing",
+      "link": "Explore Ticketing",
+      "photo": "entrance-station"
+    },
+    "Enforcement": {
+      "kicker": "Yodel Parking Enforcement",
+      "title": "Plate checks and violation records in one place.",
+      "text": "Check plates in the field and keep a record your team can follow up on.",
+      "href": "/products/parking-enforcement",
+      "link": "Explore Parking Enforcement",
+      "photo": "pe-lot"
+    },
+    "Pass": {
+      "kicker": "Yodel Pass",
+      "title": "Access to parks, beaches, parking, pools and trails.",
+      "text": "One platform for passes, permits, eligibility and validation across your locations.",
+      "href": "/pass",
+      "link": "Explore Yodel Pass",
+      "photo": "park-parking"
+    },
+    "Chatterpillar": {
+      "kicker": "Chatterpillar",
+      "title": "AI visitor assistance built on your own information.",
+      "text": "Answer routine questions and route the rest to your team.",
+      "href": "/products/chatterpillar",
+      "link": "Explore Chatterpillar",
+      "photo": "visitor-desk"
+    },
+    "Pools": {
+      "kicker": "Yodel for pools",
+      "title": "Daily entry and digital punch cards.",
+      "text": "Sell visits online and validate them at the front desk in seconds.",
+      "href": "/areas-we-serve/pools",
+      "link": "Explore Yodel for pools",
+      "photo": "outdoor-pool"
+    }
+  },
+  "ui": {
+    "featured": "Featured",
+    "readArticle": "Read the article",
+    "contents": "Contents",
+    "aboutAuthor": "About the author",
+    "moreFromAuthor": "Read the full bio",
+    "bookDemo": "Book a demo",
+    "keepReading": "Keep reading",
+    "allTopics": "All topics",
+    "noResults": "No articles in this topic yet.",
+    "previous": "Previous",
+    "next": "Next",
+    "pagination": "Blog pages",
+    "minRead": "min read",
+    "by": "By",
+    "backToBlog": "Back to the blog",
+    "progress": "Reading progress"
+  }
+}

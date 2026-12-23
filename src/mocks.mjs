@@ -63,6 +63,11 @@ export const screens = {
     <div class="mk-slots"><span>9:00</span><span class="on">10:00</span><span>11:00</span><span class="full">12:00</span></div>
     <div class="mk-lines"><div><span>Adult</span><span class="mk-qty"><i>−</i>2<i>+</i></span></div><div><span>Child</span><span class="mk-qty"><i>−</i>1<i>+</i></span></div><div class="extra"><span>Parking add-on</span><span class="mk-qty"><i>−</i>1<i>+</i></span></div></div>
     <div class="mk-btn primary">Continue</div></div>`,
+  // Digital Passes & Permits: choosing a day-use or annual pass for a vehicle.
+  passes: () => `<div class="mk-co"><div class="mk-co-head"><strong>Choose a pass</strong>${bar(30)}</div>
+    <div class="mk-lines"><div class="on"><span>Day-use vehicle pass</span><span class="mk-qty"><i>−</i>1<i>+</i></span></div><div><span>Annual vehicle permit</span><span class="mk-qty"><i>−</i>0<i>+</i></span></div><div><span>Seasonal beach pass</span><span class="mk-qty"><i>−</i>0<i>+</i></span></div></div>
+    <div class="mk-lines"><div class="extra"><span>License plate</span>${plate('4827')}</div><div class="extra"><span>Valid</span><span>Today, all day</span></div></div>
+    <div class="mk-btn primary">Continue</div></div>`,
   summary: () => `<div class="mk-co"><div class="mk-co-head"><strong>Order summary</strong></div>
     <div class="mk-lines sum"><div><span>Adult · Sat 14 Jun, 10:00</span><span>× 2</span></div><div><span>Child · Sat 14 Jun, 10:00</span><span>× 1</span></div><div class="extra"><span>Parking add-on</span><span>× 1</span></div><div class="extra"><span>Guided walk add-on</span><span>× 2</span></div></div>
     <div class="mk-pay"><span class="mk-paybtn">Apple Pay</span><span class="mk-paybtn">Google Pay</span><span class="mk-paybtn card">Card</span></div></div>`,

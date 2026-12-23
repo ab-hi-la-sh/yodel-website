@@ -1761,3 +1761,336 @@
     set();
   });
 })();
+
+// Yodel Tix (/ticketing): the event page examples, the extras cart and the Belmont figures.
+(function () {
+  var each = function (l, f) { Array.prototype.forEach.call(l, f); };
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // One page, three kinds of event: the swatches retheme the example (and it cycles on its own
+  // until a visitor picks one, pausing while hovered or focused).
+  each(document.querySelectorAll('[data-tx-studio]'), function (box) {
+    var sws = box.querySelectorAll('.tx-sw'), slots = box.querySelectorAll('.tx-studio-slot'), k = 0, timer = null, held = false;
+    var show = function (i) {
+      k = i;
+      each(sws, function (b, j) { b.setAttribute('aria-pressed', String(j === i)); });
+      each(slots, function (s, j) { s.classList.toggle('on', j === i); });
+    };
+    each(sws, function (b, i) { b.addEventListener('click', function () { clearInterval(timer); timer = null; show(i); }); });
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var start = function () { if (!timer) timer = setInterval(function () { if (!held) show((k + 1) % sws.length); }, 3600); };
+    box.addEventListener('mouseenter', function () { held = true; });
+    box.addEventListener('mouseleave', function () { held = false; });
+    box.addEventListener('focusin', function () { held = true; });
+    box.addEventListener('focusout', function () { held = false; });
+    new IntersectionObserver(function (es, io) { if (es[0].isIntersecting) { start(); io.disconnect(); } }, { threshold: 0.4 }).observe(box);
+  });
+
+  // Extras: each chip adds its own line to the cart and its own credential beside it.
+  each(document.querySelectorAll('[data-tx-cart]'), function (sec) {
+    var total = sec.querySelector('[data-total]');
+    var sum = function () {
+      var t = 0;
+      each(sec.querySelectorAll('.tx-cart li.on'), function (li) { t += +li.getAttribute('data-p'); });
+      if (total) total.textContent = '$' + t.toFixed(2);
+    };
+    each(sec.querySelectorAll('.tx-chip'), function (b) {
+      b.addEventListener('click', function () {
+        var on = b.getAttribute('aria-pressed') !== 'true', k = b.getAttribute('data-k');
+        b.setAttribute('aria-pressed', String(on));
+        each(sec.querySelectorAll('[data-k="' + k + '"]:not(.tx-chip)'), function (el) { el.classList.toggle('on', on); });
+        sum();
+      });
+    });
+    sum();
+  });
+
+  // The two Belmont figures count up once, as the section comes into view.
+  var nums = document.querySelectorAll('.tx-num[data-to]');
+  if (!nums.length || reduce || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      var el = e.target, to = +el.getAttribute('data-to'), t0 = null;
+      var step = function (t) {
+        if (!t0) t0 = t;
+        var p = Math.min(1, (t - t0) / 1400), v = Math.round(to * (1 - Math.pow(1 - p, 3)));
+        el.textContent = v.toLocaleString('en-US') + '+';
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    });
+  }, { threshold: 0.6 });
+  each(nums, function (n) { io.observe(n); });
+})();
+
+/* Parent homepage hero video (src/parent.mjs): a pause control (WCAG 2.2.2), reduced motion
+   stops it on its poster, and it rests while scrolled out of view. */
+(function () {
+  var v = document.querySelector('[data-pt-video]');
+  var b = document.querySelector('[data-pt-video-toggle]');
+  if (!v || !b) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var userPaused = reduce;
+  function show() {
+    var p = v.paused;
+    b.classList.toggle('is-paused', p);
+    b.setAttribute('aria-label', p ? 'Play background video' : 'Pause background video');
+  }
+  if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    if (v.paused) { userPaused = false; var r = v.play(); if (r && r.catch) r.catch(function () {}); }
+    else { userPaused = true; v.pause(); }
+  });
+  v.addEventListener('play', show); v.addEventListener('pause', show);
+  v.loop = true;
+  v.addEventListener('ended', function () { // safety net if a browser stops at the end despite loop
+    if (userPaused) return;
+    v.currentTime = 0; var r = v.play(); if (r && r.catch) r.catch(function () {});
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) v.pause();
+        else if (!userPaused) { var r = v.play(); if (r && r.catch) r.catch(function () {}); }
+      });
+    }).observe(v);
+  }
+  show();
+})();
+
+/* Yodel Ticketing pages (src/tixpages.mjs): the connectivity switch, the paid or free switch and
+   the access-group picker. Each control changes only the illustration beside it. */
+(function () {
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  each(document.querySelectorAll('[data-tp-off]'), function (box) {
+    var b = box.querySelector('[data-tp-off-btn]'), q = box.querySelector('[data-tp-q]'), t = null, n = 0;
+    if (!b) return;
+    b.addEventListener('click', function () {
+      var off = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(off));
+      box.classList.toggle('is-off', off);
+      clearInterval(t); n = 0; if (q) q.textContent = '0';
+      if (off) t = setInterval(function () { n += 1; if (q) q.textContent = String(n); if (n >= 24) clearInterval(t); }, 260);
+    });
+  });
+  each(document.querySelectorAll('[data-tp-price]'), function (box) {
+    var bs = box.querySelectorAll('.tp-seg button');
+    each(bs, function (b) {
+      b.addEventListener('click', function () {
+        each(bs, function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        box.classList.toggle('is-free', b.getAttribute('data-v') === 'free');
+      });
+    });
+  });
+  each(document.querySelectorAll('[data-tp-pick]'), function (box) {
+    var bs = box.querySelectorAll('.tp-crs-btns button');
+    function set(k) {
+      each(bs, function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-k') === k)); });
+      each(box.querySelectorAll('.tp-crs-c,.tp-map-pt'), function (el) { el.classList.toggle('on', el.getAttribute('data-k') === k); });
+    }
+    each(bs, function (b) { b.addEventListener('click', function () { set(b.getAttribute('data-k')); }); });
+    set('spec');
+  });
+})();
+
+// Chalk notes aim at their control (src/chalk.mjs, data-aim). Each note is moved with the CSS
+// translate property so its arrow tip stops just short of the nearest matching control in its
+// section, at every width and after layout changes (a deck card opening, a resize). Without
+// JavaScript the notes keep their drawn position.
+(function () {
+  var notes = [].slice.call(document.querySelectorAll('.chalk'));
+  if (!notes.length) return;
+  var GAP = 6, MAX = 420, BACK = 160;
+  var TRAVEL = { dr: [1, 1], dl: [-1, 1], d: [0, 1], r: [1, 0], l: [-1, 0], ur: [1, -1], ul: [-1, -1] };
+  // Points along the drawn arrow (the second half of the line and the head), on screen.
+  function arrowPts(c) {
+    var svg = c.querySelector('.chalk-arrow'), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+    var k = r.width / vb.width, ps = svg.querySelectorAll('path'), out = [];
+    [[ps[0], 0.45, 14], [ps[1], 0, 8]].forEach(function (s) {
+      var L = s[0].getTotalLength();
+      for (var i = 0; i <= s[2]; i++) { var q = s[0].getPointAtLength(L * (s[1] + (1 - s[1]) * i / s[2])); out.push([r.left + q.x * k, r.top + q.y * k]); }
+    });
+    var hv = ps[1].getAttribute('d').match(/-?[\d.]+/g).map(Number);
+    return { pts: out, tip: [r.left + hv[2] * k, r.top + hv[3] * k], tail: ps[0].getPointAtLength(0), k: k, r: r };
+  }
+  // Boxes an arrow must not enter: anything drawn as a surface (a fill, a border, a shadow, a
+  // picture) in the note's section, apart from the note's own ancestors and any surface the
+  // note's text already sits on.
+  function boxesFor(c, scope, tailX, tailY) {
+    var out = [];
+    [].forEach.call(scope.querySelectorAll('*'), function (e) {
+      if (e.contains(c) || c.contains(e) || e.closest('.chalk')) return;
+      var r = e.getBoundingClientRect();
+      if (r.width < 8 || r.height < 8) return;
+      if (tailX > r.left && tailX < r.right && tailY > r.top && tailY < r.bottom) return;
+      var tag = e.tagName, s;
+      if (!/^(IMG|VIDEO|CANVAS|PICTURE|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(tag)) {
+        s = getComputedStyle(e);
+        var bg = s.backgroundColor, a = bg.match(/rgba?\(([^)]+)\)/), alpha = a ? (a[1].split(',')[3] === undefined ? 1 : parseFloat(a[1].split(',')[3])) : 0;
+        var bordered = parseFloat(s.borderTopWidth) > 0 && s.borderTopStyle !== 'none' || parseFloat(s.borderLeftWidth) > 0 && s.borderLeftStyle !== 'none';
+        if (!(alpha > 0.05 || bordered || s.boxShadow !== 'none' || s.backgroundImage !== 'none')) return;
+        if (s.visibility === 'hidden' || parseFloat(s.opacity) === 0) return;
+      }
+      out.push(r);
+    });
+    return out;
+  }
+  function hits(pts, boxes, dx, dy) {
+    for (var i = 0; i < pts.length; i++) {
+      var x = pts[i][0] + dx, y = pts[i][1] + dy;
+      for (var j = 0; j < boxes.length; j++) { var b = boxes[j]; if (x > b.left && x < b.right && y > b.top && y < b.bottom) return true; }
+    }
+    return false;
+  }
+  function tipOf(c) {
+    var s = c.querySelector('.chalk-arrow').getBoundingClientRect();
+    var dir = (c.className.match(/\bchalk-(dr|dl|ur|ul|r|l|d)\b/) || [])[1];
+    var x = { dr: s.right, ur: s.right, r: s.right, dl: s.left, ul: s.left, l: s.left, d: s.left + s.width / 2 }[dir];
+    var y = { dr: s.bottom, dl: s.bottom, d: s.bottom, ur: s.top, ul: s.top, r: s.top + s.height / 2, l: s.top + s.height / 2 }[dir];
+    return { x: x, y: y, dir: dir };
+  }
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function aimPoint(t, r) {
+    var vert = /^(d|dr|dl|ur|ul)$/.test(t.dir);
+    var ix = Math.min(r.width * 0.3, 28), iy = Math.min(r.height * 0.3, 14);
+    // The edge facing the tip: above or below for arrows that travel down or up, beside for
+    // arrows that travel sideways; a diagonal tip level with the control takes its side.
+    var beside = !vert || ((t.x < r.left || t.x > r.right) && t.y > r.top + iy && t.y < r.bottom - iy);
+    if (beside) {
+      var x = t.x < r.left + r.width / 2 ? r.left - GAP : r.right + GAP;
+      return { x: x, y: clamp(t.y, r.top + iy, r.bottom - iy) };
+    }
+    var y = t.y < r.top + r.height / 2 ? r.top - GAP : r.bottom + GAP;
+    return { x: clamp(t.x, r.left + ix, r.right - ix), y: y };
+  }
+  function run() {
+    notes.forEach(function (c) { c.style.translate = ''; });
+    var moves = notes.map(function (c) {
+      if (!c.getClientRects().length || getComputedStyle(c).display === 'none') return null;
+      var scope = c.closest('section') || document;
+      var t = tipOf(c), box = c.getBoundingClientRect(), W = document.documentElement.clientWidth;
+      var A = arrowPts(c), tv = TRAVEL[t.dir] || [0, 1], tl = Math.hypot(tv[0], tv[1]);
+      // the tip plus a point GAP beyond it, so the arrow stops short of an edge
+      var pts = A.pts.concat([[A.tip[0] + tv[0] / tl * GAP, A.tip[1] + tv[1] / tl * GAP]]);
+      var tx = A.r.left + A.tail.x * A.k, ty = A.r.top + A.tail.y * A.k;
+      var boxes = boxesFor(c, scope, tx, ty);
+      function clear(dx, dy) {
+        for (var s = 0; s <= BACK; s += 3) {
+          // back off along one axis only, so the tip stays lined up with its control
+          var ex = tv[1] ? dx : dx - tv[0] * s, ey = tv[1] ? dy - tv[1] * s : dy;
+          if (box.left + ex < 4 || box.right + ex > W - 4) break;
+          if (!hits(pts, boxes, ex, ey)) return [c, ex, ey];
+        }
+        return [c, dx, dy];
+      }
+      if (!c.hasAttribute('data-aim')) return clear(0, 0);
+      // Nearest control first; a move that would push the note off the screen is skipped.
+      var cands = [].map.call(scope.querySelectorAll(c.getAttribute('data-aim')), function (e) {
+        var r = e.getBoundingClientRect();
+        if (!r.width || !r.height) return null;
+        return { d: Math.hypot(Math.max(r.left - t.x, 0, t.x - r.right), Math.max(r.top - t.y, 0, t.y - r.bottom)), r: r };
+      }).filter(Boolean).sort(function (a, b) { return a.d - b.d; });
+      for (var i = 0; i < cands.length; i++) {
+        var p = aimPoint(t, cands[i].r), dx = p.x - t.x, dy = p.y - t.y;
+        if (Math.hypot(dx, dy) > MAX) continue;
+        if (box.left + dx < 4 || box.right + dx > W - 4) continue;
+        return clear(dx, dy);
+      }
+      return clear(0, 0);
+    });
+    moves.forEach(function (m) { if (m && (Math.round(m[1]) || Math.round(m[2]))) m[0].style.translate = Math.round(m[1]) + 'px ' + Math.round(m[2]) + 'px'; });
+  }
+  var queued = false;
+  function soon() { if (queued) return; queued = true; requestAnimationFrame(function () { queued = false; run(); }); }
+  run();
+  window.addEventListener('load', soon);
+  window.addEventListener('resize', soon);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(soon);
+  document.addEventListener('transitionend', function (e) { if (!e.target.closest || !e.target.closest('.chalk')) soon(); });
+  document.addEventListener('click', function () { setTimeout(soon, 50); setTimeout(soon, 500); });
+})();
+
+
+
+/* Blog index (src/blog.mjs): topic filters. Page 1 carries every card; with a topic chosen it
+   shows every matching article (all pages, the featured one too) and hides the page numbers.
+   The chips are links to /blog?topic=…, so they work from page 2 and without JavaScript. */
+(function () {
+  var list = document.querySelector('[data-blog-list]');
+  if (!list) return;
+  var chips = list.querySelectorAll('.bl-chip');
+  var cards = list.querySelectorAll('.bl-card');
+  var empty = list.querySelector('[data-blog-empty]');
+  var onFirst = location.pathname.replace(/\/$/, '') === '/blog';
+  function apply(topic, push) {
+    var shown = 0;
+    Array.prototype.forEach.call(chips, function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-topic') === topic)); });
+    Array.prototype.forEach.call(cards, function (card) {
+      var page = card.getAttribute('data-page');
+      var show = topic ? card.getAttribute('data-topic') === topic : page === '1';
+      card.hidden = !show;
+      if (show) shown++;
+    });
+    list.classList.toggle('is-filtering', !!topic);
+    if (empty) empty.hidden = shown > 0;
+    if (push && history.replaceState) history.replaceState(null, '', topic ? '/blog?topic=' + topic + '#articles' : '/blog#articles');
+  }
+  if (!onFirst) return; // later pages: the chips are plain links back to page 1
+  Array.prototype.forEach.call(chips, function (c) {
+    c.addEventListener('click', function (e) { e.preventDefault(); apply(c.getAttribute('data-topic'), true); });
+  });
+  var q = new URLSearchParams(location.search).get('topic');
+  if (q && list.querySelector('.bl-chip[data-topic="' + q + '"]')) apply(q, false);
+})();
+
+/* Blog article (src/blog.mjs): reading progress, the contents list following the reader, and
+   the author's bio opening from the byline. */
+(function () {
+  var prose = document.querySelector('[data-prose]');
+  if (!prose) return;
+  var bar = document.querySelector('[data-read-progress]');
+  var links = document.querySelectorAll('.bl-toc a');
+  var heads = Array.prototype.map.call(links, function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var r = prose.getBoundingClientRect();
+    var total = r.height - innerHeight * 0.6;
+    var p = Math.min(1, Math.max(0, -r.top / (total > 0 ? total : 1)));
+    if (bar) bar.style.setProperty('--p', p.toFixed(4));
+    var cur = -1;
+    heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 140) cur = i; });
+    Array.prototype.forEach.call(links, function (a, i) { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+
+  // The sidebar (contents and banner) sticks at the top; when it is taller than the window it
+  // sticks lower instead, so its foot (the banner) is never cut off.
+  var side = document.querySelector('.bl-side');
+  function fitSide() {
+    if (!side) return;
+    // Never higher than 96px (the floating header); if it still does not fit, it scrolls itself.
+    side.classList.remove('is-tall'); side.style.maxHeight = '';
+    var room = innerHeight - 116;
+    if (side.offsetHeight > room) { side.classList.add('is-tall'); side.style.maxHeight = room + 'px'; }
+    side.style.top = Math.max(96, Math.min(110, innerHeight - side.offsetHeight - 20)) + 'px';
+  }
+  addEventListener('resize', fitSide);
+  addEventListener('load', fitSide);
+  fitSide();
+
+  var btn = document.querySelector('[data-author-btn]');
+  var pop = document.getElementById('author-pop');
+  if (!btn || !pop) return;
+  function set(open) { pop.hidden = !open; btn.setAttribute('aria-expanded', String(open)); }
+  btn.addEventListener('click', function (e) { e.stopPropagation(); set(pop.hidden); });
+  document.addEventListener('click', function (e) { if (!pop.hidden && !pop.contains(e.target)) set(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { set(false); btn.focus(); } });
+  var more = pop.querySelector('[data-author-more]');
+  if (more) more.addEventListener('click', function () { set(false); });
+})();

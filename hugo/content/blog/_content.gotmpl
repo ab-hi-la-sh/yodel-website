@@ -1,0 +1,19 @@
+{{/* Makes the blog's numbered pages (/blog/page/2, /blog/page/3 ...) from the number of published
+     articles (not drafts, not dated in the future). Page 1 is /blog itself (content/blog/_index.md). */}}
+{{- $n := 0 -}}
+{{- range os.ReadDir "content/blog" -}}
+  {{- if and (strings.HasSuffix .Name ".md") (not (strings.HasPrefix .Name "_")) -}}
+    {{- $src := os.ReadFile (printf "content/blog/%s" .Name) -}}
+    {{- $fm := dict -}}
+    {{- with findRESubmatch `(?s)\A---\r?\n(.*?)\r?\n---` $src 1 }}{{ $fm = transform.Unmarshal (index (index . 0) 1) }}{{ end -}}
+    {{- $future := and $fm.date (gt (time $fm.date).Unix now.Unix) -}}
+    {{- if not (or $fm.draft $future) }}{{ $n = add $n 1 }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- $per := site.Params.blogPerPage | default 6 -}}
+{{- $pages := int (math.Ceil (div (float (sub $n 1)) $per)) -}}
+{{- if gt $pages 1 -}}
+{{- range $p := seq 2 $pages -}}
+{{- $.AddPage (dict "path" (printf "page/%d" $p) "title" (printf "The Yodel Blog, Page %d" $p) "kind" "page" "layout" "blogindex" "params" (dict "pageNo" $p "listing" true "seoTitle" (printf "The Yodel Blog, Page %d | Yodel" $p))) -}}
+{{- end -}}
+{{- end -}}

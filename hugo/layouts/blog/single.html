@@ -1,0 +1,37 @@
+{{/* A blog article. Written in Markdown (content/blog/<slug>.md): "## " headings become the
+     contents list, "Term" + ": Explanation" lines become highlighted points, "- " lines lists.
+     The topic banner (data/blog.json banners) goes in the middle of the article and under the
+     contents list. */}}
+{{ define "main" }}
+{{- $U := hugo.Data.blog.ui -}}
+{{- $a := index hugo.Data.blog.authors .Params.author -}}
+{{- $B := index hugo.Data.blog.banners .Params.banner -}}
+{{- $body := .Content | string -}}
+{{- $body = $body | replaceRE "<dl>" "<dl class=\"bl-points\">" | replaceRE "(?s)<dt>(.*?)</dt>\\s*<dd>(.*?)</dd>" "<div><dt>$1</dt><dd>$2</dd></div>" | replaceRE "<ul>" "<ul class=\"bl-list-ul\">" -}}
+{{- $parts := split $body "<h2 " -}}
+{{- $n := sub (len $parts) 1 -}}
+{{- $at := math.Min (sub $n 1) (math.Max 1 (math.Floor (div (float $n) 2))) -}}
+{{- $banner := partial "blog/banner.html" (dict "B" $B "U" $U) -}}
+{{- $prose := index $parts 0 -}}
+{{- range $i, $p := after 1 $parts }}{{ $prose = printf "%s<h2 %s" $prose $p }}{{ if eq (add $i 1) (int $at) }}{{ $prose = printf "%s%s" $prose $banner }}{{ end }}{{ end -}}
+{{- $self := . -}}
+{{- $posts := (where (where site.RegularPages "Section" "blog") "Params.listing" "ne" true).ByDate.Reverse -}}
+{{- $same := where (where $posts "Params.topic" .Params.topic) "RelPermalink" "ne" .RelPermalink -}}
+{{- $other := where (where $posts "Params.topic" "ne" .Params.topic) "RelPermalink" "ne" .RelPermalink -}}
+{{- $related := first 3 ($same | append $other) -}}
+<div class="bl-progress" aria-hidden="true"><span data-read-progress></span></div>
+<section class="bl-head g-paper" data-enter><div class="in">
+<nav class="bl-crumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog">Blog</a></li><li><span aria-current="page">{{ .Title }}</span></li></ol></nav>
+<span class="bl-topic">{{ .Params.topic }}</span><h1>{{ .Title }}</h1><p class="bl-sub">{{ .Description }}</p>
+<div class="bl-byline bl-byline-lg">{{ partial "blog/avatar.html" (dict "name" $a.name) }}<span class="bl-by-who">{{ $U.by }} <button class="bl-by-btn" type="button" aria-expanded="false" aria-controls="author-pop" data-author-btn>{{ $a.name }}</button><div class="bl-pop" id="author-pop" role="dialog" aria-label="{{ $U.aboutAuthor }}" hidden>{{ partial "blog/avatar.html" (dict "name" $a.name "cls" "lg") }}<div><p class="bl-pop-n">{{ $a.name }}</p><p class="bl-pop-r">{{ $a.role }}</p><p>{{ $a.bio }}</p><a href="#author" data-author-more>{{ $U.moreFromAuthor }}</a></div></div></span>{{ partial "blog/meta.html" . }}</div>
+<figure class="bl-hero-img">{{ partial "picture.html" (dict "name" .Params.photo "eager" true "sizes" "(max-width: 1240px) 100vw, 1240px") }}</figure>
+</div></section>
+<section class="sec g-white bl-body"><div class="in bl-cols">
+<aside class="bl-side"><a class="bl-side-back" href="/blog">{{ $U.backToBlog }}</a><nav class="bl-toc" aria-label="{{ $U.contents }}"><p class="bl-toc-h">{{ $U.contents }}</p><ol>{{ range .Fragments.Headings }}{{ range .Headings }}<li><a href="#{{ .ID }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ol></nav>
+<aside class="bl-side-ad" aria-label="{{ $B.kicker }}"><a class="bl-side-ad-img" href="{{ $B.href }}" tabindex="-1" aria-hidden="true">{{ partial "picture.html" (dict "name" $B.photo "sizes" "260px" "alt" "") }}</a>
+<div class="bl-side-ad-txt"><span class="bl-ad-k"><span class="bl-ad-dot" aria-hidden="true"></span>{{ $B.kicker }}</span><p class="bl-side-ad-t">{{ $B.title }}</p><a class="yd-btn yd-btn-sun" href="/contact">{{ $U.bookDemo }}</a><a class="bl-side-ad-more" href="{{ $B.href }}">{{ $B.link }}</a></div></aside></aside>
+<article class="bl-prose" data-prose>{{ $prose | safeHTML }}
+<section class="bl-author" id="author" aria-label="{{ $U.aboutAuthor }}">{{ partial "blog/avatar.html" (dict "name" $a.name "cls" "lg") }}<div><p class="bl-author-k">{{ $U.aboutAuthor }}</p><p class="bl-author-n">{{ $a.name }}</p><p class="bl-author-r">{{ $a.role }}</p><p>{{ $a.bio }}</p></div></section>
+</article></div></section>
+<section class="sec g-paper bl-related"><div class="in"><h2>{{ $U.keepReading }}</h2><ul class="bl-grid" role="list">{{ range $related }}{{ partial "blog/card.html" (dict "p" .) }}{{ end }}</ul></div></section>
+{{ end }}

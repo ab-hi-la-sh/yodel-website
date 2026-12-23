@@ -1,0 +1,5 @@
+{{- $B := .B -}}{{- $U := .U -}}
+<aside class="bl-ad" aria-label="{{ $B.kicker }}"><div class="bl-ad-img">{{ partial "picture.html" (dict "name" $B.photo "sizes" "(max-width: 700px) 100vw, 280px" "alt" "") }}</div>
+<div class="bl-ad-txt"><span class="bl-ad-k"><span class="bl-ad-dot" aria-hidden="true"></span>{{ $B.kicker }}</span><p class="bl-ad-t">{{ $B.title }}</p><p>{{ $B.text }}</p>
+<div class="row"><a class="yd-btn yd-btn-sun" href="/contact">{{ $U.bookDemo }}</a><a class="yd-btn yd-btn-quiet" href="{{ $B.href }}">{{ $B.link }}</a></div></div></aside>
+{{- /**/ -}}
